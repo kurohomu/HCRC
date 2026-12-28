@@ -1,0 +1,163 @@
+schema_version: 1
+created_for: hcrc_single_cell_experiments
+description: >
+  Data-source registry for the HCRC single-cell experiments. The acquisition
+  script treats this file as the source of truth for public atlas locations and
+  writes a resolved manifest before any large downloads.
+
+defaults:
+  raw_dir: data_raw
+  manifest_json: metadata/data_sources_manifest.json
+  manifest_tsv: metadata/data_sources_manifest.tsv
+  census_version: latest
+
+sources:
+  hlca_full:
+    tier: primary
+    dataset_name: hlca
+    display_name: Human Lung Cell Atlas full
+    role: main_benchmark
+    organism: Homo sapiens
+    modality: scRNA-seq/snRNA-seq
+    preferred: true
+    expected_cells: 2282447
+    expected_donors: 486
+    expected_source_datasets: 49
+    publication:
+      title: An integrated cell atlas of the lung in health and disease
+      doi: 10.1038/s41591-023-02327-2
+      url: https://www.nature.com/articles/s41591-023-02327-2
+    portals:
+      hca_atlas_url: https://data.humancellatlas.org/hca-bio-networks/lung/atlases/lung-v1-0
+      github_url: https://github.com/LungCellAtlas/HLCA
+      cellxgene_collection_url: https://cellxgene.cziscience.com/collections/6f6d381a-7701-4781-935c-db10d30de293
+      cellxgene_explorer_url: https://cellxgene.cziscience.com/e/9f222629-9e39-47d0-b83f-e08d610c7479.cxg/
+    access:
+      kind: cellxgene_source_h5ad
+      collection_id: 6f6d381a-7701-4781-935c-db10d30de293
+      dataset_id: 9f222629-9e39-47d0-b83f-e08d610c7479
+      direct_h5ad_url: https://datasets.cellxgene.cziscience.com/8d84ba15-d367-4dce-979c-85da70b868a2.h5ad
+      local_path: data_raw/hlca/hlca_full.h5ad
+    planned_use:
+      - main risk-control benchmark
+      - donor-blocked in-distribution splits
+      - leave-one-study-out shift benchmark
+      - target-calibrated shift benchmark
+      - qualitative biological examples
+      - scalability benchmark
+    notes:
+      - HCA reports raw counts in downloaded h5ad adata.raw.X and via CELLxGENE Census.
+      - Use the full object for the final HLCA benchmark; use core only for pilot/debug if needed.
+
+  hlca_core:
+    tier: primary_pilot
+    dataset_name: hlca_core
+    display_name: Human Lung Cell Atlas core
+    role: pilot_and_reference
+    organism: Homo sapiens
+    modality: scRNA-seq/snRNA-seq
+    preferred: false
+    expected_cells: 584944
+    expected_donors: 107
+    publication:
+      title: An integrated cell atlas of the lung in health and disease
+      doi: 10.1038/s41591-023-02327-2
+      url: https://www.nature.com/articles/s41591-023-02327-2
+    portals:
+      hca_atlas_url: https://data.humancellatlas.org/hca-bio-networks/lung/atlases/lung-v1-0
+      github_url: https://github.com/LungCellAtlas/HLCA
+      cellxgene_collection_url: https://cellxgene.cziscience.com/collections/6f6d381a-7701-4781-935c-db10d30de293
+      cellxgene_explorer_url: https://cellxgene.cziscience.com/e/066943a2-fdac-4b29-b348-40cede398e4e.cxg/
+    access:
+      kind: cellxgene_source_h5ad
+      collection_id: 6f6d381a-7701-4781-935c-db10d30de293
+      dataset_id: 066943a2-fdac-4b29-b348-40cede398e4e
+      direct_h5ad_url:
+      local_path: data_raw/hlca/hlca_core.h5ad
+    planned_use:
+      - Stage 1 pilot
+      - reference-only sanity checks
+    notes:
+      - Prefer resolving the source H5AD URI with cellxgene_census for this object.
+
+  hlca_pilot_10000:
+    tier: local_pilot
+    dataset_name: hlca_pilot_10000
+    display_name: Human Lung Cell Atlas local stratified pilot subset
+    role: local_smoke_test
+    organism: Homo sapiens
+    modality: scRNA-seq/snRNA-seq
+    preferred: false
+    expected_cells: 4889
+    expected_labels: 62
+    derived_from: hlca_full
+    derivation_metadata: metadata/hlca_pilot_10000.json
+    publication:
+      title: An integrated cell atlas of the lung in health and disease
+      doi: 10.1038/s41591-023-02327-2
+      url: https://www.nature.com/articles/s41591-023-02327-2
+    access:
+      kind: local_h5ad
+      local_path: data_raw/hlca/hlca_pilot_10000.h5ad
+    planned_use:
+      - fast smoke tests for preprocessing and ontology construction
+      - CI-like validation before running full HLCA jobs
+    notes:
+      - Stratified local subset sampled from hlca_full with seed 0.
+      - This is not an independent benchmark dataset and should not be used for final reported metrics.
+
+  tabula_sapiens:
+    tier: secondary
+    dataset_name: tabula_sapiens
+    display_name: Tabula Sapiens
+    role: replication_benchmark
+    organism: Homo sapiens
+    modality: scRNA-seq
+    preferred: true
+    expected_cells_first_release: 483152
+    expected_organs_first_release: 24
+    publication:
+      title: The Tabula Sapiens - A multiple-organ, single-cell transcriptomic atlas of humans
+      doi: 10.1126/science.abl4896
+      url: https://www.science.org/doi/10.1126/science.abl4896
+    portals:
+      tabula_sapiens_portal_url: https://tabula-sapiens.sf.czbiohub.org/
+      cellxgene_collection_url: https://cellxgene.cziscience.com/collections/e5f58829-1a66-40b5-a624-9046778e74f5
+    access:
+      kind: cellxgene_collection
+      collection_id: e5f58829-1a66-40b5-a624-9046778e74f5
+      local_dir: data_raw/tabula_sapiens
+      collection_manifest: metadata/tabula_sapiens_cellxgene_datasets.tsv
+      known_dataset_ids:
+        - 18eb630b-a754-4111-8cd4-c24ec80aa5ec
+    planned_use:
+      - cross-organ replication
+      - broad cell-class hierarchy experiments
+      - ontology compression robustness across tissues
+    notes:
+      - Resolve all organ-level source H5AD dataset IDs from CELLxGENE Census before download.
+      - The collection is large; keep downloads explicit and organ/dataset-selective during pilots.
+
+  cellxgene_pbmc_optional:
+    tier: optional
+    dataset_name: cellxgene_pbmc_optional
+    display_name: Optional CELLxGENE PBMC/immune query
+    role: optional_broad_source_benchmark
+    organism: Homo sapiens
+    modality: scRNA-seq
+    preferred: false
+    portals:
+      cellxgene_discover_url: https://cellxgene.cziscience.com/
+      cellxgene_census_docs_url: https://chanzuckerberg.github.io/cellxgene-census/
+    access:
+      kind: cellxgene_census_query
+      local_dir: data_raw/cellxgene_pbmc_optional
+      census_version: latest
+      organism: Homo sapiens
+      obs_value_filter: >
+        is_primary_data == True and tissue_general in ['blood', 'lymph node',
+        'spleen', 'bone marrow']
+    planned_use:
+      - optional PBMC/immune robustness after HLCA and Tabula Sapiens are stable
+    notes:
+      - Do not use before the HLCA and Tabula Sapiens pipelines are passing QC.

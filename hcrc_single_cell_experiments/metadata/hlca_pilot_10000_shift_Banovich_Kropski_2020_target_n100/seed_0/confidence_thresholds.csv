@@ -1,0 +1,7 @@
+tau,abstain_action,n_test,n_abstained,abstention_rate,output
+0.5,root,42,2,0.047619047619047616,/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/prediction_sets/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n100/seed_0/confidence_tau_0p5_test.jsonl
+0.6,root,42,4,0.09523809523809523,/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/prediction_sets/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n100/seed_0/confidence_tau_0p6_test.jsonl
+0.7,root,42,5,0.11904761904761904,/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/prediction_sets/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n100/seed_0/confidence_tau_0p7_test.jsonl
+0.8,root,42,6,0.14285714285714285,/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/prediction_sets/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n100/seed_0/confidence_tau_0p8_test.jsonl
+0.9,root,42,10,0.23809523809523808,/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/prediction_sets/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n100/seed_0/confidence_tau_0p9_test.jsonl
+0.95,root,42,10,0.23809523809523808,/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/prediction_sets/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n100/seed_0/confidence_tau_0p95_test.jsonl

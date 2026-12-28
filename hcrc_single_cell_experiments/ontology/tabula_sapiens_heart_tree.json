@@ -1,0 +1,1508 @@
+{
+  "dataset_name": "tabula_sapiens_heart",
+  "metadata": {
+    "source": "obo-based custom builder",
+    "n_classes": 15
+  },
+  "root": "CL:0000000",
+  "root_name": "cell",
+  "nodes": [
+    {
+      "node_id": "CL:0000000",
+      "node_name": "cell",
+      "depth": 0,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 15,
+      "cell_ontology_id": "CL:0000000",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000066",
+      "node_name": "epithelial cell",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000066",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000076",
+      "node_name": "squamous epithelial cell",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000076",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000077",
+      "node_name": "mesothelial cell",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000077",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000081",
+      "node_name": "blood cell",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000081",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000084",
+      "node_name": "T cell",
+      "depth": 5,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 2,
+      "cell_ontology_id": "CL:0000084",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000094",
+      "node_name": "granulocyte",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000094",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000113",
+      "node_name": "mononuclear phagocyte",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000113",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000115",
+      "node_name": "endothelial cell",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000115",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000183",
+      "node_name": "contractile cell",
+      "depth": 1,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 2,
+      "cell_ontology_id": "CL:0000183",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000187",
+      "node_name": "muscle cell",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000187",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000192",
+      "node_name": "smooth muscle cell",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000192",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000211",
+      "node_name": "electrically active cell",
+      "depth": 1,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000211",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000226",
+      "node_name": "single nucleate cell",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 3,
+      "cell_ontology_id": "CL:0000226",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000232",
+      "node_name": "erythrocyte",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000232",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000235",
+      "node_name": "macrophage",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000235",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000255",
+      "node_name": "eukaryotic cell",
+      "depth": 1,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 9,
+      "cell_ontology_id": "CL:0000255",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000329",
+      "node_name": "oxygen accumulating cell",
+      "depth": 1,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000329",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000393",
+      "node_name": "electrically responsive cell",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000393",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000518",
+      "node_name": "phagocyte (sensu Vertebrata)",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000518",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000540",
+      "node_name": "neuron",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000540",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000542",
+      "node_name": "lymphocyte",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 3,
+      "cell_ontology_id": "CL:0000542",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000576",
+      "node_name": "monocyte",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000576",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000623",
+      "node_name": "natural killer cell",
+      "depth": 7,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000623",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000624",
+      "node_name": "CD4-positive, alpha-beta T cell",
+      "depth": 8,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000624",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000625",
+      "node_name": "CD8-positive, alpha-beta T cell",
+      "depth": 8,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000625",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000669",
+      "node_name": "pericyte",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000669",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000746",
+      "node_name": "cardiac muscle cell",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 2,
+      "cell_ontology_id": "CL:0000746",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000775",
+      "node_name": "neutrophil",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000775",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000789",
+      "node_name": "alpha-beta T cell",
+      "depth": 6,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 2,
+      "cell_ontology_id": "CL:0000789",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000791",
+      "node_name": "mature alpha-beta T cell",
+      "depth": 7,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 2,
+      "cell_ontology_id": "CL:0000791",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000842",
+      "node_name": "mononuclear leukocyte",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 3,
+      "cell_ontology_id": "CL:0000842",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000988",
+      "node_name": "hematopoietic cell",
+      "depth": 1,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000988",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0001065",
+      "node_name": "innate lymphoid cell",
+      "depth": 5,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0001065",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0001067",
+      "node_name": "group 1 innate lymphoid cell",
+      "depth": 6,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0001067",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0002098",
+      "node_name": "regular cardiac myocyte",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002098",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0002129",
+      "node_name": "regular atrial cardiac myocyte",
+      "depth": 5,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002129",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0002494",
+      "node_name": "cardiocyte",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 3,
+      "cell_ontology_id": "CL:0002494",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0002548",
+      "node_name": "fibroblast of cardiac tissue",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002548",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0008000",
+      "node_name": "non-striated muscle cell",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0008000",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0010008",
+      "node_name": "cardiac endothelial cell",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0010008",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0011026",
+      "node_name": "progenitor cell",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0011026",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0011115",
+      "node_name": "precursor cell",
+      "depth": 1,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0011115",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:2000046",
+      "node_name": "ventricular cardiac muscle cell",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:2000046",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "leaf:CD4-positive%2C%20alpha-beta%20T%20cell",
+      "node_name": "CD4-positive, alpha-beta T cell",
+      "depth": 9,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000624",
+      "cell_type_harmonized": "CD4-positive, alpha-beta T cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:CD8-positive%2C%20alpha-beta%20T%20cell",
+      "node_name": "CD8-positive, alpha-beta T cell",
+      "depth": 9,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000625",
+      "cell_type_harmonized": "CD8-positive, alpha-beta T cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:cardiac%20endothelial%20cell",
+      "node_name": "cardiac endothelial cell",
+      "depth": 4,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0010008",
+      "cell_type_harmonized": "cardiac endothelial cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:erythrocyte",
+      "node_name": "erythrocyte",
+      "depth": 3,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000232",
+      "cell_type_harmonized": "erythrocyte",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:fibroblast%20of%20cardiac%20tissue",
+      "node_name": "fibroblast of cardiac tissue",
+      "depth": 4,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002548",
+      "cell_type_harmonized": "fibroblast of cardiac tissue",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:macrophage",
+      "node_name": "macrophage",
+      "depth": 5,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000235",
+      "cell_type_harmonized": "macrophage",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:mesothelial%20cell",
+      "node_name": "mesothelial cell",
+      "depth": 5,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000077",
+      "cell_type_harmonized": "mesothelial cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:monocyte",
+      "node_name": "monocyte",
+      "depth": 4,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000576",
+      "cell_type_harmonized": "monocyte",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:natural%20killer%20cell",
+      "node_name": "natural killer cell",
+      "depth": 8,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000623",
+      "cell_type_harmonized": "natural killer cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:neuron",
+      "node_name": "neuron",
+      "depth": 4,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000540",
+      "cell_type_harmonized": "neuron",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:neutrophil",
+      "node_name": "neutrophil",
+      "depth": 5,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000775",
+      "cell_type_harmonized": "neutrophil",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:pericyte",
+      "node_name": "pericyte",
+      "depth": 3,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000669",
+      "cell_type_harmonized": "pericyte",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:regular%20atrial%20cardiac%20myocyte",
+      "node_name": "regular atrial cardiac myocyte",
+      "depth": 6,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002129",
+      "cell_type_harmonized": "regular atrial cardiac myocyte",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:smooth%20muscle%20cell",
+      "node_name": "smooth muscle cell",
+      "depth": 5,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000192",
+      "cell_type_harmonized": "smooth muscle cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:ventricular%20cardiac%20muscle%20cell",
+      "node_name": "ventricular cardiac muscle cell",
+      "depth": 5,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:2000046",
+      "cell_type_harmonized": "ventricular cardiac muscle cell",
+      "node_type": "leaf"
+    }
+  ],
+  "edges": [
+    {
+      "child_id": "CL:0000232",
+      "child_name": "erythrocyte",
+      "parent_id": "CL:0000329",
+      "parent_name": "oxygen accumulating cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000329",
+      "child_name": "oxygen accumulating cell",
+      "parent_id": "CL:0000000",
+      "parent_name": "cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000192",
+      "child_name": "smooth muscle cell",
+      "parent_id": "CL:0008000",
+      "parent_name": "non-striated muscle cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0008000",
+      "child_name": "non-striated muscle cell",
+      "parent_id": "CL:0000187",
+      "parent_name": "muscle cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000187",
+      "child_name": "muscle cell",
+      "parent_id": "CL:0000183",
+      "parent_name": "contractile cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000183",
+      "child_name": "contractile cell",
+      "parent_id": "CL:0000000",
+      "parent_name": "cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0002129",
+      "child_name": "regular atrial cardiac myocyte",
+      "parent_id": "CL:0002098",
+      "parent_name": "regular cardiac myocyte",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0002098",
+      "child_name": "regular cardiac myocyte",
+      "parent_id": "CL:0000746",
+      "parent_name": "cardiac muscle cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000746",
+      "child_name": "cardiac muscle cell",
+      "parent_id": "CL:0002494",
+      "parent_name": "cardiocyte",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0002494",
+      "child_name": "cardiocyte",
+      "parent_id": "CL:0000255",
+      "parent_name": "eukaryotic cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000255",
+      "child_name": "eukaryotic cell",
+      "parent_id": "CL:0000000",
+      "parent_name": "cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000235",
+      "child_name": "macrophage",
+      "parent_id": "CL:0000113",
+      "parent_name": "mononuclear phagocyte",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000113",
+      "child_name": "mononuclear phagocyte",
+      "parent_id": "CL:0000518",
+      "parent_name": "phagocyte (sensu Vertebrata)",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000518",
+      "child_name": "phagocyte (sensu Vertebrata)",
+      "parent_id": "CL:0000255",
+      "parent_name": "eukaryotic cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0010008",
+      "child_name": "cardiac endothelial cell",
+      "parent_id": "CL:0000115",
+      "parent_name": "endothelial cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000115",
+      "child_name": "endothelial cell",
+      "parent_id": "CL:0000255",
+      "parent_name": "eukaryotic cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000669",
+      "child_name": "pericyte",
+      "parent_id": "CL:0000183",
+      "parent_name": "contractile cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000077",
+      "child_name": "mesothelial cell",
+      "parent_id": "CL:0000076",
+      "parent_name": "squamous epithelial cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000076",
+      "child_name": "squamous epithelial cell",
+      "parent_id": "CL:0000066",
+      "parent_name": "epithelial cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000066",
+      "child_name": "epithelial cell",
+      "parent_id": "CL:0000255",
+      "parent_name": "eukaryotic cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000775",
+      "child_name": "neutrophil",
+      "parent_id": "CL:0000094",
+      "parent_name": "granulocyte",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000094",
+      "child_name": "granulocyte",
+      "parent_id": "CL:0000081",
+      "parent_name": "blood cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000081",
+      "child_name": "blood cell",
+      "parent_id": "CL:0000988",
+      "parent_name": "hematopoietic cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000988",
+      "child_name": "hematopoietic cell",
+      "parent_id": "CL:0000000",
+      "parent_name": "cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0002548",
+      "child_name": "fibroblast of cardiac tissue",
+      "parent_id": "CL:0002494",
+      "parent_name": "cardiocyte",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:2000046",
+      "child_name": "ventricular cardiac muscle cell",
+      "parent_id": "CL:0000746",
+      "parent_name": "cardiac muscle cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000576",
+      "child_name": "monocyte",
+      "parent_id": "CL:0011026",
+      "parent_name": "progenitor cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0011026",
+      "child_name": "progenitor cell",
+      "parent_id": "CL:0011115",
+      "parent_name": "precursor cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0011115",
+      "child_name": "precursor cell",
+      "parent_id": "CL:0000000",
+      "parent_name": "cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000623",
+      "child_name": "natural killer cell",
+      "parent_id": "CL:0001067",
+      "parent_name": "group 1 innate lymphoid cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0001067",
+      "child_name": "group 1 innate lymphoid cell",
+      "parent_id": "CL:0001065",
+      "parent_name": "innate lymphoid cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0001065",
+      "child_name": "innate lymphoid cell",
+      "parent_id": "CL:0000542",
+      "parent_name": "lymphocyte",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000542",
+      "child_name": "lymphocyte",
+      "parent_id": "CL:0000842",
+      "parent_name": "mononuclear leukocyte",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000842",
+      "child_name": "mononuclear leukocyte",
+      "parent_id": "CL:0000226",
+      "parent_name": "single nucleate cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000226",
+      "child_name": "single nucleate cell",
+      "parent_id": "CL:0000255",
+      "parent_name": "eukaryotic cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000625",
+      "child_name": "CD8-positive, alpha-beta T cell",
+      "parent_id": "CL:0000791",
+      "parent_name": "mature alpha-beta T cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000791",
+      "child_name": "mature alpha-beta T cell",
+      "parent_id": "CL:0000789",
+      "parent_name": "alpha-beta T cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000789",
+      "child_name": "alpha-beta T cell",
+      "parent_id": "CL:0000084",
+      "parent_name": "T cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000084",
+      "child_name": "T cell",
+      "parent_id": "CL:0000542",
+      "parent_name": "lymphocyte",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000540",
+      "child_name": "neuron",
+      "parent_id": "CL:0000393",
+      "parent_name": "electrically responsive cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000393",
+      "child_name": "electrically responsive cell",
+      "parent_id": "CL:0000211",
+      "parent_name": "electrically active cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000211",
+      "child_name": "electrically active cell",
+      "parent_id": "CL:0000000",
+      "parent_name": "cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000624",
+      "child_name": "CD4-positive, alpha-beta T cell",
+      "parent_id": "CL:0000791",
+      "parent_name": "mature alpha-beta T cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "leaf:erythrocyte",
+      "child_name": "erythrocyte",
+      "parent_id": "CL:0000232",
+      "parent_name": "erythrocyte",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:smooth%20muscle%20cell",
+      "child_name": "smooth muscle cell",
+      "parent_id": "CL:0000192",
+      "parent_name": "smooth muscle cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:regular%20atrial%20cardiac%20myocyte",
+      "child_name": "regular atrial cardiac myocyte",
+      "parent_id": "CL:0002129",
+      "parent_name": "regular atrial cardiac myocyte",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:macrophage",
+      "child_name": "macrophage",
+      "parent_id": "CL:0000235",
+      "parent_name": "macrophage",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:cardiac%20endothelial%20cell",
+      "child_name": "cardiac endothelial cell",
+      "parent_id": "CL:0010008",
+      "parent_name": "cardiac endothelial cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:pericyte",
+      "child_name": "pericyte",
+      "parent_id": "CL:0000669",
+      "parent_name": "pericyte",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:mesothelial%20cell",
+      "child_name": "mesothelial cell",
+      "parent_id": "CL:0000077",
+      "parent_name": "mesothelial cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:neutrophil",
+      "child_name": "neutrophil",
+      "parent_id": "CL:0000775",
+      "parent_name": "neutrophil",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:fibroblast%20of%20cardiac%20tissue",
+      "child_name": "fibroblast of cardiac tissue",
+      "parent_id": "CL:0002548",
+      "parent_name": "fibroblast of cardiac tissue",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:ventricular%20cardiac%20muscle%20cell",
+      "child_name": "ventricular cardiac muscle cell",
+      "parent_id": "CL:2000046",
+      "parent_name": "ventricular cardiac muscle cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:monocyte",
+      "child_name": "monocyte",
+      "parent_id": "CL:0000576",
+      "parent_name": "monocyte",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:natural%20killer%20cell",
+      "child_name": "natural killer cell",
+      "parent_id": "CL:0000623",
+      "parent_name": "natural killer cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:CD8-positive%2C%20alpha-beta%20T%20cell",
+      "child_name": "CD8-positive, alpha-beta T cell",
+      "parent_id": "CL:0000625",
+      "parent_name": "CD8-positive, alpha-beta T cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:neuron",
+      "child_name": "neuron",
+      "parent_id": "CL:0000540",
+      "parent_name": "neuron",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:CD4-positive%2C%20alpha-beta%20T%20cell",
+      "child_name": "CD4-positive, alpha-beta T cell",
+      "parent_id": "CL:0000624",
+      "parent_name": "CD4-positive, alpha-beta T cell",
+      "relation": "leaf_attachment"
+    }
+  ],
+  "parent": {
+    "CL:0000232": "CL:0000329",
+    "CL:0000329": "CL:0000000",
+    "CL:0000192": "CL:0008000",
+    "CL:0008000": "CL:0000187",
+    "CL:0000187": "CL:0000183",
+    "CL:0000183": "CL:0000000",
+    "CL:0002129": "CL:0002098",
+    "CL:0002098": "CL:0000746",
+    "CL:0000746": "CL:0002494",
+    "CL:0002494": "CL:0000255",
+    "CL:0000255": "CL:0000000",
+    "CL:0000235": "CL:0000113",
+    "CL:0000113": "CL:0000518",
+    "CL:0000518": "CL:0000255",
+    "CL:0010008": "CL:0000115",
+    "CL:0000115": "CL:0000255",
+    "CL:0000669": "CL:0000183",
+    "CL:0000077": "CL:0000076",
+    "CL:0000076": "CL:0000066",
+    "CL:0000066": "CL:0000255",
+    "CL:0000775": "CL:0000094",
+    "CL:0000094": "CL:0000081",
+    "CL:0000081": "CL:0000988",
+    "CL:0000988": "CL:0000000",
+    "CL:0002548": "CL:0002494",
+    "CL:2000046": "CL:0000746",
+    "CL:0000576": "CL:0011026",
+    "CL:0011026": "CL:0011115",
+    "CL:0011115": "CL:0000000",
+    "CL:0000623": "CL:0001067",
+    "CL:0001067": "CL:0001065",
+    "CL:0001065": "CL:0000542",
+    "CL:0000542": "CL:0000842",
+    "CL:0000842": "CL:0000226",
+    "CL:0000226": "CL:0000255",
+    "CL:0000625": "CL:0000791",
+    "CL:0000791": "CL:0000789",
+    "CL:0000789": "CL:0000084",
+    "CL:0000084": "CL:0000542",
+    "CL:0000540": "CL:0000393",
+    "CL:0000393": "CL:0000211",
+    "CL:0000211": "CL:0000000",
+    "CL:0000624": "CL:0000791",
+    "CL:0000000": null,
+    "leaf:erythrocyte": "CL:0000232",
+    "leaf:smooth%20muscle%20cell": "CL:0000192",
+    "leaf:regular%20atrial%20cardiac%20myocyte": "CL:0002129",
+    "leaf:macrophage": "CL:0000235",
+    "leaf:cardiac%20endothelial%20cell": "CL:0010008",
+    "leaf:pericyte": "CL:0000669",
+    "leaf:mesothelial%20cell": "CL:0000077",
+    "leaf:neutrophil": "CL:0000775",
+    "leaf:fibroblast%20of%20cardiac%20tissue": "CL:0002548",
+    "leaf:ventricular%20cardiac%20muscle%20cell": "CL:2000046",
+    "leaf:monocyte": "CL:0000576",
+    "leaf:natural%20killer%20cell": "CL:0000623",
+    "leaf:CD8-positive%2C%20alpha-beta%20T%20cell": "CL:0000625",
+    "leaf:neuron": "CL:0000540",
+    "leaf:CD4-positive%2C%20alpha-beta%20T%20cell": "CL:0000624"
+  },
+  "children": {
+    "CL:0000329": [
+      "CL:0000232"
+    ],
+    "CL:0000000": [
+      "CL:0000329",
+      "CL:0000183",
+      "CL:0000255",
+      "CL:0000988",
+      "CL:0011115",
+      "CL:0000211"
+    ],
+    "CL:0008000": [
+      "CL:0000192"
+    ],
+    "CL:0000187": [
+      "CL:0008000"
+    ],
+    "CL:0000183": [
+      "CL:0000187",
+      "CL:0000669"
+    ],
+    "CL:0002098": [
+      "CL:0002129"
+    ],
+    "CL:0000746": [
+      "CL:0002098",
+      "CL:2000046"
+    ],
+    "CL:0002494": [
+      "CL:0000746",
+      "CL:0002548"
+    ],
+    "CL:0000255": [
+      "CL:0002494",
+      "CL:0000518",
+      "CL:0000115",
+      "CL:0000066",
+      "CL:0000226"
+    ],
+    "CL:0000113": [
+      "CL:0000235"
+    ],
+    "CL:0000518": [
+      "CL:0000113"
+    ],
+    "CL:0000115": [
+      "CL:0010008"
+    ],
+    "CL:0000076": [
+      "CL:0000077"
+    ],
+    "CL:0000066": [
+      "CL:0000076"
+    ],
+    "CL:0000094": [
+      "CL:0000775"
+    ],
+    "CL:0000081": [
+      "CL:0000094"
+    ],
+    "CL:0000988": [
+      "CL:0000081"
+    ],
+    "CL:0011026": [
+      "CL:0000576"
+    ],
+    "CL:0011115": [
+      "CL:0011026"
+    ],
+    "CL:0001067": [
+      "CL:0000623"
+    ],
+    "CL:0001065": [
+      "CL:0001067"
+    ],
+    "CL:0000542": [
+      "CL:0001065",
+      "CL:0000084"
+    ],
+    "CL:0000842": [
+      "CL:0000542"
+    ],
+    "CL:0000226": [
+      "CL:0000842"
+    ],
+    "CL:0000791": [
+      "CL:0000625",
+      "CL:0000624"
+    ],
+    "CL:0000789": [
+      "CL:0000791"
+    ],
+    "CL:0000084": [
+      "CL:0000789"
+    ],
+    "CL:0000393": [
+      "CL:0000540"
+    ],
+    "CL:0000211": [
+      "CL:0000393"
+    ],
+    "CL:0000232": [
+      "leaf:erythrocyte"
+    ],
+    "CL:0000192": [
+      "leaf:smooth%20muscle%20cell"
+    ],
+    "CL:0002129": [
+      "leaf:regular%20atrial%20cardiac%20myocyte"
+    ],
+    "CL:0000235": [
+      "leaf:macrophage"
+    ],
+    "CL:0010008": [
+      "leaf:cardiac%20endothelial%20cell"
+    ],
+    "CL:0000669": [
+      "leaf:pericyte"
+    ],
+    "CL:0000077": [
+      "leaf:mesothelial%20cell"
+    ],
+    "CL:0000775": [
+      "leaf:neutrophil"
+    ],
+    "CL:0002548": [
+      "leaf:fibroblast%20of%20cardiac%20tissue"
+    ],
+    "CL:2000046": [
+      "leaf:ventricular%20cardiac%20muscle%20cell"
+    ],
+    "CL:0000576": [
+      "leaf:monocyte"
+    ],
+    "CL:0000623": [
+      "leaf:natural%20killer%20cell"
+    ],
+    "CL:0000625": [
+      "leaf:CD8-positive%2C%20alpha-beta%20T%20cell"
+    ],
+    "CL:0000540": [
+      "leaf:neuron"
+    ],
+    "CL:0000624": [
+      "leaf:CD4-positive%2C%20alpha-beta%20T%20cell"
+    ]
+  },
+  "leaves": [
+    "leaf:CD4-positive%2C%20alpha-beta%20T%20cell",
+    "leaf:CD8-positive%2C%20alpha-beta%20T%20cell",
+    "leaf:cardiac%20endothelial%20cell",
+    "leaf:erythrocyte",
+    "leaf:fibroblast%20of%20cardiac%20tissue",
+    "leaf:macrophage",
+    "leaf:mesothelial%20cell",
+    "leaf:monocyte",
+    "leaf:natural%20killer%20cell",
+    "leaf:neuron",
+    "leaf:neutrophil",
+    "leaf:pericyte",
+    "leaf:regular%20atrial%20cardiac%20myocyte",
+    "leaf:smooth%20muscle%20cell",
+    "leaf:ventricular%20cardiac%20muscle%20cell"
+  ],
+  "leaf_covers": {
+    "CL:0000000": [
+      "leaf:erythrocyte",
+      "leaf:smooth%20muscle%20cell",
+      "leaf:pericyte",
+      "leaf:regular%20atrial%20cardiac%20myocyte",
+      "leaf:ventricular%20cardiac%20muscle%20cell",
+      "leaf:fibroblast%20of%20cardiac%20tissue",
+      "leaf:macrophage",
+      "leaf:cardiac%20endothelial%20cell",
+      "leaf:mesothelial%20cell",
+      "leaf:natural%20killer%20cell",
+      "leaf:CD8-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:CD4-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:neutrophil",
+      "leaf:monocyte",
+      "leaf:neuron"
+    ],
+    "CL:0000066": [
+      "leaf:mesothelial%20cell"
+    ],
+    "CL:0000076": [
+      "leaf:mesothelial%20cell"
+    ],
+    "CL:0000077": [
+      "leaf:mesothelial%20cell"
+    ],
+    "CL:0000081": [
+      "leaf:neutrophil"
+    ],
+    "CL:0000084": [
+      "leaf:CD8-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:CD4-positive%2C%20alpha-beta%20T%20cell"
+    ],
+    "CL:0000094": [
+      "leaf:neutrophil"
+    ],
+    "CL:0000113": [
+      "leaf:macrophage"
+    ],
+    "CL:0000115": [
+      "leaf:cardiac%20endothelial%20cell"
+    ],
+    "CL:0000183": [
+      "leaf:smooth%20muscle%20cell",
+      "leaf:pericyte"
+    ],
+    "CL:0000187": [
+      "leaf:smooth%20muscle%20cell"
+    ],
+    "CL:0000192": [
+      "leaf:smooth%20muscle%20cell"
+    ],
+    "CL:0000211": [
+      "leaf:neuron"
+    ],
+    "CL:0000226": [
+      "leaf:natural%20killer%20cell",
+      "leaf:CD8-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:CD4-positive%2C%20alpha-beta%20T%20cell"
+    ],
+    "CL:0000232": [
+      "leaf:erythrocyte"
+    ],
+    "CL:0000235": [
+      "leaf:macrophage"
+    ],
+    "CL:0000255": [
+      "leaf:regular%20atrial%20cardiac%20myocyte",
+      "leaf:ventricular%20cardiac%20muscle%20cell",
+      "leaf:fibroblast%20of%20cardiac%20tissue",
+      "leaf:macrophage",
+      "leaf:cardiac%20endothelial%20cell",
+      "leaf:mesothelial%20cell",
+      "leaf:natural%20killer%20cell",
+      "leaf:CD8-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:CD4-positive%2C%20alpha-beta%20T%20cell"
+    ],
+    "CL:0000329": [
+      "leaf:erythrocyte"
+    ],
+    "CL:0000393": [
+      "leaf:neuron"
+    ],
+    "CL:0000518": [
+      "leaf:macrophage"
+    ],
+    "CL:0000540": [
+      "leaf:neuron"
+    ],
+    "CL:0000542": [
+      "leaf:natural%20killer%20cell",
+      "leaf:CD8-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:CD4-positive%2C%20alpha-beta%20T%20cell"
+    ],
+    "CL:0000576": [
+      "leaf:monocyte"
+    ],
+    "CL:0000623": [
+      "leaf:natural%20killer%20cell"
+    ],
+    "CL:0000624": [
+      "leaf:CD4-positive%2C%20alpha-beta%20T%20cell"
+    ],
+    "CL:0000625": [
+      "leaf:CD8-positive%2C%20alpha-beta%20T%20cell"
+    ],
+    "CL:0000669": [
+      "leaf:pericyte"
+    ],
+    "CL:0000746": [
+      "leaf:regular%20atrial%20cardiac%20myocyte",
+      "leaf:ventricular%20cardiac%20muscle%20cell"
+    ],
+    "CL:0000775": [
+      "leaf:neutrophil"
+    ],
+    "CL:0000789": [
+      "leaf:CD8-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:CD4-positive%2C%20alpha-beta%20T%20cell"
+    ],
+    "CL:0000791": [
+      "leaf:CD8-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:CD4-positive%2C%20alpha-beta%20T%20cell"
+    ],
+    "CL:0000842": [
+      "leaf:natural%20killer%20cell",
+      "leaf:CD8-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:CD4-positive%2C%20alpha-beta%20T%20cell"
+    ],
+    "CL:0000988": [
+      "leaf:neutrophil"
+    ],
+    "CL:0001065": [
+      "leaf:natural%20killer%20cell"
+    ],
+    "CL:0001067": [
+      "leaf:natural%20killer%20cell"
+    ],
+    "CL:0002098": [
+      "leaf:regular%20atrial%20cardiac%20myocyte"
+    ],
+    "CL:0002129": [
+      "leaf:regular%20atrial%20cardiac%20myocyte"
+    ],
+    "CL:0002494": [
+      "leaf:regular%20atrial%20cardiac%20myocyte",
+      "leaf:ventricular%20cardiac%20muscle%20cell",
+      "leaf:fibroblast%20of%20cardiac%20tissue"
+    ],
+    "CL:0002548": [
+      "leaf:fibroblast%20of%20cardiac%20tissue"
+    ],
+    "CL:0008000": [
+      "leaf:smooth%20muscle%20cell"
+    ],
+    "CL:0010008": [
+      "leaf:cardiac%20endothelial%20cell"
+    ],
+    "CL:0011026": [
+      "leaf:monocyte"
+    ],
+    "CL:0011115": [
+      "leaf:monocyte"
+    ],
+    "CL:2000046": [
+      "leaf:ventricular%20cardiac%20muscle%20cell"
+    ],
+    "leaf:CD4-positive%2C%20alpha-beta%20T%20cell": [
+      "leaf:CD4-positive%2C%20alpha-beta%20T%20cell"
+    ],
+    "leaf:CD8-positive%2C%20alpha-beta%20T%20cell": [
+      "leaf:CD8-positive%2C%20alpha-beta%20T%20cell"
+    ],
+    "leaf:cardiac%20endothelial%20cell": [
+      "leaf:cardiac%20endothelial%20cell"
+    ],
+    "leaf:erythrocyte": [
+      "leaf:erythrocyte"
+    ],
+    "leaf:fibroblast%20of%20cardiac%20tissue": [
+      "leaf:fibroblast%20of%20cardiac%20tissue"
+    ],
+    "leaf:macrophage": [
+      "leaf:macrophage"
+    ],
+    "leaf:mesothelial%20cell": [
+      "leaf:mesothelial%20cell"
+    ],
+    "leaf:monocyte": [
+      "leaf:monocyte"
+    ],
+    "leaf:natural%20killer%20cell": [
+      "leaf:natural%20killer%20cell"
+    ],
+    "leaf:neuron": [
+      "leaf:neuron"
+    ],
+    "leaf:neutrophil": [
+      "leaf:neutrophil"
+    ],
+    "leaf:pericyte": [
+      "leaf:pericyte"
+    ],
+    "leaf:regular%20atrial%20cardiac%20myocyte": [
+      "leaf:regular%20atrial%20cardiac%20myocyte"
+    ],
+    "leaf:smooth%20muscle%20cell": [
+      "leaf:smooth%20muscle%20cell"
+    ],
+    "leaf:ventricular%20cardiac%20muscle%20cell": [
+      "leaf:ventricular%20cardiac%20muscle%20cell"
+    ]
+  }
+}

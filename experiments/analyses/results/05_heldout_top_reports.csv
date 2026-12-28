@@ -1,0 +1,46 @@
+heldout,alpha,report,share
+elicited macrophage,0.01,4 types,0.17750257997936017
+elicited macrophage,0.01,alveolar macrophage,0.09700722394220847
+elicited macrophage,0.01,5 types,0.09391124871001032
+elicited macrophage,0.01,alveolar macrophage / lung macrophage,0.06191950464396285
+elicited macrophage,0.01,CD1c-positive myeloid dendritic cell / alveolar macrophage / lung macrophage,0.05263157894736842
+elicited macrophage,0.05,alveolar macrophage,0.33126934984520123
+elicited macrophage,0.05,classical monocyte,0.15995872033023736
+elicited macrophage,0.05,lung macrophage,0.14447884416924664
+elicited macrophage,0.05,non-classical monocyte,0.06191950464396285
+elicited macrophage,0.05,alveolar macrophage / classical monocyte,0.05263157894736842
+elicited macrophage,0.1,alveolar macrophage,0.35294117647058826
+elicited macrophage,0.1,(no call),0.24974200206398348
+elicited macrophage,0.1,classical monocyte,0.15892672858617132
+elicited macrophage,0.1,lung macrophage,0.13828689370485037
+elicited macrophage,0.1,non-classical monocyte,0.05779153766769866
+"CD8-positive, alpha-beta T cell",0.01,"CD4-positive, alpha-beta T cell / natural killer cell",0.19770408163265307
+"CD8-positive, alpha-beta T cell",0.01,"CD4-positive, alpha-beta T cell / T cell / natural killer cell",0.16581632653061223
+"CD8-positive, alpha-beta T cell",0.01,"CD4-positive, alpha-beta T cell",0.13520408163265307
+"CD8-positive, alpha-beta T cell",0.01,4 types,0.09311224489795919
+"CD8-positive, alpha-beta T cell",0.01,"CD4-positive, alpha-beta T cell / T cell",0.058673469387755105
+"CD8-positive, alpha-beta T cell",0.05,"CD4-positive, alpha-beta T cell",0.5650510204081632
+"CD8-positive, alpha-beta T cell",0.05,natural killer cell,0.14158163265306123
+"CD8-positive, alpha-beta T cell",0.05,"CD4-positive, alpha-beta T cell / natural killer cell",0.1377551020408163
+"CD8-positive, alpha-beta T cell",0.05,T cell,0.044642857142857144
+"CD8-positive, alpha-beta T cell",0.05,"CD4-positive, alpha-beta T cell / T cell",0.03188775510204082
+"CD8-positive, alpha-beta T cell",0.1,"CD4-positive, alpha-beta T cell",0.5816326530612245
+"CD8-positive, alpha-beta T cell",0.1,(no call),0.19642857142857142
+"CD8-positive, alpha-beta T cell",0.1,natural killer cell,0.15943877551020408
+"CD8-positive, alpha-beta T cell",0.1,T cell,0.05229591836734694
+"CD8-positive, alpha-beta T cell",0.1,alveolar macrophage,0.003826530612244898
+mesothelial cell,0.01,fibroblast,0.3221884498480243
+mesothelial cell,0.01,alveolar type 2 fibroblast cell / fibroblast,0.2978723404255319
+mesothelial cell,0.01,4 types,0.0851063829787234
+mesothelial cell,0.01,5 types,0.0425531914893617
+mesothelial cell,0.01,acinar cell / alveolar type 2 fibroblast cell / fibroblast,0.030395136778115502
+mesothelial cell,0.05,fibroblast,0.851063829787234
+mesothelial cell,0.05,alveolar type 2 fibroblast cell / fibroblast,0.1094224924012158
+mesothelial cell,0.05,alveolar type 2 fibroblast cell,0.00911854103343465
+mesothelial cell,0.05,acinar cell / fibroblast,0.0060790273556231
+mesothelial cell,0.05,fibroblast / serous secreting cell,0.00303951367781155
+mesothelial cell,0.1,fibroblast,0.8875379939209727
+mesothelial cell,0.1,(no call),0.05167173252279635
+mesothelial cell,0.1,alveolar type 2 fibroblast cell,0.0486322188449848
+mesothelial cell,0.1,club cell,0.00303951367781155
+mesothelial cell,0.1,respiratory basal cell,0.00303951367781155

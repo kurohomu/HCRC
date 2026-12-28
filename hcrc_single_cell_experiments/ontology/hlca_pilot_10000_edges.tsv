@@ -1,0 +1,156 @@
+parent_id	child_id	relation	parent_name	child_name
+CL:0000255	CL:0000036	is_a_tree_parent	eukaryotic cell	epithelial fate stem cell
+CL:0000255	CL:0000037	is_a_tree_parent	eukaryotic cell	hematopoietic stem cell
+CL:0000499	CL:0000057	is_a_tree_parent	stromal cell	fibroblast
+CL:0000255	CL:0000064	is_a_tree_parent	eukaryotic cell	ciliated cell
+CL:0000255	CL:0000066	is_a_tree_parent	eukaryotic cell	epithelial cell
+CL:0000064	CL:0000067	is_a_tree_parent	ciliated cell	ciliated epithelial cell
+CL:0002139	CL:0000071	is_a_tree_parent	endothelial cell of vascular tree	blood vessel endothelial cell
+CL:0000066	CL:0000075	is_a_tree_parent	epithelial cell	columnar/cuboidal epithelial cell
+CL:0000066	CL:0000076	is_a_tree_parent	epithelial cell	squamous epithelial cell
+CL:0000076	CL:0000077	is_a_tree_parent	squamous epithelial cell	mesothelial cell
+CL:0002632	CL:0000082	is_a_tree_parent	epithelial cell of lower respiratory tract	epithelial cell of lung
+CL:0000542	CL:0000084	is_a_tree_parent	lymphocyte	T cell
+CL:0000766	CL:0000097	is_a_tree_parent	myeloid leukocyte	mast cell
+CL:0000518	CL:0000113	is_a_tree_parent	phagocyte (sensu Vertebrata)	mononuclear phagocyte
+CL:0000255	CL:0000115	is_a_tree_parent	eukaryotic cell	endothelial cell
+CL:0000000	CL:0000151	is_a_tree_parent	cell	secretory cell
+CL:0000151	CL:0000154	is_a_tree_parent	secretory cell	protein secreting cell
+CL:0000151	CL:0000157	is_a_tree_parent	secretory cell	surfactant secreting cell
+CL:0000157	CL:0000158	is_a_tree_parent	surfactant secreting cell	club cell
+CL:0000151	CL:0000159	is_a_tree_parent	secretory cell	seromucus secreting cell
+CL:1100001	CL:0000160	is_a_tree_parent	secretory epithelial cell	goblet cell
+CL:0000000	CL:0000183	is_a_tree_parent	cell	contractile cell
+CL:0000183	CL:0000186	is_a_tree_parent	contractile cell	myofibroblast cell
+CL:0000183	CL:0000187	is_a_tree_parent	contractile cell	muscle cell
+CL:0008000	CL:0000192	is_a_tree_parent	non-striated muscle cell	smooth muscle cell
+CL:0000000	CL:0000219	is_a_tree_parent	cell	motile cell
+CL:0000255	CL:0000226	is_a_tree_parent	eukaryotic cell	single nucleate cell
+CL:0000113	CL:0000235	is_a_tree_parent	mononuclear phagocyte	macrophage
+CL:0000945	CL:0000236	is_a_tree_parent	lymphocyte of B lineage	B cell
+CL:0000000	CL:0000255	is_a_tree_parent	cell	eukaryotic cell
+CL:0000159	CL:0000313	is_a_tree_parent	seromucus secreting cell	serous secreting cell
+CL:0000159	CL:0000319	is_a_tree_parent	seromucus secreting cell	mucus secreting cell
+CL:0000082	CL:0000322	is_a_tree_parent	epithelial cell of lung	pulmonary alveolar epithelial cell
+CL:0000113	CL:0000451	is_a_tree_parent	mononuclear phagocyte	dendritic cell
+CL:0002320	CL:0000499	is_a_tree_parent	connective tissue cell	stromal cell
+CL:0000255	CL:0000518	is_a_tree_parent	eukaryotic cell	phagocyte (sensu Vertebrata)
+CL:0000842	CL:0000542	is_a_tree_parent	mononuclear leukocyte	lymphocyte
+CL:0011026	CL:0000576	is_a_tree_parent	progenitor cell	monocyte
+CL:0000864	CL:0000583	is_a_tree_parent	tissue-resident macrophage	alveolar macrophage
+CL:0000154	CL:0000622	is_a_tree_parent	protein secreting cell	acinar cell
+CL:0001067	CL:0000623	is_a_tree_parent	group 1 innate lymphoid cell	natural killer cell
+CL:0000791	CL:0000624	is_a_tree_parent	mature alpha-beta T cell	CD4-positive, alpha-beta T cell
+CL:0000791	CL:0000625	is_a_tree_parent	mature alpha-beta T cell	CD8-positive, alpha-beta T cell
+CL:0000036	CL:0000646	is_a_tree_parent	epithelial fate stem cell	basal cell
+CL:0000183	CL:0000669	is_a_tree_parent	contractile cell	pericyte
+CL:0000219	CL:0000738	is_a_tree_parent	motile cell	leukocyte
+CL:0000738	CL:0000766	is_a_tree_parent	leukocyte	myeloid leukocyte
+CL:0000766	CL:0000782	is_a_tree_parent	myeloid leukocyte	myeloid dendritic cell
+CL:0000451	CL:0000784	is_a_tree_parent	dendritic cell	plasmacytoid dendritic cell
+CL:0000946	CL:0000786	is_a_tree_parent	antibody secreting cell	plasma cell
+CL:0000084	CL:0000789	is_a_tree_parent	T cell	alpha-beta T cell
+CL:0000789	CL:0000791	is_a_tree_parent	alpha-beta T cell	mature alpha-beta T cell
+CL:0000226	CL:0000842	is_a_tree_parent	single nucleate cell	mononuclear leukocyte
+CL:0000576	CL:0000860	is_a_tree_parent	monocyte	classical monocyte
+CL:0000235	CL:0000861	is_a_tree_parent	macrophage	elicited macrophage
+CL:0000235	CL:0000864	is_a_tree_parent	macrophage	tissue-resident macrophage
+CL:0000576	CL:0000875	is_a_tree_parent	monocyte	non-classical monocyte
+CL:0000542	CL:0000945	is_a_tree_parent	lymphocyte	lymphocyte of B lineage
+CL:0000945	CL:0000946	is_a_tree_parent	lymphocyte of B lineage	antibody secreting cell
+CL:0000451	CL:0000990	is_a_tree_parent	dendritic cell	conventional dendritic cell
+CL:0000542	CL:0001065	is_a_tree_parent	lymphocyte	innate lymphoid cell
+CL:0001065	CL:0001067	is_a_tree_parent	innate lymphoid cell	group 1 innate lymphoid cell
+CL:0000076	CL:0002062	is_a_tree_parent	squamous epithelial cell	pulmonary alveolar type 1 cell
+CL:0020029	CL:0002063	is_a_tree_parent	cuboidal epithelial cell	pulmonary alveolar type 2 cell
+CL:0000075	CL:0002075	is_a_tree_parent	columnar/cuboidal epithelial cell	brush cell of tracheobronchial tree
+CL:0000066	CL:0002076	is_a_tree_parent	epithelial cell	endo-epithelial cell
+CL:0002139	CL:0002138	is_a_tree_parent	endothelial cell of vascular tree	endothelial cell of lymphatic vessel
+CL:0000115	CL:0002139	is_a_tree_parent	endothelial cell	endothelial cell of vascular tree
+CL:0002653	CL:0002144	is_a_tree_parent	squamous endothelial cell	capillary endothelial cell
+CL:4030034	CL:0002145	is_a_tree_parent	respiratory tract multiciliated cell	multiciliated columnar cell of tracheobronchial tree
+CL:4030031	CL:0002241	is_a_tree_parent	interstitial cell	pulmonary interstitial fibroblast
+CL:0000255	CL:0002320	is_a_tree_parent	eukaryotic cell	connective tissue cell
+CL:0002076	CL:0002368	is_a_tree_parent	endo-epithelial cell	respiratory tract epithelial cell
+CL:0000160	CL:0002370	is_a_tree_parent	goblet cell	respiratory tract goblet cell
+CL:0000782	CL:0002399	is_a_tree_parent	myeloid dendritic cell	CD1c-positive myeloid dendritic cell
+CL:0002370	CL:0002480	is_a_tree_parent	respiratory tract goblet cell	nasal mucosa goblet cell
+CL:0000071	CL:0002543	is_a_tree_parent	blood vessel endothelial cell	vein endothelial cell
+CL:0000057	CL:0002553	is_a_tree_parent	fibroblast	fibroblast of lung
+CL:0002368	CL:0002632	is_a_tree_parent	respiratory tract epithelial cell	epithelial cell of lower respiratory tract
+CL:0000646	CL:0002633	is_a_tree_parent	basal cell	respiratory basal cell
+CL:0000115	CL:0002653	is_a_tree_parent	endothelial cell	squamous endothelial cell
+CL:0000066	CL:0005006	is_a_tree_parent	epithelial cell	ionocyte
+CL:0000067	CL:0005012	is_a_tree_parent	ciliated epithelial cell	multiciliated epithelial cell
+CL:0000187	CL:0008000	is_a_tree_parent	muscle cell	non-striated muscle cell
+CL:0000669	CL:0009089	is_a_tree_parent	pericyte	lung pericyte
+CL:0011115	CL:0011026	is_a_tree_parent	precursor cell	progenitor cell
+CL:0000000	CL:0011115	is_a_tree_parent	cell	precursor cell
+CL:0000255	CL:0019001	is_a_tree_parent	eukaryotic cell	tracheobronchial serous cell
+CL:0002370	CL:0019003	is_a_tree_parent	respiratory tract goblet cell	tracheobronchial goblet cell
+CL:0000192	CL:0019019	is_a_tree_parent	smooth muscle cell	tracheobronchial smooth muscle cell
+CL:0000075	CL:0020029	is_a_tree_parent	columnar/cuboidal epithelial cell	cuboidal epithelial cell
+CL:1000272	CL:1000223	is_a_tree_parent	lung secretory cell	pulmonary neuroendocrine cell
+CL:0000151	CL:1000272	is_a_tree_parent	secretory cell	lung secretory cell
+CL:0019003	CL:1000312	is_a_tree_parent	tracheobronchial goblet cell	bronchial goblet cell
+CL:0000071	CL:1000413	is_a_tree_parent	blood vessel endothelial cell	endothelial cell of artery
+CL:1000413	CL:1001568	is_a_tree_parent	endothelial cell of artery	pulmonary artery endothelial cell
+CL:0000235	CL:1001603	is_a_tree_parent	macrophage	lung macrophage
+CL:0000151	CL:1100001	is_a_tree_parent	secretory cell	secretory epithelial cell
+CL:0002553	CL:2000093	is_a_tree_parent	fibroblast of lung	bronchus fibroblast of lung
+CL:0002241	CL:4028004	is_a_tree_parent	pulmonary interstitial fibroblast	alveolar type 1 fibroblast cell
+CL:0002241	CL:4028006	is_a_tree_parent	pulmonary interstitial fibroblast	alveolar adventitial fibroblast
+CL:4030024	CL:4030023	is_a_tree_parent	hillock cell	respiratory tract hillock cell
+CL:0000066	CL:4030024	is_a_tree_parent	epithelial cell	hillock cell
+CL:0000255	CL:4030031	is_a_tree_parent	eukaryotic cell	interstitial cell
+CL:0002368	CL:4030034	is_a_tree_parent	respiratory tract epithelial cell	respiratory tract multiciliated cell
+CL:0000236	leaf:B%20cell	dataset_leaf	B cell	B cell
+CL:0002399	leaf:CD1c-positive%20myeloid%20dendritic%20cell	dataset_leaf	CD1c-positive myeloid dendritic cell	CD1c-positive myeloid dendritic cell
+CL:0000624	leaf:CD4-positive%2C%20alpha-beta%20T%20cell	dataset_leaf	CD4-positive, alpha-beta T cell	CD4-positive, alpha-beta T cell
+CL:0000625	leaf:CD8-positive%2C%20alpha-beta%20T%20cell	dataset_leaf	CD8-positive, alpha-beta T cell	CD8-positive, alpha-beta T cell
+CL:0000084	leaf:T%20cell	dataset_leaf	T cell	T cell
+CL:0000622	leaf:acinar%20cell	dataset_leaf	acinar cell	acinar cell
+CL:0000583	leaf:alveolar%20macrophage	dataset_leaf	alveolar macrophage	alveolar macrophage
+CL:4028004	leaf:alveolar%20type%201%20fibroblast%20cell	dataset_leaf	alveolar type 1 fibroblast cell	alveolar type 1 fibroblast cell
+CL:4028006	leaf:alveolar%20type%202%20fibroblast%20cell	dataset_leaf	alveolar adventitial fibroblast	alveolar type 2 fibroblast cell
+CL:1000312	leaf:bronchial%20goblet%20cell	dataset_leaf	bronchial goblet cell	bronchial goblet cell
+CL:2000093	leaf:bronchus%20fibroblast%20of%20lung	dataset_leaf	bronchus fibroblast of lung	bronchus fibroblast of lung
+CL:0002075	leaf:brush%20cell%20of%20trachebronchial%20tree	dataset_leaf	brush cell of tracheobronchial tree	brush cell of trachebronchial tree
+CL:0002144	leaf:capillary%20endothelial%20cell	dataset_leaf	capillary endothelial cell	capillary endothelial cell
+CL:0002145	leaf:ciliated%20columnar%20cell%20of%20tracheobronchial%20tree	dataset_leaf	multiciliated columnar cell of tracheobronchial tree	ciliated columnar cell of tracheobronchial tree
+CL:0000860	leaf:classical%20monocyte	dataset_leaf	classical monocyte	classical monocyte
+CL:0000158	leaf:club%20cell	dataset_leaf	club cell	club cell
+CL:0000990	leaf:conventional%20dendritic%20cell	dataset_leaf	conventional dendritic cell	conventional dendritic cell
+CL:0000451	leaf:dendritic%20cell	dataset_leaf	dendritic cell	dendritic cell
+CL:0000861	leaf:elicited%20macrophage	dataset_leaf	elicited macrophage	elicited macrophage
+CL:0002138	leaf:endothelial%20cell%20of%20lymphatic%20vessel	dataset_leaf	endothelial cell of lymphatic vessel	endothelial cell of lymphatic vessel
+CL:0000322	leaf:epithelial%20cell%20of%20alveolus%20of%20lung	dataset_leaf	pulmonary alveolar epithelial cell	epithelial cell of alveolus of lung
+CL:0002632	leaf:epithelial%20cell%20of%20lower%20respiratory%20tract	dataset_leaf	epithelial cell of lower respiratory tract	epithelial cell of lower respiratory tract
+CL:0000057	leaf:fibroblast	dataset_leaf	fibroblast	fibroblast
+CL:0000037	leaf:hematopoietic%20stem%20cell	dataset_leaf	hematopoietic stem cell	hematopoietic stem cell
+CL:0005006	leaf:ionocyte	dataset_leaf	ionocyte	ionocyte
+CL:1001603	leaf:lung%20macrophage	dataset_leaf	lung macrophage	lung macrophage
+CL:1000223	leaf:lung%20neuroendocrine%20cell	dataset_leaf	pulmonary neuroendocrine cell	lung neuroendocrine cell
+CL:0009089	leaf:lung%20pericyte	dataset_leaf	lung pericyte	lung pericyte
+CL:0000097	leaf:mast%20cell	dataset_leaf	mast cell	mast cell
+CL:0000077	leaf:mesothelial%20cell	dataset_leaf	mesothelial cell	mesothelial cell
+CL:0000319	leaf:mucus%20secreting%20cell	dataset_leaf	mucus secreting cell	mucus secreting cell
+CL:0005012	leaf:multi-ciliated%20epithelial%20cell	dataset_leaf	multiciliated epithelial cell	multi-ciliated epithelial cell
+CL:0000186	leaf:myofibroblast%20cell	dataset_leaf	myofibroblast cell	myofibroblast cell
+CL:0002480	leaf:nasal%20mucosa%20goblet%20cell	dataset_leaf	nasal mucosa goblet cell	nasal mucosa goblet cell
+CL:0000623	leaf:natural%20killer%20cell	dataset_leaf	natural killer cell	natural killer cell
+CL:0000875	leaf:non-classical%20monocyte	dataset_leaf	non-classical monocyte	non-classical monocyte
+CL:0000786	leaf:plasma%20cell	dataset_leaf	plasma cell	plasma cell
+CL:0000784	leaf:plasmacytoid%20dendritic%20cell	dataset_leaf	plasmacytoid dendritic cell	plasmacytoid dendritic cell
+CL:1001568	leaf:pulmonary%20artery%20endothelial%20cell	dataset_leaf	pulmonary artery endothelial cell	pulmonary artery endothelial cell
+CL:0002633	leaf:respiratory%20basal%20cell	dataset_leaf	respiratory basal cell	respiratory basal cell
+CL:4030023	leaf:respiratory%20hillock%20cell	dataset_leaf	respiratory tract hillock cell	respiratory hillock cell
+CL:0000313	leaf:serous%20secreting%20cell	dataset_leaf	serous secreting cell	serous secreting cell
+CL:0000192	leaf:smooth%20muscle%20cell	dataset_leaf	smooth muscle cell	smooth muscle cell
+CL:0000499	leaf:stromal%20cell	dataset_leaf	stromal cell	stromal cell
+CL:0019003	leaf:tracheobronchial%20goblet%20cell	dataset_leaf	tracheobronchial goblet cell	tracheobronchial goblet cell
+CL:0019001	leaf:tracheobronchial%20serous%20cell	dataset_leaf	tracheobronchial serous cell	tracheobronchial serous cell
+CL:0019019	leaf:tracheobronchial%20smooth%20muscle%20cell	dataset_leaf	tracheobronchial smooth muscle cell	tracheobronchial smooth muscle cell
+CL:0002062	leaf:type%20I%20pneumocyte	dataset_leaf	pulmonary alveolar type 1 cell	type I pneumocyte
+CL:0002063	leaf:type%20II%20pneumocyte	dataset_leaf	pulmonary alveolar type 2 cell	type II pneumocyte
+CL:0002543	leaf:vein%20endothelial%20cell	dataset_leaf	vein endothelial cell	vein endothelial cell

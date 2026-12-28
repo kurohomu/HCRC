@@ -1,0 +1,54 @@
+schema_version: 1
+description: Main Experiment 4, sibling-confusion biological examples.
+
+datasets:
+  - name: hlca_pilot_10000
+    display_name: HLCA pilot
+    role: local_verification
+    seeds: [0]
+
+primary_alpha: 0.01
+alpha_grid: [0.01]
+
+score_source_policy:
+  allowed:
+    - calibrated
+  formal_required: calibrated
+
+selection:
+  alpha: 0.01
+  compress_w: 0.5
+  cover_aggregation: max
+  examples_per_group: 10
+  top_k_probabilities: 5
+  adata: data_processed/hlca_pilot_10000.h5ad
+  groups:
+    immune: [immune, myeloid, lymphoid]
+    epithelial: [epithelial]
+    stromal_endothelial: [stromal, endothelial]
+  marker_panel:
+    immune: [PTPRC, LST1, MS4A1, CD3D, CD3E, NKG7, GNLY, MZB1, FCGR3A]
+    epithelial: [EPCAM, KRT8, KRT18, KRT19, SFTPC, AGER, SCGB1A1, FOXJ1, MUC5B]
+    stromal_endothelial: [COL1A1, COL1A2, DCN, ACTA2, TAGLN, PDGFRB, PECAM1, VWF, CLDN5]
+
+methods:
+  - method: leaf_crc
+    label: Leaf-CRC
+  - method: hcrc_compress
+    label: HCRC-Compress
+    w: 0.5
+  - method: hcrc_cover
+    label: HCRC-Cover
+    w: 0.5
+    aggregation: max
+
+outputs:
+  prediction_sets_dir: prediction_sets
+  metadata_dir: metadata
+  calibrated_probs_dir: calibrated_probs
+  metrics_dir: metrics
+  results_dir: results/main
+  tables_dir: tables
+  figures_dir: figures/main
+  logs_dir: logs
+  write_figure: true

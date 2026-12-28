@@ -1,0 +1,91 @@
+{
+  "dataset_name": "hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n50",
+  "dataset_version": "unknown",
+  "fit_warnings": [],
+  "hyperparameters": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "max_iter": 5000,
+    "multi_class": "multinomial",
+    "n_jobs": -1,
+    "penalty": "l2",
+    "random_state": 0,
+    "solver": "saga",
+    "tol": 0.0001
+  },
+  "input_adata": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/data_processed/hlca_pilot_10000_log1p_hvg.h5ad",
+  "missing_train_classes": [],
+  "model_n_iter": [
+    407
+  ],
+  "model_name": "multinomial_logistic_regression",
+  "n_cells": 4809,
+  "n_classes": 50,
+  "n_genes": 3000,
+  "ontology_tree": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/ontology/hlca_pilot_10000_tree.json",
+  "ontology_version": "unknown",
+  "outputs": {
+    "class_order": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/metadata/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n50/seed_0/class_order.txt",
+    "class_order_tsv": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/metadata/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n50/seed_0/class_order.tsv",
+    "crc_cal_cell_ids": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/metadata/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n50/seed_0/crc_cal_cell_ids.txt",
+    "crc_cal_label_indices": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/metadata/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n50/seed_0/crc_cal_label_indices.npy",
+    "leaf_node_order": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/metadata/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n50/seed_0/leaf_node_order.txt",
+    "logits_crc_cal": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/logits/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n50/seed_0/logits_crc_cal.npy",
+    "logits_temp_cal": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/logits/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n50/seed_0/logits_temp_cal.npy",
+    "logits_test": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/logits/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n50/seed_0/logits_test.npy",
+    "model": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/models/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n50/seed_0/logreg_model.pkl",
+    "temp_cal_cell_ids": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/metadata/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n50/seed_0/temp_cal_cell_ids.txt",
+    "temp_cal_label_indices": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/metadata/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n50/seed_0/temp_cal_label_indices.npy",
+    "test_cell_ids": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/metadata/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n50/seed_0/test_cell_ids.txt",
+    "test_label_indices": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/metadata/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n50/seed_0/test_label_indices.npy",
+    "train_cell_ids": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/metadata/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n50/seed_0/train_cell_ids.txt",
+    "train_label_indices": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/metadata/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n50/seed_0/train_label_indices.npy",
+    "training_qc": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/metadata/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n50/seed_0/training_qc.json"
+  },
+  "peak_memory_gb": 0.5607566833496094,
+  "preprocessing": {
+    "counts_layer": "",
+    "hvg_train_source": "all_cells_pilot",
+    "mode": "log1p_hvg",
+    "n_hvg_requested": 3000,
+    "n_hvg_selected": 3000,
+    "normalization_target_sum": 10000.0,
+    "prefer_raw": true
+  },
+  "runtime_seconds": 22.32083249092102,
+  "seed": 0,
+  "software": {
+    "anndata": "0.10.8",
+    "joblib": "1.5.2",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "platform": "Linux-5.14.0-503.11.1.el9_5.x86_64-x86_64-with-glibc2.34",
+    "python": "3.9.25 (main, Mar 26 2026, 00:00:00)  [GCC 11.5.0 20240719 (Red Hat 11.5.0-11)]",
+    "scikit_learn": "1.6.1",
+    "scipy": "1.13.1"
+  },
+  "split_dir": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/splits/hlca_pilot_10000_target_calibrated/Banovich_Kropski_2020/n_per_leaf_50/seed_0",
+  "split_metrics_raw_softmax": {
+    "crc_cal": {
+      "n_cells": 330,
+      "raw_softmax_nll": 0.3371889645199961,
+      "top1_accuracy": 0.896969696969697
+    },
+    "temp_cal": {
+      "n_cells": 618,
+      "raw_softmax_nll": 0.23333341555051168,
+      "top1_accuracy": 0.9385113268608414
+    },
+    "test": {
+      "n_cells": 171,
+      "raw_softmax_nll": 0.29623419256331296,
+      "top1_accuracy": 0.9064327485380117
+    }
+  },
+  "split_sizes": {
+    "crc_cal": 330,
+    "temp_cal": 618,
+    "test": 171,
+    "train": 3690
+  }
+}

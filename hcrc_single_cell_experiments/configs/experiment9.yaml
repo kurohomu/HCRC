@@ -1,0 +1,42 @@
+schema_version: 1
+description: Main Experiment 9, greedy compression versus exact DP compression.
+
+datasets:
+  - name: hlca_pilot_10000
+    display_name: HLCA pilot
+    role: local_verification
+    seeds: [0]
+
+primary_alpha: 0.10
+alpha_grid: [0.01, 0.025, 0.05, 0.10, 0.20]
+
+score_source_policy:
+  allowed:
+    - calibrated
+  formal_required: calibrated
+
+methods:
+  - method: leaf_crc
+    label: Leaf-CRC
+  - method: hcrc_compress
+    label: HCRC-Compress
+    w: 0.5
+
+compression_ablation:
+  alpha_grid: [0.01, 0.025, 0.05, 0.10, 0.20]
+  w_grid: [0.5]
+  greedy_methods:
+    - bottom_up
+    - complete_sibling
+
+outputs:
+  metrics_dir: metrics
+  metadata_dir: metadata
+  prediction_sets_dir: prediction_sets
+  calibrated_probs_dir: calibrated_probs
+  results_dir: results/main
+  tables_dir: tables
+  figures_dir: figures/main
+  supp_figures_dir: figures/supp
+  logs_dir: logs
+  write_figure: true

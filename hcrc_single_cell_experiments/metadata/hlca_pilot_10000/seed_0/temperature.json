@@ -1,0 +1,55 @@
+{
+  "dataset_name": "hlca_pilot_10000",
+  "dataset_version": "hlca_full_cellxgene_2024-06-09_pilot_seed0",
+  "metrics": {
+    "crc_cal": {
+      "ece_after": 0.04027316174400383,
+      "ece_before": 0.030285664592216308,
+      "n_cells": 670,
+      "nll_after": 0.3319832980632782,
+      "nll_before": 0.32067787647247314
+    },
+    "temp_cal": {
+      "ece_after": 0.023760562360411644,
+      "ece_before": 0.029929057575871637,
+      "n_cells": 477,
+      "nll_after": 0.180527463555336,
+      "nll_before": 0.18497401475906372
+    },
+    "test": {
+      "ece_after": 0.03004840572967251,
+      "ece_before": 0.030323100966565764,
+      "n_cells": 680,
+      "nll_after": 0.2957037091255188,
+      "nll_before": 0.2896925210952759
+    }
+  },
+  "ontology_version": "cl_2026-03-26_hlca_pilot_10000",
+  "optimizer": {
+    "lower_log_temperature": -2.995732273553991,
+    "optimizer_fun": 0.180527463555336,
+    "optimizer_message": "Solution found.",
+    "optimizer_nfev": 20,
+    "optimizer_success": true,
+    "upper_log_temperature": 2.995732273553991
+  },
+  "outputs": {
+    "probs_crc_cal": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/calibrated_probs/hlca_pilot_10000/seed_0/probs_crc_cal.npy",
+    "probs_temp_cal": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/calibrated_probs/hlca_pilot_10000/seed_0/probs_temp_cal.npy",
+    "probs_test": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/calibrated_probs/hlca_pilot_10000/seed_0/probs_test.npy",
+    "reliability_figure": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/figures/calibration/hlca_pilot_10000_seed_0_reliability.pdf",
+    "reliability_table": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/metadata/hlca_pilot_10000/seed_0/temperature_reliability.tsv"
+  },
+  "peak_memory_gb": 0.14794921875,
+  "runtime_seconds": 1.24507474899292,
+  "seed": 0,
+  "software": {
+    "matplotlib": "3.9.4",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "platform": "Linux-5.14.0-503.11.1.el9_5.x86_64-x86_64-with-glibc2.34",
+    "python": "3.9.25 (main, Mar 26 2026, 00:00:00)  [GCC 11.5.0 20240719 (Red Hat 11.5.0-11)]",
+    "scipy": "1.13.1"
+  },
+  "temperature": 0.8544979523407952
+}

@@ -1,0 +1,14 @@
+{
+  "git_sha": "",
+  "timestamp_utc": "2026-05-27T22:31:08+00:00",
+  "python_version": "3.9.25 (main, Mar 26 2026, 00:00:00) \n[GCC 11.5.0 20240719 (Red Hat 11.5.0-11)]",
+  "package_versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "torch": "2.8.0",
+    "pandas": "1.5.3",
+    "matplotlib": "3.9.4",
+    "popv": "0.4.2",
+    "scanpy": "1.10.3"
+  }
+}

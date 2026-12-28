@@ -1,0 +1,13 @@
+experiment: pbmc_optional
+description: Optional broad-source CELLxGENE immune/PBMC data-source configuration.
+data_source_registry: configs/data_sources.yaml
+selected_sources:
+  - cellxgene_pbmc_optional
+primary_source: cellxgene_pbmc_optional
+status: optional_after_hlca_and_tabula
+download_policy:
+  default_mode: query_plan_only
+  allow_census_query_download: false
+  reason: >
+    This is not part of the first full experiment. Use only after primary and
+    secondary benchmarks are stable.

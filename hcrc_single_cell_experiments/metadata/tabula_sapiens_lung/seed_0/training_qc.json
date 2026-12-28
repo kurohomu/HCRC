@@ -1,0 +1,14 @@
+{
+  "dataset_name": "tabula_sapiens_lung",
+  "n_cells": 21397,
+  "n_classes": 29,
+  "n_hvg": 3000,
+  "split_counts": {
+    "train": 12838,
+    "temp_cal": 2140,
+    "crc_cal": 3209,
+    "test": 3210
+  },
+  "temperature": 1.841874250351492,
+  "test_top1_accuracy": 0.883177570093458
+}

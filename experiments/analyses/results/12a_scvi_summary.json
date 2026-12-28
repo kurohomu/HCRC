@@ -1,0 +1,18 @@
+{
+ "scvi_none": {
+  "temperature": 1.0518693659886198,
+  "top1_error_pool": 0.06514144380893493,
+  "study_accuracy_pool": 0.7422476426031844,
+  "study_majority_pool": 0.11686504869377029
+ },
+ "scvi_study": {
+  "temperature": 1.0409830303431746,
+  "top1_error_pool": 0.0658525274385531,
+  "study_accuracy_pool": 0.332045138352141,
+  "study_majority_pool": 0.11686504869377029
+ },
+ "paper": {
+  "top1_error_pool": 0.08607203586334827
+ },
+ "study_from_cell_type_pool": 0.24476735198639665
+}

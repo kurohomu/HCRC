@@ -1,0 +1,36 @@
+{
+  "seed": 0,
+  "alpha_grid": [
+    0.005,
+    0.01,
+    0.025,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "methods": [
+    "topk",
+    "leaf_crc",
+    "hcrc_compress",
+    "hcrc_cover"
+  ],
+  "w": 0.5,
+  "topk_k": 5,
+  "calibration_rule": "paper",
+  "nonconformity": {
+    "type": "thr",
+    "aps_u": 0.5,
+    "raps_kappa": 1,
+    "raps_eta": 0.01
+  },
+  "reps": 100,
+  "n_cal": 670,
+  "n_pool": 1350,
+  "score_dir": "hcrc_single_cell_experiments/calibrated_probs/hlca_pilot_10000/seed_0",
+  "split_dir": "hcrc_single_cell_experiments/splits/hlca_pilot_10000/seed_0",
+  "adata_path": "hcrc_single_cell_experiments/data_processed/hlca_pilot_10000_log1p_hvg.h5ad",
+  "tree_path": "hcrc_single_cell_experiments/ontology/hlca_pilot_10000_tree.json"
+}

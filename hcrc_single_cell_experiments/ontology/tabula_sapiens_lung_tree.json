@@ -1,0 +1,2696 @@
+{
+  "dataset_name": "tabula_sapiens_lung",
+  "metadata": {
+    "source": "obo-based custom builder",
+    "n_classes": 29
+  },
+  "root": "CL:0000000",
+  "root_name": "cell",
+  "nodes": [
+    {
+      "node_id": "CL:0000000",
+      "node_name": "cell",
+      "depth": 0,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 29,
+      "cell_ontology_id": "CL:0000000",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000036",
+      "node_name": "epithelial fate stem cell",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000036",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000066",
+      "node_name": "epithelial cell",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 3,
+      "cell_ontology_id": "CL:0000066",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000071",
+      "node_name": "blood vessel endothelial cell",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 2,
+      "cell_ontology_id": "CL:0000071",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000075",
+      "node_name": "columnar/cuboidal epithelial cell",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000075",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000076",
+      "node_name": "squamous epithelial cell",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000076",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000081",
+      "node_name": "blood cell",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 2,
+      "cell_ontology_id": "CL:0000081",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000084",
+      "node_name": "T cell",
+      "depth": 5,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 3,
+      "cell_ontology_id": "CL:0000084",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000094",
+      "node_name": "granulocyte",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 2,
+      "cell_ontology_id": "CL:0000094",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000113",
+      "node_name": "mononuclear phagocyte",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000113",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000115",
+      "node_name": "endothelial cell",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 4,
+      "cell_ontology_id": "CL:0000115",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000151",
+      "node_name": "secretory cell",
+      "depth": 1,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 2,
+      "cell_ontology_id": "CL:0000151",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000157",
+      "node_name": "surfactant secreting cell",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000157",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000158",
+      "node_name": "club cell",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000158",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000160",
+      "node_name": "goblet cell",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000160",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000183",
+      "node_name": "contractile cell",
+      "depth": 1,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 2,
+      "cell_ontology_id": "CL:0000183",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000187",
+      "node_name": "muscle cell",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000187",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000192",
+      "node_name": "smooth muscle cell",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000192",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000219",
+      "node_name": "motile cell",
+      "depth": 1,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000219",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000226",
+      "node_name": "single nucleate cell",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 6,
+      "cell_ontology_id": "CL:0000226",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000235",
+      "node_name": "macrophage",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000235",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000236",
+      "node_name": "B cell",
+      "depth": 6,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000236",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000255",
+      "node_name": "eukaryotic cell",
+      "depth": 1,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 16,
+      "cell_ontology_id": "CL:0000255",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000359",
+      "node_name": "vascular associated smooth muscle cell",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000359",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000518",
+      "node_name": "phagocyte (sensu Vertebrata)",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000518",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000542",
+      "node_name": "lymphocyte",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 6,
+      "cell_ontology_id": "CL:0000542",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000576",
+      "node_name": "monocyte",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 4,
+      "cell_ontology_id": "CL:0000576",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000623",
+      "node_name": "natural killer cell",
+      "depth": 7,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000623",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000624",
+      "node_name": "CD4-positive, alpha-beta T cell",
+      "depth": 8,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000624",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000625",
+      "node_name": "CD8-positive, alpha-beta T cell",
+      "depth": 8,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000625",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000630",
+      "node_name": "supporting cell",
+      "depth": 1,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000630",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000646",
+      "node_name": "basal cell",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000646",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000669",
+      "node_name": "pericyte",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000669",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000738",
+      "node_name": "leukocyte",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000738",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000766",
+      "node_name": "myeloid leukocyte",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000766",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000767",
+      "node_name": "basophil",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000767",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000775",
+      "node_name": "neutrophil",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000775",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000782",
+      "node_name": "myeloid dendritic cell",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000782",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000786",
+      "node_name": "plasma cell",
+      "depth": 7,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000786",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000789",
+      "node_name": "alpha-beta T cell",
+      "depth": 6,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 3,
+      "cell_ontology_id": "CL:0000789",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000791",
+      "node_name": "mature alpha-beta T cell",
+      "depth": 7,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 3,
+      "cell_ontology_id": "CL:0000791",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000814",
+      "node_name": "mature NK T cell",
+      "depth": 8,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000814",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000842",
+      "node_name": "mononuclear leukocyte",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 6,
+      "cell_ontology_id": "CL:0000842",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000860",
+      "node_name": "classical monocyte",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000860",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000875",
+      "node_name": "non-classical monocyte",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000875",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000945",
+      "node_name": "lymphocyte of B lineage",
+      "depth": 5,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 2,
+      "cell_ontology_id": "CL:0000945",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000946",
+      "node_name": "antibody secreting cell",
+      "depth": 6,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000946",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0000988",
+      "node_name": "hematopoietic cell",
+      "depth": 1,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 2,
+      "cell_ontology_id": "CL:0000988",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0001065",
+      "node_name": "innate lymphoid cell",
+      "depth": 5,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0001065",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0001067",
+      "node_name": "group 1 innate lymphoid cell",
+      "depth": 6,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0001067",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0002062",
+      "node_name": "pulmonary alveolar type 1 cell",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002062",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0002063",
+      "node_name": "pulmonary alveolar type 2 cell",
+      "depth": 5,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002063",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0002076",
+      "node_name": "endo-epithelial cell",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002076",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0002138",
+      "node_name": "endothelial cell of lymphatic vessel",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002138",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0002139",
+      "node_name": "endothelial cell of vascular tree",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 3,
+      "cell_ontology_id": "CL:0002139",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0002144",
+      "node_name": "capillary endothelial cell",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002144",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0002241",
+      "node_name": "pulmonary interstitial fibroblast",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002241",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0002368",
+      "node_name": "respiratory tract epithelial cell",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002368",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0002370",
+      "node_name": "respiratory tract goblet cell",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002370",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0002393",
+      "node_name": "intermediate monocyte",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002393",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0002503",
+      "node_name": "adventitial cell",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002503",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0002543",
+      "node_name": "vein endothelial cell",
+      "depth": 5,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002543",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0002598",
+      "node_name": "bronchial smooth muscle cell",
+      "depth": 6,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002598",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0002653",
+      "node_name": "squamous endothelial cell",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002653",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0008000",
+      "node_name": "non-striated muscle cell",
+      "depth": 3,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0008000",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0011026",
+      "node_name": "progenitor cell",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 4,
+      "cell_ontology_id": "CL:0011026",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0011115",
+      "node_name": "precursor cell",
+      "depth": 1,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 4,
+      "cell_ontology_id": "CL:0011115",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0019019",
+      "node_name": "tracheobronchial smooth muscle cell",
+      "depth": 5,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0019019",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:0020029",
+      "node_name": "cuboidal epithelial cell",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0020029",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:1000271",
+      "node_name": "lung multiciliated epithelial cell",
+      "depth": 6,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:1000271",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:1000413",
+      "node_name": "endothelial cell of artery",
+      "depth": 5,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:1000413",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:1100001",
+      "node_name": "secretory epithelial cell",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:1100001",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:4028006",
+      "node_name": "alveolar adventitial fibroblast",
+      "depth": 4,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:4028006",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:4030031",
+      "node_name": "interstitial cell",
+      "depth": 2,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:4030031",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:4030034",
+      "node_name": "respiratory tract multiciliated cell",
+      "depth": 5,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:4030034",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "CL:4033054",
+      "node_name": "perivascular cell",
+      "depth": 1,
+      "is_leaf": false,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:4033054",
+      "cell_type_harmonized": "",
+      "node_type": "ontology"
+    },
+    {
+      "node_id": "leaf:B%20cell",
+      "node_name": "B cell",
+      "depth": 7,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000236",
+      "cell_type_harmonized": "B cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:CD4-positive%2C%20alpha-beta%20T%20cell",
+      "node_name": "CD4-positive, alpha-beta T cell",
+      "depth": 9,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000624",
+      "cell_type_harmonized": "CD4-positive, alpha-beta T cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:CD8-positive%2C%20alpha-beta%20T%20cell",
+      "node_name": "CD8-positive, alpha-beta T cell",
+      "depth": 9,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000625",
+      "cell_type_harmonized": "CD8-positive, alpha-beta T cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:adventitial%20cell",
+      "node_name": "adventitial cell",
+      "depth": 3,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002503",
+      "cell_type_harmonized": "adventitial cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:alveolar%20adventitial%20fibroblast",
+      "node_name": "alveolar adventitial fibroblast",
+      "depth": 5,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:4028006",
+      "cell_type_harmonized": "alveolar adventitial fibroblast",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:basal%20cell",
+      "node_name": "basal cell",
+      "depth": 4,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000646",
+      "cell_type_harmonized": "basal cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:basophil",
+      "node_name": "basophil",
+      "depth": 5,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000767",
+      "cell_type_harmonized": "basophil",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:bronchial%20smooth%20muscle%20cell",
+      "node_name": "bronchial smooth muscle cell",
+      "depth": 7,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002598",
+      "cell_type_harmonized": "bronchial smooth muscle cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:capillary%20endothelial%20cell",
+      "node_name": "capillary endothelial cell",
+      "depth": 5,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002144",
+      "cell_type_harmonized": "capillary endothelial cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:classical%20monocyte",
+      "node_name": "classical monocyte",
+      "depth": 5,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000860",
+      "cell_type_harmonized": "classical monocyte",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:club%20cell",
+      "node_name": "club cell",
+      "depth": 4,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000158",
+      "cell_type_harmonized": "club cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:endothelial%20cell%20of%20artery",
+      "node_name": "endothelial cell of artery",
+      "depth": 6,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:1000413",
+      "cell_type_harmonized": "endothelial cell of artery",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:endothelial%20cell%20of%20lymphatic%20vessel",
+      "node_name": "endothelial cell of lymphatic vessel",
+      "depth": 5,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002138",
+      "cell_type_harmonized": "endothelial cell of lymphatic vessel",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:intermediate%20monocyte",
+      "node_name": "intermediate monocyte",
+      "depth": 5,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002393",
+      "cell_type_harmonized": "intermediate monocyte",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:lung%20multiciliated%20epithelial%20cell",
+      "node_name": "lung multiciliated epithelial cell",
+      "depth": 7,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:1000271",
+      "cell_type_harmonized": "lung multiciliated epithelial cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:macrophage",
+      "node_name": "macrophage",
+      "depth": 5,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000235",
+      "cell_type_harmonized": "macrophage",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:mature%20NK%20T%20cell",
+      "node_name": "mature NK T cell",
+      "depth": 9,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000814",
+      "cell_type_harmonized": "mature NK T cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:monocyte",
+      "node_name": "monocyte",
+      "depth": 4,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000576",
+      "cell_type_harmonized": "monocyte",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:myeloid%20dendritic%20cell",
+      "node_name": "myeloid dendritic cell",
+      "depth": 5,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000782",
+      "cell_type_harmonized": "myeloid dendritic cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:natural%20killer%20cell",
+      "node_name": "natural killer cell",
+      "depth": 8,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000623",
+      "cell_type_harmonized": "natural killer cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:neutrophil",
+      "node_name": "neutrophil",
+      "depth": 5,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000775",
+      "cell_type_harmonized": "neutrophil",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:non-classical%20monocyte",
+      "node_name": "non-classical monocyte",
+      "depth": 5,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000875",
+      "cell_type_harmonized": "non-classical monocyte",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:pericyte",
+      "node_name": "pericyte",
+      "depth": 3,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000669",
+      "cell_type_harmonized": "pericyte",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:plasma%20cell",
+      "node_name": "plasma cell",
+      "depth": 8,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000786",
+      "cell_type_harmonized": "plasma cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:pulmonary%20alveolar%20type%201%20cell",
+      "node_name": "pulmonary alveolar type 1 cell",
+      "depth": 5,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002062",
+      "cell_type_harmonized": "pulmonary alveolar type 1 cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:pulmonary%20alveolar%20type%202%20cell",
+      "node_name": "pulmonary alveolar type 2 cell",
+      "depth": 6,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002063",
+      "cell_type_harmonized": "pulmonary alveolar type 2 cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:respiratory%20tract%20goblet%20cell",
+      "node_name": "respiratory tract goblet cell",
+      "depth": 5,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002370",
+      "cell_type_harmonized": "respiratory tract goblet cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:vascular%20associated%20smooth%20muscle%20cell",
+      "node_name": "vascular associated smooth muscle cell",
+      "depth": 3,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0000359",
+      "cell_type_harmonized": "vascular associated smooth muscle cell",
+      "node_type": "leaf"
+    },
+    {
+      "node_id": "leaf:vein%20endothelial%20cell",
+      "node_name": "vein endothelial cell",
+      "depth": 6,
+      "is_leaf": true,
+      "n_cells": 0,
+      "n_descendant_leaves": 1,
+      "cell_ontology_id": "CL:0002543",
+      "cell_type_harmonized": "vein endothelial cell",
+      "node_type": "leaf"
+    }
+  ],
+  "edges": [
+    {
+      "child_id": "CL:1000413",
+      "child_name": "endothelial cell of artery",
+      "parent_id": "CL:0000071",
+      "parent_name": "blood vessel endothelial cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000071",
+      "child_name": "blood vessel endothelial cell",
+      "parent_id": "CL:0002139",
+      "parent_name": "endothelial cell of vascular tree",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0002139",
+      "child_name": "endothelial cell of vascular tree",
+      "parent_id": "CL:0000115",
+      "parent_name": "endothelial cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000115",
+      "child_name": "endothelial cell",
+      "parent_id": "CL:0000255",
+      "parent_name": "eukaryotic cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000255",
+      "child_name": "eukaryotic cell",
+      "parent_id": "CL:0000000",
+      "parent_name": "cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000875",
+      "child_name": "non-classical monocyte",
+      "parent_id": "CL:0000576",
+      "parent_name": "monocyte",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000576",
+      "child_name": "monocyte",
+      "parent_id": "CL:0011026",
+      "parent_name": "progenitor cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0011026",
+      "child_name": "progenitor cell",
+      "parent_id": "CL:0011115",
+      "parent_name": "precursor cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0011115",
+      "child_name": "precursor cell",
+      "parent_id": "CL:0000000",
+      "parent_name": "cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000775",
+      "child_name": "neutrophil",
+      "parent_id": "CL:0000094",
+      "parent_name": "granulocyte",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000094",
+      "child_name": "granulocyte",
+      "parent_id": "CL:0000081",
+      "parent_name": "blood cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000081",
+      "child_name": "blood cell",
+      "parent_id": "CL:0000988",
+      "parent_name": "hematopoietic cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000988",
+      "child_name": "hematopoietic cell",
+      "parent_id": "CL:0000000",
+      "parent_name": "cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000235",
+      "child_name": "macrophage",
+      "parent_id": "CL:0000113",
+      "parent_name": "mononuclear phagocyte",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000113",
+      "child_name": "mononuclear phagocyte",
+      "parent_id": "CL:0000518",
+      "parent_name": "phagocyte (sensu Vertebrata)",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000518",
+      "child_name": "phagocyte (sensu Vertebrata)",
+      "parent_id": "CL:0000255",
+      "parent_name": "eukaryotic cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000786",
+      "child_name": "plasma cell",
+      "parent_id": "CL:0000946",
+      "parent_name": "antibody secreting cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000946",
+      "child_name": "antibody secreting cell",
+      "parent_id": "CL:0000945",
+      "parent_name": "lymphocyte of B lineage",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000945",
+      "child_name": "lymphocyte of B lineage",
+      "parent_id": "CL:0000542",
+      "parent_name": "lymphocyte",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000542",
+      "child_name": "lymphocyte",
+      "parent_id": "CL:0000842",
+      "parent_name": "mononuclear leukocyte",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000842",
+      "child_name": "mononuclear leukocyte",
+      "parent_id": "CL:0000226",
+      "parent_name": "single nucleate cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000226",
+      "child_name": "single nucleate cell",
+      "parent_id": "CL:0000255",
+      "parent_name": "eukaryotic cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000860",
+      "child_name": "classical monocyte",
+      "parent_id": "CL:0000576",
+      "parent_name": "monocyte",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0002370",
+      "child_name": "respiratory tract goblet cell",
+      "parent_id": "CL:0000160",
+      "parent_name": "goblet cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000160",
+      "child_name": "goblet cell",
+      "parent_id": "CL:1100001",
+      "parent_name": "secretory epithelial cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:1100001",
+      "child_name": "secretory epithelial cell",
+      "parent_id": "CL:0000151",
+      "parent_name": "secretory cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000151",
+      "child_name": "secretory cell",
+      "parent_id": "CL:0000000",
+      "parent_name": "cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0002063",
+      "child_name": "pulmonary alveolar type 2 cell",
+      "parent_id": "CL:0020029",
+      "parent_name": "cuboidal epithelial cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0020029",
+      "child_name": "cuboidal epithelial cell",
+      "parent_id": "CL:0000075",
+      "parent_name": "columnar/cuboidal epithelial cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000075",
+      "child_name": "columnar/cuboidal epithelial cell",
+      "parent_id": "CL:0000066",
+      "parent_name": "epithelial cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000066",
+      "child_name": "epithelial cell",
+      "parent_id": "CL:0000255",
+      "parent_name": "eukaryotic cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0002062",
+      "child_name": "pulmonary alveolar type 1 cell",
+      "parent_id": "CL:0000076",
+      "parent_name": "squamous epithelial cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000076",
+      "child_name": "squamous epithelial cell",
+      "parent_id": "CL:0000066",
+      "parent_name": "epithelial cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000669",
+      "child_name": "pericyte",
+      "parent_id": "CL:0000183",
+      "parent_name": "contractile cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000183",
+      "child_name": "contractile cell",
+      "parent_id": "CL:0000000",
+      "parent_name": "cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:4028006",
+      "child_name": "alveolar adventitial fibroblast",
+      "parent_id": "CL:0002241",
+      "parent_name": "pulmonary interstitial fibroblast",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0002241",
+      "child_name": "pulmonary interstitial fibroblast",
+      "parent_id": "CL:4030031",
+      "parent_name": "interstitial cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:4030031",
+      "child_name": "interstitial cell",
+      "parent_id": "CL:0000255",
+      "parent_name": "eukaryotic cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:1000271",
+      "child_name": "lung multiciliated epithelial cell",
+      "parent_id": "CL:4030034",
+      "parent_name": "respiratory tract multiciliated cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:4030034",
+      "child_name": "respiratory tract multiciliated cell",
+      "parent_id": "CL:0002368",
+      "parent_name": "respiratory tract epithelial cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0002368",
+      "child_name": "respiratory tract epithelial cell",
+      "parent_id": "CL:0002076",
+      "parent_name": "endo-epithelial cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0002076",
+      "child_name": "endo-epithelial cell",
+      "parent_id": "CL:0000066",
+      "parent_name": "epithelial cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000646",
+      "child_name": "basal cell",
+      "parent_id": "CL:0000036",
+      "parent_name": "epithelial fate stem cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000036",
+      "child_name": "epithelial fate stem cell",
+      "parent_id": "CL:0000255",
+      "parent_name": "eukaryotic cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0002144",
+      "child_name": "capillary endothelial cell",
+      "parent_id": "CL:0002653",
+      "parent_name": "squamous endothelial cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0002653",
+      "child_name": "squamous endothelial cell",
+      "parent_id": "CL:0000115",
+      "parent_name": "endothelial cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000625",
+      "child_name": "CD8-positive, alpha-beta T cell",
+      "parent_id": "CL:0000791",
+      "parent_name": "mature alpha-beta T cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000791",
+      "child_name": "mature alpha-beta T cell",
+      "parent_id": "CL:0000789",
+      "parent_name": "alpha-beta T cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000789",
+      "child_name": "alpha-beta T cell",
+      "parent_id": "CL:0000084",
+      "parent_name": "T cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000084",
+      "child_name": "T cell",
+      "parent_id": "CL:0000542",
+      "parent_name": "lymphocyte",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0002598",
+      "child_name": "bronchial smooth muscle cell",
+      "parent_id": "CL:0019019",
+      "parent_name": "tracheobronchial smooth muscle cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0019019",
+      "child_name": "tracheobronchial smooth muscle cell",
+      "parent_id": "CL:0000192",
+      "parent_name": "smooth muscle cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000192",
+      "child_name": "smooth muscle cell",
+      "parent_id": "CL:0008000",
+      "parent_name": "non-striated muscle cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0008000",
+      "child_name": "non-striated muscle cell",
+      "parent_id": "CL:0000187",
+      "parent_name": "muscle cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000187",
+      "child_name": "muscle cell",
+      "parent_id": "CL:0000183",
+      "parent_name": "contractile cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0002543",
+      "child_name": "vein endothelial cell",
+      "parent_id": "CL:0000071",
+      "parent_name": "blood vessel endothelial cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0002503",
+      "child_name": "adventitial cell",
+      "parent_id": "CL:0000630",
+      "parent_name": "supporting cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000630",
+      "child_name": "supporting cell",
+      "parent_id": "CL:0000000",
+      "parent_name": "cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000236",
+      "child_name": "B cell",
+      "parent_id": "CL:0000945",
+      "parent_name": "lymphocyte of B lineage",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000624",
+      "child_name": "CD4-positive, alpha-beta T cell",
+      "parent_id": "CL:0000791",
+      "parent_name": "mature alpha-beta T cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000158",
+      "child_name": "club cell",
+      "parent_id": "CL:0000157",
+      "parent_name": "surfactant secreting cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000157",
+      "child_name": "surfactant secreting cell",
+      "parent_id": "CL:0000151",
+      "parent_name": "secretory cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000767",
+      "child_name": "basophil",
+      "parent_id": "CL:0000094",
+      "parent_name": "granulocyte",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000782",
+      "child_name": "myeloid dendritic cell",
+      "parent_id": "CL:0000766",
+      "parent_name": "myeloid leukocyte",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000766",
+      "child_name": "myeloid leukocyte",
+      "parent_id": "CL:0000738",
+      "parent_name": "leukocyte",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000738",
+      "child_name": "leukocyte",
+      "parent_id": "CL:0000219",
+      "parent_name": "motile cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000219",
+      "child_name": "motile cell",
+      "parent_id": "CL:0000000",
+      "parent_name": "cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0002393",
+      "child_name": "intermediate monocyte",
+      "parent_id": "CL:0000576",
+      "parent_name": "monocyte",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000623",
+      "child_name": "natural killer cell",
+      "parent_id": "CL:0001067",
+      "parent_name": "group 1 innate lymphoid cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0001067",
+      "child_name": "group 1 innate lymphoid cell",
+      "parent_id": "CL:0001065",
+      "parent_name": "innate lymphoid cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0001065",
+      "child_name": "innate lymphoid cell",
+      "parent_id": "CL:0000542",
+      "parent_name": "lymphocyte",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0002138",
+      "child_name": "endothelial cell of lymphatic vessel",
+      "parent_id": "CL:0002139",
+      "parent_name": "endothelial cell of vascular tree",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000359",
+      "child_name": "vascular associated smooth muscle cell",
+      "parent_id": "CL:4033054",
+      "parent_name": "perivascular cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:4033054",
+      "child_name": "perivascular cell",
+      "parent_id": "CL:0000000",
+      "parent_name": "cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "CL:0000814",
+      "child_name": "mature NK T cell",
+      "parent_id": "CL:0000791",
+      "parent_name": "mature alpha-beta T cell",
+      "relation": "is_a_tree_parent"
+    },
+    {
+      "child_id": "leaf:endothelial%20cell%20of%20artery",
+      "child_name": "endothelial cell of artery",
+      "parent_id": "CL:1000413",
+      "parent_name": "endothelial cell of artery",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:non-classical%20monocyte",
+      "child_name": "non-classical monocyte",
+      "parent_id": "CL:0000875",
+      "parent_name": "non-classical monocyte",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:neutrophil",
+      "child_name": "neutrophil",
+      "parent_id": "CL:0000775",
+      "parent_name": "neutrophil",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:macrophage",
+      "child_name": "macrophage",
+      "parent_id": "CL:0000235",
+      "parent_name": "macrophage",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:plasma%20cell",
+      "child_name": "plasma cell",
+      "parent_id": "CL:0000786",
+      "parent_name": "plasma cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:classical%20monocyte",
+      "child_name": "classical monocyte",
+      "parent_id": "CL:0000860",
+      "parent_name": "classical monocyte",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:respiratory%20tract%20goblet%20cell",
+      "child_name": "respiratory tract goblet cell",
+      "parent_id": "CL:0002370",
+      "parent_name": "respiratory tract goblet cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:pulmonary%20alveolar%20type%202%20cell",
+      "child_name": "pulmonary alveolar type 2 cell",
+      "parent_id": "CL:0002063",
+      "parent_name": "pulmonary alveolar type 2 cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:pulmonary%20alveolar%20type%201%20cell",
+      "child_name": "pulmonary alveolar type 1 cell",
+      "parent_id": "CL:0002062",
+      "parent_name": "pulmonary alveolar type 1 cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:pericyte",
+      "child_name": "pericyte",
+      "parent_id": "CL:0000669",
+      "parent_name": "pericyte",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:alveolar%20adventitial%20fibroblast",
+      "child_name": "alveolar adventitial fibroblast",
+      "parent_id": "CL:4028006",
+      "parent_name": "alveolar adventitial fibroblast",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:lung%20multiciliated%20epithelial%20cell",
+      "child_name": "lung multiciliated epithelial cell",
+      "parent_id": "CL:1000271",
+      "parent_name": "lung multiciliated epithelial cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:basal%20cell",
+      "child_name": "basal cell",
+      "parent_id": "CL:0000646",
+      "parent_name": "basal cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:capillary%20endothelial%20cell",
+      "child_name": "capillary endothelial cell",
+      "parent_id": "CL:0002144",
+      "parent_name": "capillary endothelial cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:CD8-positive%2C%20alpha-beta%20T%20cell",
+      "child_name": "CD8-positive, alpha-beta T cell",
+      "parent_id": "CL:0000625",
+      "parent_name": "CD8-positive, alpha-beta T cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:bronchial%20smooth%20muscle%20cell",
+      "child_name": "bronchial smooth muscle cell",
+      "parent_id": "CL:0002598",
+      "parent_name": "bronchial smooth muscle cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:vein%20endothelial%20cell",
+      "child_name": "vein endothelial cell",
+      "parent_id": "CL:0002543",
+      "parent_name": "vein endothelial cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:adventitial%20cell",
+      "child_name": "adventitial cell",
+      "parent_id": "CL:0002503",
+      "parent_name": "adventitial cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:B%20cell",
+      "child_name": "B cell",
+      "parent_id": "CL:0000236",
+      "parent_name": "B cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:CD4-positive%2C%20alpha-beta%20T%20cell",
+      "child_name": "CD4-positive, alpha-beta T cell",
+      "parent_id": "CL:0000624",
+      "parent_name": "CD4-positive, alpha-beta T cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:club%20cell",
+      "child_name": "club cell",
+      "parent_id": "CL:0000158",
+      "parent_name": "club cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:basophil",
+      "child_name": "basophil",
+      "parent_id": "CL:0000767",
+      "parent_name": "basophil",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:myeloid%20dendritic%20cell",
+      "child_name": "myeloid dendritic cell",
+      "parent_id": "CL:0000782",
+      "parent_name": "myeloid dendritic cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:intermediate%20monocyte",
+      "child_name": "intermediate monocyte",
+      "parent_id": "CL:0002393",
+      "parent_name": "intermediate monocyte",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:natural%20killer%20cell",
+      "child_name": "natural killer cell",
+      "parent_id": "CL:0000623",
+      "parent_name": "natural killer cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:endothelial%20cell%20of%20lymphatic%20vessel",
+      "child_name": "endothelial cell of lymphatic vessel",
+      "parent_id": "CL:0002138",
+      "parent_name": "endothelial cell of lymphatic vessel",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:vascular%20associated%20smooth%20muscle%20cell",
+      "child_name": "vascular associated smooth muscle cell",
+      "parent_id": "CL:0000359",
+      "parent_name": "vascular associated smooth muscle cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:mature%20NK%20T%20cell",
+      "child_name": "mature NK T cell",
+      "parent_id": "CL:0000814",
+      "parent_name": "mature NK T cell",
+      "relation": "leaf_attachment"
+    },
+    {
+      "child_id": "leaf:monocyte",
+      "child_name": "monocyte",
+      "parent_id": "CL:0000576",
+      "parent_name": "monocyte",
+      "relation": "leaf_attachment"
+    }
+  ],
+  "parent": {
+    "CL:1000413": "CL:0000071",
+    "CL:0000071": "CL:0002139",
+    "CL:0002139": "CL:0000115",
+    "CL:0000115": "CL:0000255",
+    "CL:0000255": "CL:0000000",
+    "CL:0000875": "CL:0000576",
+    "CL:0000576": "CL:0011026",
+    "CL:0011026": "CL:0011115",
+    "CL:0011115": "CL:0000000",
+    "CL:0000775": "CL:0000094",
+    "CL:0000094": "CL:0000081",
+    "CL:0000081": "CL:0000988",
+    "CL:0000988": "CL:0000000",
+    "CL:0000235": "CL:0000113",
+    "CL:0000113": "CL:0000518",
+    "CL:0000518": "CL:0000255",
+    "CL:0000786": "CL:0000946",
+    "CL:0000946": "CL:0000945",
+    "CL:0000945": "CL:0000542",
+    "CL:0000542": "CL:0000842",
+    "CL:0000842": "CL:0000226",
+    "CL:0000226": "CL:0000255",
+    "CL:0000860": "CL:0000576",
+    "CL:0002370": "CL:0000160",
+    "CL:0000160": "CL:1100001",
+    "CL:1100001": "CL:0000151",
+    "CL:0000151": "CL:0000000",
+    "CL:0002063": "CL:0020029",
+    "CL:0020029": "CL:0000075",
+    "CL:0000075": "CL:0000066",
+    "CL:0000066": "CL:0000255",
+    "CL:0002062": "CL:0000076",
+    "CL:0000076": "CL:0000066",
+    "CL:0000669": "CL:0000183",
+    "CL:0000183": "CL:0000000",
+    "CL:4028006": "CL:0002241",
+    "CL:0002241": "CL:4030031",
+    "CL:4030031": "CL:0000255",
+    "CL:1000271": "CL:4030034",
+    "CL:4030034": "CL:0002368",
+    "CL:0002368": "CL:0002076",
+    "CL:0002076": "CL:0000066",
+    "CL:0000646": "CL:0000036",
+    "CL:0000036": "CL:0000255",
+    "CL:0002144": "CL:0002653",
+    "CL:0002653": "CL:0000115",
+    "CL:0000625": "CL:0000791",
+    "CL:0000791": "CL:0000789",
+    "CL:0000789": "CL:0000084",
+    "CL:0000084": "CL:0000542",
+    "CL:0002598": "CL:0019019",
+    "CL:0019019": "CL:0000192",
+    "CL:0000192": "CL:0008000",
+    "CL:0008000": "CL:0000187",
+    "CL:0000187": "CL:0000183",
+    "CL:0002543": "CL:0000071",
+    "CL:0002503": "CL:0000630",
+    "CL:0000630": "CL:0000000",
+    "CL:0000236": "CL:0000945",
+    "CL:0000624": "CL:0000791",
+    "CL:0000158": "CL:0000157",
+    "CL:0000157": "CL:0000151",
+    "CL:0000767": "CL:0000094",
+    "CL:0000782": "CL:0000766",
+    "CL:0000766": "CL:0000738",
+    "CL:0000738": "CL:0000219",
+    "CL:0000219": "CL:0000000",
+    "CL:0002393": "CL:0000576",
+    "CL:0000623": "CL:0001067",
+    "CL:0001067": "CL:0001065",
+    "CL:0001065": "CL:0000542",
+    "CL:0002138": "CL:0002139",
+    "CL:0000359": "CL:4033054",
+    "CL:4033054": "CL:0000000",
+    "CL:0000814": "CL:0000791",
+    "CL:0000000": null,
+    "leaf:endothelial%20cell%20of%20artery": "CL:1000413",
+    "leaf:non-classical%20monocyte": "CL:0000875",
+    "leaf:neutrophil": "CL:0000775",
+    "leaf:macrophage": "CL:0000235",
+    "leaf:plasma%20cell": "CL:0000786",
+    "leaf:classical%20monocyte": "CL:0000860",
+    "leaf:respiratory%20tract%20goblet%20cell": "CL:0002370",
+    "leaf:pulmonary%20alveolar%20type%202%20cell": "CL:0002063",
+    "leaf:pulmonary%20alveolar%20type%201%20cell": "CL:0002062",
+    "leaf:pericyte": "CL:0000669",
+    "leaf:alveolar%20adventitial%20fibroblast": "CL:4028006",
+    "leaf:lung%20multiciliated%20epithelial%20cell": "CL:1000271",
+    "leaf:basal%20cell": "CL:0000646",
+    "leaf:capillary%20endothelial%20cell": "CL:0002144",
+    "leaf:CD8-positive%2C%20alpha-beta%20T%20cell": "CL:0000625",
+    "leaf:bronchial%20smooth%20muscle%20cell": "CL:0002598",
+    "leaf:vein%20endothelial%20cell": "CL:0002543",
+    "leaf:adventitial%20cell": "CL:0002503",
+    "leaf:B%20cell": "CL:0000236",
+    "leaf:CD4-positive%2C%20alpha-beta%20T%20cell": "CL:0000624",
+    "leaf:club%20cell": "CL:0000158",
+    "leaf:basophil": "CL:0000767",
+    "leaf:myeloid%20dendritic%20cell": "CL:0000782",
+    "leaf:intermediate%20monocyte": "CL:0002393",
+    "leaf:natural%20killer%20cell": "CL:0000623",
+    "leaf:endothelial%20cell%20of%20lymphatic%20vessel": "CL:0002138",
+    "leaf:vascular%20associated%20smooth%20muscle%20cell": "CL:0000359",
+    "leaf:mature%20NK%20T%20cell": "CL:0000814",
+    "leaf:monocyte": "CL:0000576"
+  },
+  "children": {
+    "CL:0000071": [
+      "CL:1000413",
+      "CL:0002543"
+    ],
+    "CL:0002139": [
+      "CL:0000071",
+      "CL:0002138"
+    ],
+    "CL:0000115": [
+      "CL:0002139",
+      "CL:0002653"
+    ],
+    "CL:0000255": [
+      "CL:0000115",
+      "CL:0000518",
+      "CL:0000226",
+      "CL:0000066",
+      "CL:4030031",
+      "CL:0000036"
+    ],
+    "CL:0000000": [
+      "CL:0000255",
+      "CL:0011115",
+      "CL:0000988",
+      "CL:0000151",
+      "CL:0000183",
+      "CL:0000630",
+      "CL:0000219",
+      "CL:4033054"
+    ],
+    "CL:0000576": [
+      "CL:0000875",
+      "CL:0000860",
+      "CL:0002393",
+      "leaf:monocyte"
+    ],
+    "CL:0011026": [
+      "CL:0000576"
+    ],
+    "CL:0011115": [
+      "CL:0011026"
+    ],
+    "CL:0000094": [
+      "CL:0000775",
+      "CL:0000767"
+    ],
+    "CL:0000081": [
+      "CL:0000094"
+    ],
+    "CL:0000988": [
+      "CL:0000081"
+    ],
+    "CL:0000113": [
+      "CL:0000235"
+    ],
+    "CL:0000518": [
+      "CL:0000113"
+    ],
+    "CL:0000946": [
+      "CL:0000786"
+    ],
+    "CL:0000945": [
+      "CL:0000946",
+      "CL:0000236"
+    ],
+    "CL:0000542": [
+      "CL:0000945",
+      "CL:0000084",
+      "CL:0001065"
+    ],
+    "CL:0000842": [
+      "CL:0000542"
+    ],
+    "CL:0000226": [
+      "CL:0000842"
+    ],
+    "CL:0000160": [
+      "CL:0002370"
+    ],
+    "CL:1100001": [
+      "CL:0000160"
+    ],
+    "CL:0000151": [
+      "CL:1100001",
+      "CL:0000157"
+    ],
+    "CL:0020029": [
+      "CL:0002063"
+    ],
+    "CL:0000075": [
+      "CL:0020029"
+    ],
+    "CL:0000066": [
+      "CL:0000075",
+      "CL:0000076",
+      "CL:0002076"
+    ],
+    "CL:0000076": [
+      "CL:0002062"
+    ],
+    "CL:0000183": [
+      "CL:0000669",
+      "CL:0000187"
+    ],
+    "CL:0002241": [
+      "CL:4028006"
+    ],
+    "CL:4030031": [
+      "CL:0002241"
+    ],
+    "CL:4030034": [
+      "CL:1000271"
+    ],
+    "CL:0002368": [
+      "CL:4030034"
+    ],
+    "CL:0002076": [
+      "CL:0002368"
+    ],
+    "CL:0000036": [
+      "CL:0000646"
+    ],
+    "CL:0002653": [
+      "CL:0002144"
+    ],
+    "CL:0000791": [
+      "CL:0000625",
+      "CL:0000624",
+      "CL:0000814"
+    ],
+    "CL:0000789": [
+      "CL:0000791"
+    ],
+    "CL:0000084": [
+      "CL:0000789"
+    ],
+    "CL:0019019": [
+      "CL:0002598"
+    ],
+    "CL:0000192": [
+      "CL:0019019"
+    ],
+    "CL:0008000": [
+      "CL:0000192"
+    ],
+    "CL:0000187": [
+      "CL:0008000"
+    ],
+    "CL:0000630": [
+      "CL:0002503"
+    ],
+    "CL:0000157": [
+      "CL:0000158"
+    ],
+    "CL:0000766": [
+      "CL:0000782"
+    ],
+    "CL:0000738": [
+      "CL:0000766"
+    ],
+    "CL:0000219": [
+      "CL:0000738"
+    ],
+    "CL:0001067": [
+      "CL:0000623"
+    ],
+    "CL:0001065": [
+      "CL:0001067"
+    ],
+    "CL:4033054": [
+      "CL:0000359"
+    ],
+    "CL:1000413": [
+      "leaf:endothelial%20cell%20of%20artery"
+    ],
+    "CL:0000875": [
+      "leaf:non-classical%20monocyte"
+    ],
+    "CL:0000775": [
+      "leaf:neutrophil"
+    ],
+    "CL:0000235": [
+      "leaf:macrophage"
+    ],
+    "CL:0000786": [
+      "leaf:plasma%20cell"
+    ],
+    "CL:0000860": [
+      "leaf:classical%20monocyte"
+    ],
+    "CL:0002370": [
+      "leaf:respiratory%20tract%20goblet%20cell"
+    ],
+    "CL:0002063": [
+      "leaf:pulmonary%20alveolar%20type%202%20cell"
+    ],
+    "CL:0002062": [
+      "leaf:pulmonary%20alveolar%20type%201%20cell"
+    ],
+    "CL:0000669": [
+      "leaf:pericyte"
+    ],
+    "CL:4028006": [
+      "leaf:alveolar%20adventitial%20fibroblast"
+    ],
+    "CL:1000271": [
+      "leaf:lung%20multiciliated%20epithelial%20cell"
+    ],
+    "CL:0000646": [
+      "leaf:basal%20cell"
+    ],
+    "CL:0002144": [
+      "leaf:capillary%20endothelial%20cell"
+    ],
+    "CL:0000625": [
+      "leaf:CD8-positive%2C%20alpha-beta%20T%20cell"
+    ],
+    "CL:0002598": [
+      "leaf:bronchial%20smooth%20muscle%20cell"
+    ],
+    "CL:0002543": [
+      "leaf:vein%20endothelial%20cell"
+    ],
+    "CL:0002503": [
+      "leaf:adventitial%20cell"
+    ],
+    "CL:0000236": [
+      "leaf:B%20cell"
+    ],
+    "CL:0000624": [
+      "leaf:CD4-positive%2C%20alpha-beta%20T%20cell"
+    ],
+    "CL:0000158": [
+      "leaf:club%20cell"
+    ],
+    "CL:0000767": [
+      "leaf:basophil"
+    ],
+    "CL:0000782": [
+      "leaf:myeloid%20dendritic%20cell"
+    ],
+    "CL:0002393": [
+      "leaf:intermediate%20monocyte"
+    ],
+    "CL:0000623": [
+      "leaf:natural%20killer%20cell"
+    ],
+    "CL:0002138": [
+      "leaf:endothelial%20cell%20of%20lymphatic%20vessel"
+    ],
+    "CL:0000359": [
+      "leaf:vascular%20associated%20smooth%20muscle%20cell"
+    ],
+    "CL:0000814": [
+      "leaf:mature%20NK%20T%20cell"
+    ]
+  },
+  "leaves": [
+    "leaf:B%20cell",
+    "leaf:CD4-positive%2C%20alpha-beta%20T%20cell",
+    "leaf:CD8-positive%2C%20alpha-beta%20T%20cell",
+    "leaf:adventitial%20cell",
+    "leaf:alveolar%20adventitial%20fibroblast",
+    "leaf:basal%20cell",
+    "leaf:basophil",
+    "leaf:bronchial%20smooth%20muscle%20cell",
+    "leaf:capillary%20endothelial%20cell",
+    "leaf:classical%20monocyte",
+    "leaf:club%20cell",
+    "leaf:endothelial%20cell%20of%20artery",
+    "leaf:endothelial%20cell%20of%20lymphatic%20vessel",
+    "leaf:intermediate%20monocyte",
+    "leaf:lung%20multiciliated%20epithelial%20cell",
+    "leaf:macrophage",
+    "leaf:mature%20NK%20T%20cell",
+    "leaf:monocyte",
+    "leaf:myeloid%20dendritic%20cell",
+    "leaf:natural%20killer%20cell",
+    "leaf:neutrophil",
+    "leaf:non-classical%20monocyte",
+    "leaf:pericyte",
+    "leaf:plasma%20cell",
+    "leaf:pulmonary%20alveolar%20type%201%20cell",
+    "leaf:pulmonary%20alveolar%20type%202%20cell",
+    "leaf:respiratory%20tract%20goblet%20cell",
+    "leaf:vascular%20associated%20smooth%20muscle%20cell",
+    "leaf:vein%20endothelial%20cell"
+  ],
+  "leaf_covers": {
+    "CL:0000000": [
+      "leaf:endothelial%20cell%20of%20artery",
+      "leaf:vein%20endothelial%20cell",
+      "leaf:endothelial%20cell%20of%20lymphatic%20vessel",
+      "leaf:capillary%20endothelial%20cell",
+      "leaf:macrophage",
+      "leaf:plasma%20cell",
+      "leaf:B%20cell",
+      "leaf:CD8-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:CD4-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:mature%20NK%20T%20cell",
+      "leaf:natural%20killer%20cell",
+      "leaf:pulmonary%20alveolar%20type%202%20cell",
+      "leaf:pulmonary%20alveolar%20type%201%20cell",
+      "leaf:lung%20multiciliated%20epithelial%20cell",
+      "leaf:alveolar%20adventitial%20fibroblast",
+      "leaf:basal%20cell",
+      "leaf:non-classical%20monocyte",
+      "leaf:classical%20monocyte",
+      "leaf:intermediate%20monocyte",
+      "leaf:monocyte",
+      "leaf:neutrophil",
+      "leaf:basophil",
+      "leaf:respiratory%20tract%20goblet%20cell",
+      "leaf:club%20cell",
+      "leaf:pericyte",
+      "leaf:bronchial%20smooth%20muscle%20cell",
+      "leaf:adventitial%20cell",
+      "leaf:myeloid%20dendritic%20cell",
+      "leaf:vascular%20associated%20smooth%20muscle%20cell"
+    ],
+    "CL:0000036": [
+      "leaf:basal%20cell"
+    ],
+    "CL:0000066": [
+      "leaf:pulmonary%20alveolar%20type%202%20cell",
+      "leaf:pulmonary%20alveolar%20type%201%20cell",
+      "leaf:lung%20multiciliated%20epithelial%20cell"
+    ],
+    "CL:0000071": [
+      "leaf:endothelial%20cell%20of%20artery",
+      "leaf:vein%20endothelial%20cell"
+    ],
+    "CL:0000075": [
+      "leaf:pulmonary%20alveolar%20type%202%20cell"
+    ],
+    "CL:0000076": [
+      "leaf:pulmonary%20alveolar%20type%201%20cell"
+    ],
+    "CL:0000081": [
+      "leaf:neutrophil",
+      "leaf:basophil"
+    ],
+    "CL:0000084": [
+      "leaf:CD8-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:CD4-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:mature%20NK%20T%20cell"
+    ],
+    "CL:0000094": [
+      "leaf:neutrophil",
+      "leaf:basophil"
+    ],
+    "CL:0000113": [
+      "leaf:macrophage"
+    ],
+    "CL:0000115": [
+      "leaf:endothelial%20cell%20of%20artery",
+      "leaf:vein%20endothelial%20cell",
+      "leaf:endothelial%20cell%20of%20lymphatic%20vessel",
+      "leaf:capillary%20endothelial%20cell"
+    ],
+    "CL:0000151": [
+      "leaf:respiratory%20tract%20goblet%20cell",
+      "leaf:club%20cell"
+    ],
+    "CL:0000157": [
+      "leaf:club%20cell"
+    ],
+    "CL:0000158": [
+      "leaf:club%20cell"
+    ],
+    "CL:0000160": [
+      "leaf:respiratory%20tract%20goblet%20cell"
+    ],
+    "CL:0000183": [
+      "leaf:pericyte",
+      "leaf:bronchial%20smooth%20muscle%20cell"
+    ],
+    "CL:0000187": [
+      "leaf:bronchial%20smooth%20muscle%20cell"
+    ],
+    "CL:0000192": [
+      "leaf:bronchial%20smooth%20muscle%20cell"
+    ],
+    "CL:0000219": [
+      "leaf:myeloid%20dendritic%20cell"
+    ],
+    "CL:0000226": [
+      "leaf:plasma%20cell",
+      "leaf:B%20cell",
+      "leaf:CD8-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:CD4-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:mature%20NK%20T%20cell",
+      "leaf:natural%20killer%20cell"
+    ],
+    "CL:0000235": [
+      "leaf:macrophage"
+    ],
+    "CL:0000236": [
+      "leaf:B%20cell"
+    ],
+    "CL:0000255": [
+      "leaf:endothelial%20cell%20of%20artery",
+      "leaf:vein%20endothelial%20cell",
+      "leaf:endothelial%20cell%20of%20lymphatic%20vessel",
+      "leaf:capillary%20endothelial%20cell",
+      "leaf:macrophage",
+      "leaf:plasma%20cell",
+      "leaf:B%20cell",
+      "leaf:CD8-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:CD4-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:mature%20NK%20T%20cell",
+      "leaf:natural%20killer%20cell",
+      "leaf:pulmonary%20alveolar%20type%202%20cell",
+      "leaf:pulmonary%20alveolar%20type%201%20cell",
+      "leaf:lung%20multiciliated%20epithelial%20cell",
+      "leaf:alveolar%20adventitial%20fibroblast",
+      "leaf:basal%20cell"
+    ],
+    "CL:0000359": [
+      "leaf:vascular%20associated%20smooth%20muscle%20cell"
+    ],
+    "CL:0000518": [
+      "leaf:macrophage"
+    ],
+    "CL:0000542": [
+      "leaf:plasma%20cell",
+      "leaf:B%20cell",
+      "leaf:CD8-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:CD4-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:mature%20NK%20T%20cell",
+      "leaf:natural%20killer%20cell"
+    ],
+    "CL:0000576": [
+      "leaf:non-classical%20monocyte",
+      "leaf:classical%20monocyte",
+      "leaf:intermediate%20monocyte",
+      "leaf:monocyte"
+    ],
+    "CL:0000623": [
+      "leaf:natural%20killer%20cell"
+    ],
+    "CL:0000624": [
+      "leaf:CD4-positive%2C%20alpha-beta%20T%20cell"
+    ],
+    "CL:0000625": [
+      "leaf:CD8-positive%2C%20alpha-beta%20T%20cell"
+    ],
+    "CL:0000630": [
+      "leaf:adventitial%20cell"
+    ],
+    "CL:0000646": [
+      "leaf:basal%20cell"
+    ],
+    "CL:0000669": [
+      "leaf:pericyte"
+    ],
+    "CL:0000738": [
+      "leaf:myeloid%20dendritic%20cell"
+    ],
+    "CL:0000766": [
+      "leaf:myeloid%20dendritic%20cell"
+    ],
+    "CL:0000767": [
+      "leaf:basophil"
+    ],
+    "CL:0000775": [
+      "leaf:neutrophil"
+    ],
+    "CL:0000782": [
+      "leaf:myeloid%20dendritic%20cell"
+    ],
+    "CL:0000786": [
+      "leaf:plasma%20cell"
+    ],
+    "CL:0000789": [
+      "leaf:CD8-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:CD4-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:mature%20NK%20T%20cell"
+    ],
+    "CL:0000791": [
+      "leaf:CD8-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:CD4-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:mature%20NK%20T%20cell"
+    ],
+    "CL:0000814": [
+      "leaf:mature%20NK%20T%20cell"
+    ],
+    "CL:0000842": [
+      "leaf:plasma%20cell",
+      "leaf:B%20cell",
+      "leaf:CD8-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:CD4-positive%2C%20alpha-beta%20T%20cell",
+      "leaf:mature%20NK%20T%20cell",
+      "leaf:natural%20killer%20cell"
+    ],
+    "CL:0000860": [
+      "leaf:classical%20monocyte"
+    ],
+    "CL:0000875": [
+      "leaf:non-classical%20monocyte"
+    ],
+    "CL:0000945": [
+      "leaf:plasma%20cell",
+      "leaf:B%20cell"
+    ],
+    "CL:0000946": [
+      "leaf:plasma%20cell"
+    ],
+    "CL:0000988": [
+      "leaf:neutrophil",
+      "leaf:basophil"
+    ],
+    "CL:0001065": [
+      "leaf:natural%20killer%20cell"
+    ],
+    "CL:0001067": [
+      "leaf:natural%20killer%20cell"
+    ],
+    "CL:0002062": [
+      "leaf:pulmonary%20alveolar%20type%201%20cell"
+    ],
+    "CL:0002063": [
+      "leaf:pulmonary%20alveolar%20type%202%20cell"
+    ],
+    "CL:0002076": [
+      "leaf:lung%20multiciliated%20epithelial%20cell"
+    ],
+    "CL:0002138": [
+      "leaf:endothelial%20cell%20of%20lymphatic%20vessel"
+    ],
+    "CL:0002139": [
+      "leaf:endothelial%20cell%20of%20artery",
+      "leaf:vein%20endothelial%20cell",
+      "leaf:endothelial%20cell%20of%20lymphatic%20vessel"
+    ],
+    "CL:0002144": [
+      "leaf:capillary%20endothelial%20cell"
+    ],
+    "CL:0002241": [
+      "leaf:alveolar%20adventitial%20fibroblast"
+    ],
+    "CL:0002368": [
+      "leaf:lung%20multiciliated%20epithelial%20cell"
+    ],
+    "CL:0002370": [
+      "leaf:respiratory%20tract%20goblet%20cell"
+    ],
+    "CL:0002393": [
+      "leaf:intermediate%20monocyte"
+    ],
+    "CL:0002503": [
+      "leaf:adventitial%20cell"
+    ],
+    "CL:0002543": [
+      "leaf:vein%20endothelial%20cell"
+    ],
+    "CL:0002598": [
+      "leaf:bronchial%20smooth%20muscle%20cell"
+    ],
+    "CL:0002653": [
+      "leaf:capillary%20endothelial%20cell"
+    ],
+    "CL:0008000": [
+      "leaf:bronchial%20smooth%20muscle%20cell"
+    ],
+    "CL:0011026": [
+      "leaf:non-classical%20monocyte",
+      "leaf:classical%20monocyte",
+      "leaf:intermediate%20monocyte",
+      "leaf:monocyte"
+    ],
+    "CL:0011115": [
+      "leaf:non-classical%20monocyte",
+      "leaf:classical%20monocyte",
+      "leaf:intermediate%20monocyte",
+      "leaf:monocyte"
+    ],
+    "CL:0019019": [
+      "leaf:bronchial%20smooth%20muscle%20cell"
+    ],
+    "CL:0020029": [
+      "leaf:pulmonary%20alveolar%20type%202%20cell"
+    ],
+    "CL:1000271": [
+      "leaf:lung%20multiciliated%20epithelial%20cell"
+    ],
+    "CL:1000413": [
+      "leaf:endothelial%20cell%20of%20artery"
+    ],
+    "CL:1100001": [
+      "leaf:respiratory%20tract%20goblet%20cell"
+    ],
+    "CL:4028006": [
+      "leaf:alveolar%20adventitial%20fibroblast"
+    ],
+    "CL:4030031": [
+      "leaf:alveolar%20adventitial%20fibroblast"
+    ],
+    "CL:4030034": [
+      "leaf:lung%20multiciliated%20epithelial%20cell"
+    ],
+    "CL:4033054": [
+      "leaf:vascular%20associated%20smooth%20muscle%20cell"
+    ],
+    "leaf:B%20cell": [
+      "leaf:B%20cell"
+    ],
+    "leaf:CD4-positive%2C%20alpha-beta%20T%20cell": [
+      "leaf:CD4-positive%2C%20alpha-beta%20T%20cell"
+    ],
+    "leaf:CD8-positive%2C%20alpha-beta%20T%20cell": [
+      "leaf:CD8-positive%2C%20alpha-beta%20T%20cell"
+    ],
+    "leaf:adventitial%20cell": [
+      "leaf:adventitial%20cell"
+    ],
+    "leaf:alveolar%20adventitial%20fibroblast": [
+      "leaf:alveolar%20adventitial%20fibroblast"
+    ],
+    "leaf:basal%20cell": [
+      "leaf:basal%20cell"
+    ],
+    "leaf:basophil": [
+      "leaf:basophil"
+    ],
+    "leaf:bronchial%20smooth%20muscle%20cell": [
+      "leaf:bronchial%20smooth%20muscle%20cell"
+    ],
+    "leaf:capillary%20endothelial%20cell": [
+      "leaf:capillary%20endothelial%20cell"
+    ],
+    "leaf:classical%20monocyte": [
+      "leaf:classical%20monocyte"
+    ],
+    "leaf:club%20cell": [
+      "leaf:club%20cell"
+    ],
+    "leaf:endothelial%20cell%20of%20artery": [
+      "leaf:endothelial%20cell%20of%20artery"
+    ],
+    "leaf:endothelial%20cell%20of%20lymphatic%20vessel": [
+      "leaf:endothelial%20cell%20of%20lymphatic%20vessel"
+    ],
+    "leaf:intermediate%20monocyte": [
+      "leaf:intermediate%20monocyte"
+    ],
+    "leaf:lung%20multiciliated%20epithelial%20cell": [
+      "leaf:lung%20multiciliated%20epithelial%20cell"
+    ],
+    "leaf:macrophage": [
+      "leaf:macrophage"
+    ],
+    "leaf:mature%20NK%20T%20cell": [
+      "leaf:mature%20NK%20T%20cell"
+    ],
+    "leaf:monocyte": [
+      "leaf:monocyte"
+    ],
+    "leaf:myeloid%20dendritic%20cell": [
+      "leaf:myeloid%20dendritic%20cell"
+    ],
+    "leaf:natural%20killer%20cell": [
+      "leaf:natural%20killer%20cell"
+    ],
+    "leaf:neutrophil": [
+      "leaf:neutrophil"
+    ],
+    "leaf:non-classical%20monocyte": [
+      "leaf:non-classical%20monocyte"
+    ],
+    "leaf:pericyte": [
+      "leaf:pericyte"
+    ],
+    "leaf:plasma%20cell": [
+      "leaf:plasma%20cell"
+    ],
+    "leaf:pulmonary%20alveolar%20type%201%20cell": [
+      "leaf:pulmonary%20alveolar%20type%201%20cell"
+    ],
+    "leaf:pulmonary%20alveolar%20type%202%20cell": [
+      "leaf:pulmonary%20alveolar%20type%202%20cell"
+    ],
+    "leaf:respiratory%20tract%20goblet%20cell": [
+      "leaf:respiratory%20tract%20goblet%20cell"
+    ],
+    "leaf:vascular%20associated%20smooth%20muscle%20cell": [
+      "leaf:vascular%20associated%20smooth%20muscle%20cell"
+    ],
+    "leaf:vein%20endothelial%20cell": [
+      "leaf:vein%20endothelial%20cell"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+compartments,count,share
+Epithelial + Immune,12885,0.24338414461381538
+Endothelial + Epithelial + Immune + Stroma,9094,0.17177612814264936
+Endothelial + Stroma,5788,0.10932925331973328
+Epithelial + Stroma,5745,0.10851702839009464
+Epithelial + Immune + Stroma,5660,0.10691146748266939
+Endothelial + Epithelial + Stroma,4005,0.07565025216750723
+Immune + Stroma,2679,0.05060350201167337
+Endothelial + Epithelial,2282,0.043104588126404865
+Endothelial + Immune,1802,0.034037891237415234
+Endothelial + Epithelial + Immune,1718,0.03245121928184205
+Endothelial + Immune + Stroma,1283,0.024234525226195198

@@ -1,0 +1,7 @@
+tau,abstain_action,n_test,n_abstained,abstention_rate,output
+0.5,root,680,9,0.013235294117647059,/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/prediction_sets/hlca_pilot_10000/seed_0/confidence_tau_0p5_test.jsonl
+0.6,root,680,45,0.0661764705882353,/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/prediction_sets/hlca_pilot_10000/seed_0/confidence_tau_0p6_test.jsonl
+0.7,root,680,59,0.08676470588235294,/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/prediction_sets/hlca_pilot_10000/seed_0/confidence_tau_0p7_test.jsonl
+0.8,root,680,100,0.14705882352941177,/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/prediction_sets/hlca_pilot_10000/seed_0/confidence_tau_0p8_test.jsonl
+0.9,root,680,152,0.2235294117647059,/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/prediction_sets/hlca_pilot_10000/seed_0/confidence_tau_0p9_test.jsonl
+0.95,root,680,196,0.28823529411764703,/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/prediction_sets/hlca_pilot_10000/seed_0/confidence_tau_0p95_test.jsonl

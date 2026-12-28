@@ -1,0 +1,43 @@
+schema_version: 1
+description: Step 8 prediction-set methods for HCRC single-cell experiments.
+
+score_source: calibrated
+
+methods:
+  default:
+    - top1
+    - confidence
+    - leaf_crc
+    - hcrc_compress
+    - hcrc_cover
+    - popv
+
+grids:
+  alpha: [0.01, 0.025, 0.05, 0.10, 0.20]
+  tau: [0.50, 0.60, 0.70, 0.80, 0.90, 0.95]
+  w: [0.0, 0.1, 0.25, 0.5, 0.75, 0.9, 1.0]
+  aggregation:
+    - max
+    - sum
+    - mean
+
+confidence_threshold:
+  abstain_action: root
+
+hcrc_cover:
+  candidate_covers: depth_cuts
+  w: 0.5
+  bonferroni: true
+
+popv:
+  policy: external_input_required
+  note: >
+    popV is not a conformal risk-control method and requires its own reference
+    and tool workflow. Provide --popv-input to validate and copy external popV
+    predictions into prediction_sets/{dataset}/seed_{seed}/popv_test.csv.
+
+outputs:
+  prediction_sets_dir: prediction_sets
+  metadata_dir: metadata
+  runtime_dir: metrics/runtime
+  logs_dir: logs

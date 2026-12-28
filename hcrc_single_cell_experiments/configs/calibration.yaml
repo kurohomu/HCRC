@@ -1,0 +1,14 @@
+schema_version: 1
+description: Step 7 temperature scaling for HCRC single-cell experiments.
+
+temperature:
+  n_bins: 15
+  lower_log_temperature: -2.995732273553991
+  upper_log_temperature: 2.995732273553991
+
+outputs:
+  logits_dir: logits
+  metadata_dir: metadata
+  calibrated_probs_dir: calibrated_probs
+  figures_dir: figures/calibration
+  logs_dir: logs

@@ -1,0 +1,43 @@
+schema_version: 1
+description: Main Experiment 6, HCRC-Compress w ablation.
+
+datasets:
+  - name: hlca_pilot_10000
+    display_name: HLCA pilot
+    role: local_verification
+    seeds: [0]
+
+primary_alpha: 0.10
+alpha_grid: [0.10]
+
+score_source_policy:
+  allowed:
+    - calibrated
+  formal_required: calibrated
+
+methods:
+  - method: hcrc_compress
+    label: HCRC-Compress
+
+ablation:
+  alpha: 0.10
+  default_w: 0.5
+  w_grid: [0.0, 0.1, 0.25, 0.5, 0.75, 0.9, 1.0]
+
+bootstrap:
+  cluster: donor
+  n_resamples: 2000
+  random_seed: 20260517
+  write_samples: false
+
+outputs:
+  metrics_dir: metrics
+  metadata_dir: metadata
+  prediction_sets_dir: prediction_sets
+  calibrated_probs_dir: calibrated_probs
+  results_dir: results/main
+  tables_dir: tables
+  figures_dir: figures/main
+  supp_figures_dir: figures/supp
+  logs_dir: logs
+  write_figure: true

@@ -1,0 +1,51 @@
+leaf_node_id	leaf_name	major_lineage	path_to_root
+leaf:B%20cell	B cell	lymphoid	B cell | B cell | lymphocyte of B lineage | lymphocyte | mononuclear leukocyte | single nucleate cell | eukaryotic cell | cell
+leaf:CD1c-positive%20myeloid%20dendritic%20cell	CD1c-positive myeloid dendritic cell	myeloid	CD1c-positive myeloid dendritic cell | CD1c-positive myeloid dendritic cell | myeloid dendritic cell | myeloid leukocyte | leukocyte | motile cell | cell
+leaf:CD4-positive%2C%20alpha-beta%20T%20cell	CD4-positive, alpha-beta T cell	lymphoid	CD4-positive, alpha-beta T cell | CD4-positive, alpha-beta T cell | mature alpha-beta T cell | alpha-beta T cell | T cell | lymphocyte | mononuclear leukocyte | single nucleate cell | eukaryotic cell | cell
+leaf:CD8-positive%2C%20alpha-beta%20T%20cell	CD8-positive, alpha-beta T cell	lymphoid	CD8-positive, alpha-beta T cell | CD8-positive, alpha-beta T cell | mature alpha-beta T cell | alpha-beta T cell | T cell | lymphocyte | mononuclear leukocyte | single nucleate cell | eukaryotic cell | cell
+leaf:T%20cell	T cell	lymphoid	T cell | T cell | lymphocyte | mononuclear leukocyte | single nucleate cell | eukaryotic cell | cell
+leaf:acinar%20cell	acinar cell	epithelial	acinar cell | acinar cell | protein secreting cell | secretory cell | cell
+leaf:alveolar%20macrophage	alveolar macrophage	myeloid	alveolar macrophage | alveolar macrophage | tissue-resident macrophage | macrophage | mononuclear phagocyte | phagocyte (sensu Vertebrata) | eukaryotic cell | cell
+leaf:alveolar%20type%201%20fibroblast%20cell	alveolar type 1 fibroblast cell	stromal	alveolar type 1 fibroblast cell | alveolar type 1 fibroblast cell | pulmonary interstitial fibroblast | interstitial cell | eukaryotic cell | cell
+leaf:alveolar%20type%202%20fibroblast%20cell	alveolar type 2 fibroblast cell	stromal	alveolar type 2 fibroblast cell | alveolar adventitial fibroblast | pulmonary interstitial fibroblast | interstitial cell | eukaryotic cell | cell
+leaf:bronchial%20goblet%20cell	bronchial goblet cell	epithelial	bronchial goblet cell | bronchial goblet cell | tracheobronchial goblet cell | respiratory tract goblet cell | goblet cell | secretory epithelial cell | secretory cell | cell
+leaf:bronchus%20fibroblast%20of%20lung	bronchus fibroblast of lung	stromal	bronchus fibroblast of lung | bronchus fibroblast of lung | fibroblast of lung | fibroblast | stromal cell | connective tissue cell | eukaryotic cell | cell
+leaf:brush%20cell%20of%20trachebronchial%20tree	brush cell of trachebronchial tree	epithelial	brush cell of trachebronchial tree | brush cell of tracheobronchial tree | columnar/cuboidal epithelial cell | epithelial cell | eukaryotic cell | cell
+leaf:capillary%20endothelial%20cell	capillary endothelial cell	endothelial	capillary endothelial cell | capillary endothelial cell | squamous endothelial cell | endothelial cell | eukaryotic cell | cell
+leaf:ciliated%20columnar%20cell%20of%20tracheobronchial%20tree	ciliated columnar cell of tracheobronchial tree	epithelial	ciliated columnar cell of tracheobronchial tree | multiciliated columnar cell of tracheobronchial tree | respiratory tract multiciliated cell | respiratory tract epithelial cell | endo-epithelial cell | epithelial cell | eukaryotic cell | cell
+leaf:classical%20monocyte	classical monocyte	myeloid	classical monocyte | classical monocyte | monocyte | progenitor cell | precursor cell | cell
+leaf:club%20cell	club cell	epithelial	club cell | club cell | surfactant secreting cell | secretory cell | cell
+leaf:conventional%20dendritic%20cell	conventional dendritic cell	myeloid	conventional dendritic cell | conventional dendritic cell | dendritic cell | mononuclear phagocyte | phagocyte (sensu Vertebrata) | eukaryotic cell | cell
+leaf:dendritic%20cell	dendritic cell	myeloid	dendritic cell | dendritic cell | mononuclear phagocyte | phagocyte (sensu Vertebrata) | eukaryotic cell | cell
+leaf:elicited%20macrophage	elicited macrophage	myeloid	elicited macrophage | elicited macrophage | macrophage | mononuclear phagocyte | phagocyte (sensu Vertebrata) | eukaryotic cell | cell
+leaf:endothelial%20cell%20of%20lymphatic%20vessel	endothelial cell of lymphatic vessel	endothelial	endothelial cell of lymphatic vessel | endothelial cell of lymphatic vessel | endothelial cell of vascular tree | endothelial cell | eukaryotic cell | cell
+leaf:epithelial%20cell%20of%20alveolus%20of%20lung	epithelial cell of alveolus of lung	epithelial	epithelial cell of alveolus of lung | pulmonary alveolar epithelial cell | epithelial cell of lung | epithelial cell of lower respiratory tract | respiratory tract epithelial cell | endo-epithelial cell | epithelial cell | eukaryotic cell | cell
+leaf:epithelial%20cell%20of%20lower%20respiratory%20tract	epithelial cell of lower respiratory tract	epithelial	epithelial cell of lower respiratory tract | epithelial cell of lower respiratory tract | respiratory tract epithelial cell | endo-epithelial cell | epithelial cell | eukaryotic cell | cell
+leaf:fibroblast	fibroblast	stromal	fibroblast | fibroblast | stromal cell | connective tissue cell | eukaryotic cell | cell
+leaf:hematopoietic%20stem%20cell	hematopoietic stem cell	immune	hematopoietic stem cell | hematopoietic stem cell | eukaryotic cell | cell
+leaf:ionocyte	ionocyte	epithelial	ionocyte | ionocyte | epithelial cell | eukaryotic cell | cell
+leaf:lung%20macrophage	lung macrophage	myeloid	lung macrophage | lung macrophage | macrophage | mononuclear phagocyte | phagocyte (sensu Vertebrata) | eukaryotic cell | cell
+leaf:lung%20neuroendocrine%20cell	lung neuroendocrine cell	epithelial	lung neuroendocrine cell | pulmonary neuroendocrine cell | lung secretory cell | secretory cell | cell
+leaf:lung%20pericyte	lung pericyte	stromal	lung pericyte | lung pericyte | pericyte | contractile cell | cell
+leaf:mast%20cell	mast cell	myeloid	mast cell | mast cell | myeloid leukocyte | leukocyte | motile cell | cell
+leaf:mesothelial%20cell	mesothelial cell	epithelial	mesothelial cell | mesothelial cell | squamous epithelial cell | epithelial cell | eukaryotic cell | cell
+leaf:mucus%20secreting%20cell	mucus secreting cell	epithelial	mucus secreting cell | mucus secreting cell | seromucus secreting cell | secretory cell | cell
+leaf:multi-ciliated%20epithelial%20cell	multi-ciliated epithelial cell	epithelial	multi-ciliated epithelial cell | multiciliated epithelial cell | ciliated epithelial cell | ciliated cell | eukaryotic cell | cell
+leaf:myofibroblast%20cell	myofibroblast cell	stromal	myofibroblast cell | myofibroblast cell | contractile cell | cell
+leaf:nasal%20mucosa%20goblet%20cell	nasal mucosa goblet cell	epithelial	nasal mucosa goblet cell | nasal mucosa goblet cell | respiratory tract goblet cell | goblet cell | secretory epithelial cell | secretory cell | cell
+leaf:natural%20killer%20cell	natural killer cell	lymphoid	natural killer cell | natural killer cell | group 1 innate lymphoid cell | innate lymphoid cell | lymphocyte | mononuclear leukocyte | single nucleate cell | eukaryotic cell | cell
+leaf:non-classical%20monocyte	non-classical monocyte	myeloid	non-classical monocyte | non-classical monocyte | monocyte | progenitor cell | precursor cell | cell
+leaf:plasma%20cell	plasma cell	lymphoid	plasma cell | plasma cell | antibody secreting cell | lymphocyte of B lineage | lymphocyte | mononuclear leukocyte | single nucleate cell | eukaryotic cell | cell
+leaf:plasmacytoid%20dendritic%20cell	plasmacytoid dendritic cell	myeloid	plasmacytoid dendritic cell | plasmacytoid dendritic cell | dendritic cell | mononuclear phagocyte | phagocyte (sensu Vertebrata) | eukaryotic cell | cell
+leaf:pulmonary%20artery%20endothelial%20cell	pulmonary artery endothelial cell	endothelial	pulmonary artery endothelial cell | pulmonary artery endothelial cell | endothelial cell of artery | blood vessel endothelial cell | endothelial cell of vascular tree | endothelial cell | eukaryotic cell | cell
+leaf:respiratory%20basal%20cell	respiratory basal cell	epithelial	respiratory basal cell | respiratory basal cell | basal cell | epithelial fate stem cell | eukaryotic cell | cell
+leaf:respiratory%20hillock%20cell	respiratory hillock cell	epithelial	respiratory hillock cell | respiratory tract hillock cell | hillock cell | epithelial cell | eukaryotic cell | cell
+leaf:serous%20secreting%20cell	serous secreting cell	epithelial	serous secreting cell | serous secreting cell | seromucus secreting cell | secretory cell | cell
+leaf:smooth%20muscle%20cell	smooth muscle cell	stromal	smooth muscle cell | smooth muscle cell | non-striated muscle cell | muscle cell | contractile cell | cell
+leaf:stromal%20cell	stromal cell	stromal	stromal cell | stromal cell | connective tissue cell | eukaryotic cell | cell
+leaf:tracheobronchial%20goblet%20cell	tracheobronchial goblet cell	epithelial	tracheobronchial goblet cell | tracheobronchial goblet cell | respiratory tract goblet cell | goblet cell | secretory epithelial cell | secretory cell | cell
+leaf:tracheobronchial%20serous%20cell	tracheobronchial serous cell	epithelial	tracheobronchial serous cell | tracheobronchial serous cell | eukaryotic cell | cell
+leaf:tracheobronchial%20smooth%20muscle%20cell	tracheobronchial smooth muscle cell	stromal	tracheobronchial smooth muscle cell | tracheobronchial smooth muscle cell | smooth muscle cell | non-striated muscle cell | muscle cell | contractile cell | cell
+leaf:type%20I%20pneumocyte	type I pneumocyte	epithelial	type I pneumocyte | pulmonary alveolar type 1 cell | squamous epithelial cell | epithelial cell | eukaryotic cell | cell
+leaf:type%20II%20pneumocyte	type II pneumocyte	epithelial	type II pneumocyte | pulmonary alveolar type 2 cell | cuboidal epithelial cell | columnar/cuboidal epithelial cell | epithelial cell | eukaryotic cell | cell
+leaf:vein%20endothelial%20cell	vein endothelial cell	endothelial	vein endothelial cell | vein endothelial cell | blood vessel endothelial cell | endothelial cell of vascular tree | endothelial cell | eukaryotic cell | cell

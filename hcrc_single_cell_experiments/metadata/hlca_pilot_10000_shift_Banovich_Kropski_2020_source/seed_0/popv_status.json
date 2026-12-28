@@ -1,0 +1,13 @@
+{
+  "expected_output": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/prediction_sets/hlca_pilot_10000_shift_Banovich_Kropski_2020_source/seed_0/popv_test.csv",
+  "n_test_cells": 501,
+  "reason": "popV requires an external reference/tool workflow; no --popv-input was provided.",
+  "required_columns": [
+    "cell_id",
+    "predicted_label",
+    "consensus_score",
+    "candidate_labels",
+    "uncertainty_score"
+  ],
+  "status": "not_run"
+}

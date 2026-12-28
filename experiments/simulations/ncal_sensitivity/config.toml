@@ -1,0 +1,34 @@
+[experiment]
+reps = 100
+alpha = 0.1
+w = 0.5
+seed = 0
+workers = "max"
+progress = true
+topk_k = 5
+methods = ["leaf_crc", "hcrc_compress", "hcrc_cover"]
+calibration_rule = "paper"
+
+[simulation]
+n_lineages = 4
+n_subtypes_per_lineage = 4
+n_leaves_per_subtype = 4
+n_cal = 500
+n_test = 2000
+prior_gamma = 1.0
+delta_leaf = 2.0
+sigma = 1.0
+mu_sibling = 2.0
+mu_cousin = 0.0
+mu_distant = -2.0
+difficulty_shape = 2.0
+difficulty_rate = 2.0
+
+[sweep]
+parameter = "simulation.n_cal"
+values = [50, 100, 200, 500, 1000, 2000]
+
+[output]
+base_dir = "experiments/simulations/ncal_sensitivity/results"
+combined_rows_csv = "experiments/simulations/ncal_sensitivity/results/all_rows.csv"
+combined_summary_csv = "experiments/simulations/ncal_sensitivity/results/all_summary.csv"

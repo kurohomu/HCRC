@@ -1,0 +1,49 @@
+schema_version: 1
+description: Main Experiment 5, manual inspection triage.
+
+datasets:
+  - name: hlca_pilot_10000
+    display_name: HLCA pilot
+    role: local_verification
+    seeds: [0]
+
+alpha_grid: [0.01, 0.025, 0.05, 0.10, 0.20]
+primary_alpha: 0.05
+
+score_source_policy:
+  allowed:
+    - calibrated
+  formal_required: calibrated
+  note: >
+    Manual triage uses calibrated top-1 probabilities to define the top-1
+    error target and baseline uncertainty scores.
+
+methods:
+  - method: leaf_crc
+    label: Leaf-CRC
+  - method: hcrc_compress
+    label: HCRC-Compress
+    w: 0.5
+  - method: hcrc_cover
+    label: HCRC-Cover
+    w: 0.5
+    aggregation: max
+
+triage:
+  n_bins: 10
+  review_fractions: [0.05, 0.10, 0.20]
+  primary_method: hcrc_compress
+  primary_w: 0.5
+  primary_aggregation:
+  baseline_competitiveness_margin: 0.05
+
+outputs:
+  metrics_dir: metrics
+  metadata_dir: metadata
+  prediction_sets_dir: prediction_sets
+  calibrated_probs_dir: calibrated_probs
+  results_dir: results/main
+  figures_dir: figures/main
+  supp_figures_dir: figures/supp
+  logs_dir: logs
+  write_figure: true

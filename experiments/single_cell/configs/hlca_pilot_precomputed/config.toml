@@ -1,0 +1,29 @@
+[experiment]
+reps = 1
+alpha = 0.1
+w = 0.5
+seed = 0
+workers = 1
+progress = true
+methods = ["top1", "leaf_crc", "hcrc_compress", "hcrc_cover", "softmax_threshold"]
+calibration_rule = "paper"
+
+[dataset]
+name = "hlca_pilot_10000"
+loader = "hlca_pilot_10000"
+root = "hcrc_single_cell_experiments"
+adata_path = "data_processed/hlca_pilot_10000_log1p_hvg.h5ad"
+tree_path = "ontology/hlca_pilot_10000_tree.json"
+split_dir = "splits/hlca_pilot_10000/seed_0"
+score_dir = "calibrated_probs/hlca_pilot_10000/seed_0"
+load_features = false
+load_precomputed_scores = true
+cell_id_col = "cell_id"
+label_col = "cell_type_harmonized"
+
+[model]
+type = "precomputed"
+
+[output]
+rows_csv = "experiments/single_cell/configs/hlca_pilot_precomputed/results/rows.csv"
+summary_csv = "experiments/single_cell/configs/hlca_pilot_precomputed/results/summary.csv"

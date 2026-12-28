@@ -1,0 +1,34 @@
+# Python / build / OS artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.matplotlib/
+.DS_Store
+*.log
+*.bak
+
+# Generated figure outputs
+figures/
+experiments/**/figures/
+
+# Heavy raw/processed datasets, caches, and per-cell tables (stored externally or symlinked locally)
+hcrc_single_cell_experiments/data_raw
+hcrc_single_cell_experiments/data_processed
+hcrc_single_cell_experiments/splits
+hcrc_single_cell_experiments/models
+hcrc_single_cell_experiments/logits
+hcrc_single_cell_experiments/calibrated_probs
+hcrc_single_cell_experiments/prediction_sets
+hcrc_single_cell_experiments/logs
+hcrc_single_cell_experiments/metrics
+hcrc_single_cell_experiments/results
+hcrc_single_cell_experiments/ontology/cl.obo
+hcrc_single_cell_experiments/metadata/hlca_pilot_10000_hvg_genes.csv
+
+experiments/analyses/cache
+experiments/analyses/logs/
+experiments/analyses/results/*.npy
+experiments/single_cell/conditional_coverage/results/per_cell*.csv
+experiments/single_cell/class_conditional/results/per_cell_*.csv

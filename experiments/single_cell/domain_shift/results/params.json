@@ -1,0 +1,32 @@
+{
+  "reps": 100,
+  "alpha_grid": [
+    0.005,
+    0.01,
+    0.025,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "methods": [
+    "leaf_crc"
+  ],
+  "conditions": {
+    "in_distribution_source_to_source": {
+      "pool_size": 1249,
+      "n_cal": 600
+    },
+    "shift_source_to_target": {
+      "cal_pool_size": 1249,
+      "test_pool_size": 501,
+      "n_cal": 600
+    },
+    "recovered_target_to_target": {
+      "pool_size": 501,
+      "n_cal": 250
+    }
+  }
+}

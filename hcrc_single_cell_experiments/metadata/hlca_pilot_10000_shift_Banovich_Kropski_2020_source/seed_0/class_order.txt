@@ -1,0 +1,50 @@
+B cell
+CD1c-positive myeloid dendritic cell
+CD4-positive, alpha-beta T cell
+CD8-positive, alpha-beta T cell
+T cell
+acinar cell
+alveolar macrophage
+alveolar type 1 fibroblast cell
+alveolar type 2 fibroblast cell
+bronchial goblet cell
+bronchus fibroblast of lung
+brush cell of trachebronchial tree
+capillary endothelial cell
+ciliated columnar cell of tracheobronchial tree
+classical monocyte
+club cell
+conventional dendritic cell
+dendritic cell
+elicited macrophage
+endothelial cell of lymphatic vessel
+epithelial cell of alveolus of lung
+epithelial cell of lower respiratory tract
+fibroblast
+hematopoietic stem cell
+ionocyte
+lung macrophage
+lung neuroendocrine cell
+lung pericyte
+mast cell
+mesothelial cell
+mucus secreting cell
+multi-ciliated epithelial cell
+myofibroblast cell
+nasal mucosa goblet cell
+natural killer cell
+non-classical monocyte
+plasma cell
+plasmacytoid dendritic cell
+pulmonary artery endothelial cell
+respiratory basal cell
+respiratory hillock cell
+serous secreting cell
+smooth muscle cell
+stromal cell
+tracheobronchial goblet cell
+tracheobronchial serous cell
+tracheobronchial smooth muscle cell
+type I pneumocyte
+type II pneumocyte
+vein endothelial cell

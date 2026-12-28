@@ -1,0 +1,15 @@
+,n_nodes,root_children,mean_leaf_depth
+paper (shallowest),156.0,5.0,5.54
+hlca_first,156.0,5.0,5.54
+deepest,154.0,5.0,6.66
+hlca_annotation,133.0,4.0,4.94
+random_0,158.0,5.0,6.0
+random_1,153.0,6.0,6.0
+random_2,159.0,6.0,6.04
+random_3,154.0,4.0,6.08
+random_4,160.0,6.0,6.1
+random_5,155.0,7.0,6.12
+random_6,155.0,5.0,6.04
+random_7,160.0,8.0,5.98
+random_8,157.0,5.0,6.0
+random_9,157.0,5.0,5.92

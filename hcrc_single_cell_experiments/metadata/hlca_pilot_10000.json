@@ -1,0 +1,11 @@
+{
+  "label_column": "ann_finest_level",
+  "max_cells_per_label": 80,
+  "max_total_cells": 10000,
+  "n_labels": 62,
+  "n_obs": 4889,
+  "n_vars": 56239,
+  "pilot_file": "hcrc_single_cell_experiments/data_raw/hlca/hlca_pilot_10000.h5ad",
+  "sampling_seed": 0,
+  "source_file": "hcrc_single_cell_experiments/data_raw/hlca/hlca_full.h5ad"
+}

@@ -1,0 +1,157 @@
+node_id	node_name	node_type	cell_type_harmonized	cell_ontology_id	depth	is_leaf	n_descendant_leaves	n_cells
+CL:0000000	cell	ontology		CL:0000000	0	False	50	4809
+CL:0000036	epithelial fate stem cell	ontology		CL:0000036	2	False	1	160
+CL:0000037	hematopoietic stem cell	ontology		CL:0000037	2	False	1	61
+CL:0000057	fibroblast	ontology		CL:0000057	4	False	2	160
+CL:0000064	ciliated cell	ontology		CL:0000064	2	False	1	160
+CL:0000066	epithelial cell	ontology		CL:0000066	2	False	9	800
+CL:0000067	ciliated epithelial cell	ontology		CL:0000067	3	False	1	160
+CL:0000071	blood vessel endothelial cell	ontology		CL:0000071	4	False	2	240
+CL:0000075	columnar/cuboidal epithelial cell	ontology		CL:0000075	3	False	2	240
+CL:0000076	squamous epithelial cell	ontology		CL:0000076	3	False	2	160
+CL:0000077	mesothelial cell	ontology		CL:0000077	4	False	1	80
+CL:0000082	epithelial cell of lung	ontology		CL:0000082	6	False	1	80
+CL:0000084	T cell	ontology		CL:0000084	5	False	3	240
+CL:0000097	mast cell	ontology		CL:0000097	4	False	1	80
+CL:0000113	mononuclear phagocyte	ontology		CL:0000113	3	False	6	720
+CL:0000115	endothelial cell	ontology		CL:0000115	2	False	4	588
+CL:0000151	secretory cell	ontology		CL:0000151	1	False	8	720
+CL:0000154	protein secreting cell	ontology		CL:0000154	2	False	1	80
+CL:0000157	surfactant secreting cell	ontology		CL:0000157	2	False	1	160
+CL:0000158	club cell	ontology		CL:0000158	3	False	1	160
+CL:0000159	seromucus secreting cell	ontology		CL:0000159	2	False	2	160
+CL:0000160	goblet cell	ontology		CL:0000160	3	False	3	240
+CL:0000183	contractile cell	ontology		CL:0000183	1	False	4	320
+CL:0000186	myofibroblast cell	ontology		CL:0000186	2	False	1	80
+CL:0000187	muscle cell	ontology		CL:0000187	2	False	2	160
+CL:0000192	smooth muscle cell	ontology		CL:0000192	4	False	2	160
+CL:0000219	motile cell	ontology		CL:0000219	1	False	2	160
+CL:0000226	single nucleate cell	ontology		CL:0000226	2	False	6	480
+CL:0000235	macrophage	ontology		CL:0000235	4	False	3	480
+CL:0000236	B cell	ontology		CL:0000236	6	False	1	80
+CL:0000255	eukaryotic cell	ontology		CL:0000255	1	False	34	3449
+CL:0000313	serous secreting cell	ontology		CL:0000313	3	False	1	80
+CL:0000319	mucus secreting cell	ontology		CL:0000319	3	False	1	80
+CL:0000322	pulmonary alveolar epithelial cell	ontology		CL:0000322	7	False	1	80
+CL:0000451	dendritic cell	ontology		CL:0000451	4	False	3	240
+CL:0000499	stromal cell	ontology		CL:0000499	3	False	3	240
+CL:0000518	phagocyte (sensu Vertebrata)	ontology		CL:0000518	2	False	6	720
+CL:0000542	lymphocyte	ontology		CL:0000542	4	False	6	480
+CL:0000576	monocyte	ontology		CL:0000576	3	False	2	160
+CL:0000583	alveolar macrophage	ontology		CL:0000583	6	False	1	320
+CL:0000622	acinar cell	ontology		CL:0000622	3	False	1	80
+CL:0000623	natural killer cell	ontology		CL:0000623	7	False	1	80
+CL:0000624	CD4-positive, alpha-beta T cell	ontology		CL:0000624	8	False	1	80
+CL:0000625	CD8-positive, alpha-beta T cell	ontology		CL:0000625	8	False	1	80
+CL:0000646	basal cell	ontology		CL:0000646	3	False	1	160
+CL:0000669	pericyte	ontology		CL:0000669	2	False	1	80
+CL:0000738	leukocyte	ontology		CL:0000738	2	False	2	160
+CL:0000766	myeloid leukocyte	ontology		CL:0000766	3	False	2	160
+CL:0000782	myeloid dendritic cell	ontology		CL:0000782	4	False	1	80
+CL:0000784	plasmacytoid dendritic cell	ontology		CL:0000784	5	False	1	80
+CL:0000786	plasma cell	ontology		CL:0000786	7	False	1	80
+CL:0000789	alpha-beta T cell	ontology		CL:0000789	6	False	2	160
+CL:0000791	mature alpha-beta T cell	ontology		CL:0000791	7	False	2	160
+CL:0000842	mononuclear leukocyte	ontology		CL:0000842	3	False	6	480
+CL:0000860	classical monocyte	ontology		CL:0000860	4	False	1	80
+CL:0000861	elicited macrophage	ontology		CL:0000861	5	False	1	80
+CL:0000864	tissue-resident macrophage	ontology		CL:0000864	5	False	1	320
+CL:0000875	non-classical monocyte	ontology		CL:0000875	4	False	1	80
+CL:0000945	lymphocyte of B lineage	ontology		CL:0000945	5	False	2	160
+CL:0000946	antibody secreting cell	ontology		CL:0000946	6	False	1	80
+CL:0000990	conventional dendritic cell	ontology		CL:0000990	5	False	1	80
+CL:0001065	innate lymphoid cell	ontology		CL:0001065	5	False	1	80
+CL:0001067	group 1 innate lymphoid cell	ontology		CL:0001067	6	False	1	80
+CL:0002062	pulmonary alveolar type 1 cell	ontology		CL:0002062	4	False	1	80
+CL:0002063	pulmonary alveolar type 2 cell	ontology		CL:0002063	5	False	1	160
+CL:0002075	brush cell of tracheobronchial tree	ontology		CL:0002075	4	False	1	80
+CL:0002076	endo-epithelial cell	ontology		CL:0002076	3	False	3	240
+CL:0002138	endothelial cell of lymphatic vessel	ontology		CL:0002138	4	False	1	188
+CL:0002139	endothelial cell of vascular tree	ontology		CL:0002139	3	False	3	428
+CL:0002144	capillary endothelial cell	ontology		CL:0002144	4	False	1	160
+CL:0002145	multiciliated columnar cell of tracheobronchial tree	ontology		CL:0002145	6	False	1	80
+CL:0002241	pulmonary interstitial fibroblast	ontology		CL:0002241	3	False	2	160
+CL:0002320	connective tissue cell	ontology		CL:0002320	2	False	3	240
+CL:0002368	respiratory tract epithelial cell	ontology		CL:0002368	4	False	3	240
+CL:0002370	respiratory tract goblet cell	ontology		CL:0002370	4	False	3	240
+CL:0002399	CD1c-positive myeloid dendritic cell	ontology		CL:0002399	5	False	1	80
+CL:0002480	nasal mucosa goblet cell	ontology		CL:0002480	5	False	1	80
+CL:0002543	vein endothelial cell	ontology		CL:0002543	5	False	1	160
+CL:0002553	fibroblast of lung	ontology		CL:0002553	5	False	1	80
+CL:0002632	epithelial cell of lower respiratory tract	ontology		CL:0002632	5	False	2	160
+CL:0002633	respiratory basal cell	ontology		CL:0002633	4	False	1	160
+CL:0002653	squamous endothelial cell	ontology		CL:0002653	3	False	1	160
+CL:0005006	ionocyte	ontology		CL:0005006	3	False	1	80
+CL:0005012	multiciliated epithelial cell	ontology		CL:0005012	4	False	1	160
+CL:0008000	non-striated muscle cell	ontology		CL:0008000	3	False	2	160
+CL:0009089	lung pericyte	ontology		CL:0009089	3	False	1	80
+CL:0011026	progenitor cell	ontology		CL:0011026	2	False	2	160
+CL:0011115	precursor cell	ontology		CL:0011115	1	False	2	160
+CL:0019001	tracheobronchial serous cell	ontology		CL:0019001	2	False	1	80
+CL:0019003	tracheobronchial goblet cell	ontology		CL:0019003	5	False	2	160
+CL:0019019	tracheobronchial smooth muscle cell	ontology		CL:0019019	5	False	1	80
+CL:0020029	cuboidal epithelial cell	ontology		CL:0020029	4	False	1	160
+CL:1000223	pulmonary neuroendocrine cell	ontology		CL:1000223	3	False	1	80
+CL:1000272	lung secretory cell	ontology		CL:1000272	2	False	1	80
+CL:1000312	bronchial goblet cell	ontology		CL:1000312	6	False	1	80
+CL:1000413	endothelial cell of artery	ontology		CL:1000413	5	False	1	80
+CL:1001568	pulmonary artery endothelial cell	ontology		CL:1001568	6	False	1	80
+CL:1001603	lung macrophage	ontology		CL:1001603	5	False	1	80
+CL:1100001	secretory epithelial cell	ontology		CL:1100001	2	False	3	240
+CL:2000093	bronchus fibroblast of lung	ontology		CL:2000093	6	False	1	80
+CL:4028004	alveolar type 1 fibroblast cell	ontology		CL:4028004	4	False	1	80
+CL:4028006	alveolar adventitial fibroblast	ontology		CL:4028006	4	False	1	80
+CL:4030023	respiratory tract hillock cell	ontology		CL:4030023	4	False	1	80
+CL:4030024	hillock cell	ontology		CL:4030024	3	False	1	80
+CL:4030031	interstitial cell	ontology		CL:4030031	2	False	2	160
+CL:4030034	respiratory tract multiciliated cell	ontology		CL:4030034	5	False	1	80
+leaf:B%20cell	B cell	dataset_leaf	B cell	CL:0000236	7	True	1	80
+leaf:CD1c-positive%20myeloid%20dendritic%20cell	CD1c-positive myeloid dendritic cell	dataset_leaf	CD1c-positive myeloid dendritic cell	CL:0002399	6	True	1	80
+leaf:CD4-positive%2C%20alpha-beta%20T%20cell	CD4-positive, alpha-beta T cell	dataset_leaf	CD4-positive, alpha-beta T cell	CL:0000624	9	True	1	80
+leaf:CD8-positive%2C%20alpha-beta%20T%20cell	CD8-positive, alpha-beta T cell	dataset_leaf	CD8-positive, alpha-beta T cell	CL:0000625	9	True	1	80
+leaf:T%20cell	T cell	dataset_leaf	T cell	CL:0000084	6	True	1	80
+leaf:acinar%20cell	acinar cell	dataset_leaf	acinar cell	CL:0000622	4	True	1	80
+leaf:alveolar%20macrophage	alveolar macrophage	dataset_leaf	alveolar macrophage	CL:0000583	7	True	1	320
+leaf:alveolar%20type%201%20fibroblast%20cell	alveolar type 1 fibroblast cell	dataset_leaf	alveolar type 1 fibroblast cell	CL:4028004	5	True	1	80
+leaf:alveolar%20type%202%20fibroblast%20cell	alveolar type 2 fibroblast cell	dataset_leaf	alveolar type 2 fibroblast cell	CL:4028006	5	True	1	80
+leaf:bronchial%20goblet%20cell	bronchial goblet cell	dataset_leaf	bronchial goblet cell	CL:1000312	7	True	1	80
+leaf:bronchus%20fibroblast%20of%20lung	bronchus fibroblast of lung	dataset_leaf	bronchus fibroblast of lung	CL:2000093	7	True	1	80
+leaf:brush%20cell%20of%20trachebronchial%20tree	brush cell of trachebronchial tree	dataset_leaf	brush cell of trachebronchial tree	CL:0002075	5	True	1	80
+leaf:capillary%20endothelial%20cell	capillary endothelial cell	dataset_leaf	capillary endothelial cell	CL:0002144	5	True	1	160
+leaf:ciliated%20columnar%20cell%20of%20tracheobronchial%20tree	ciliated columnar cell of tracheobronchial tree	dataset_leaf	ciliated columnar cell of tracheobronchial tree	CL:0002145	7	True	1	80
+leaf:classical%20monocyte	classical monocyte	dataset_leaf	classical monocyte	CL:0000860	5	True	1	80
+leaf:club%20cell	club cell	dataset_leaf	club cell	CL:0000158	4	True	1	160
+leaf:conventional%20dendritic%20cell	conventional dendritic cell	dataset_leaf	conventional dendritic cell	CL:0000990	6	True	1	80
+leaf:dendritic%20cell	dendritic cell	dataset_leaf	dendritic cell	CL:0000451	5	True	1	80
+leaf:elicited%20macrophage	elicited macrophage	dataset_leaf	elicited macrophage	CL:0000861	6	True	1	80
+leaf:endothelial%20cell%20of%20lymphatic%20vessel	endothelial cell of lymphatic vessel	dataset_leaf	endothelial cell of lymphatic vessel	CL:0002138	5	True	1	188
+leaf:epithelial%20cell%20of%20alveolus%20of%20lung	epithelial cell of alveolus of lung	dataset_leaf	epithelial cell of alveolus of lung	CL:0000322	8	True	1	80
+leaf:epithelial%20cell%20of%20lower%20respiratory%20tract	epithelial cell of lower respiratory tract	dataset_leaf	epithelial cell of lower respiratory tract	CL:0002632	6	True	1	80
+leaf:fibroblast	fibroblast	dataset_leaf	fibroblast	CL:0000057	5	True	1	80
+leaf:hematopoietic%20stem%20cell	hematopoietic stem cell	dataset_leaf	hematopoietic stem cell	CL:0000037	3	True	1	61
+leaf:ionocyte	ionocyte	dataset_leaf	ionocyte	CL:0005006	4	True	1	80
+leaf:lung%20macrophage	lung macrophage	dataset_leaf	lung macrophage	CL:1001603	6	True	1	80
+leaf:lung%20neuroendocrine%20cell	lung neuroendocrine cell	dataset_leaf	lung neuroendocrine cell	CL:1000223	4	True	1	80
+leaf:lung%20pericyte	lung pericyte	dataset_leaf	lung pericyte	CL:0009089	4	True	1	80
+leaf:mast%20cell	mast cell	dataset_leaf	mast cell	CL:0000097	5	True	1	80
+leaf:mesothelial%20cell	mesothelial cell	dataset_leaf	mesothelial cell	CL:0000077	5	True	1	80
+leaf:mucus%20secreting%20cell	mucus secreting cell	dataset_leaf	mucus secreting cell	CL:0000319	4	True	1	80
+leaf:multi-ciliated%20epithelial%20cell	multi-ciliated epithelial cell	dataset_leaf	multi-ciliated epithelial cell	CL:0005012	5	True	1	160
+leaf:myofibroblast%20cell	myofibroblast cell	dataset_leaf	myofibroblast cell	CL:0000186	3	True	1	80
+leaf:nasal%20mucosa%20goblet%20cell	nasal mucosa goblet cell	dataset_leaf	nasal mucosa goblet cell	CL:0002480	6	True	1	80
+leaf:natural%20killer%20cell	natural killer cell	dataset_leaf	natural killer cell	CL:0000623	8	True	1	80
+leaf:non-classical%20monocyte	non-classical monocyte	dataset_leaf	non-classical monocyte	CL:0000875	5	True	1	80
+leaf:plasma%20cell	plasma cell	dataset_leaf	plasma cell	CL:0000786	8	True	1	80
+leaf:plasmacytoid%20dendritic%20cell	plasmacytoid dendritic cell	dataset_leaf	plasmacytoid dendritic cell	CL:0000784	6	True	1	80
+leaf:pulmonary%20artery%20endothelial%20cell	pulmonary artery endothelial cell	dataset_leaf	pulmonary artery endothelial cell	CL:1001568	7	True	1	80
+leaf:respiratory%20basal%20cell	respiratory basal cell	dataset_leaf	respiratory basal cell	CL:0002633	5	True	1	160
+leaf:respiratory%20hillock%20cell	respiratory hillock cell	dataset_leaf	respiratory hillock cell	CL:4030023	5	True	1	80
+leaf:serous%20secreting%20cell	serous secreting cell	dataset_leaf	serous secreting cell	CL:0000313	4	True	1	80
+leaf:smooth%20muscle%20cell	smooth muscle cell	dataset_leaf	smooth muscle cell	CL:0000192	5	True	1	80
+leaf:stromal%20cell	stromal cell	dataset_leaf	stromal cell	CL:0000499	4	True	1	80
+leaf:tracheobronchial%20goblet%20cell	tracheobronchial goblet cell	dataset_leaf	tracheobronchial goblet cell	CL:0019003	6	True	1	80
+leaf:tracheobronchial%20serous%20cell	tracheobronchial serous cell	dataset_leaf	tracheobronchial serous cell	CL:0019001	3	True	1	80
+leaf:tracheobronchial%20smooth%20muscle%20cell	tracheobronchial smooth muscle cell	dataset_leaf	tracheobronchial smooth muscle cell	CL:0019019	6	True	1	80
+leaf:type%20I%20pneumocyte	type I pneumocyte	dataset_leaf	type I pneumocyte	CL:0002062	5	True	1	80
+leaf:type%20II%20pneumocyte	type II pneumocyte	dataset_leaf	type II pneumocyte	CL:0002063	6	True	1	160
+leaf:vein%20endothelial%20cell	vein endothelial cell	dataset_leaf	vein endothelial cell	CL:0002543	6	True	1	160

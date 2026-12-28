@@ -1,0 +1,54 @@
+schema_version: 1
+description: Train, temperature-calibration, CRC-calibration, and test split policy.
+
+columns:
+  cell_id: cell_id
+  donor_id: donor_id
+  study_id: study_id
+  label: cell_type_harmonized
+  lineage: ann_level_1
+  disease_status: disease_status
+
+main_in_distribution:
+  blocking: donor_id
+  stratify_approximately_by:
+    - ann_level_1
+    - disease_status
+  proportions:
+    train: 0.60
+    temp_cal: 0.10
+    crc_cal: 0.15
+    test: 0.15
+  seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+leave_one_study:
+  enabled_for:
+    - hlca_full
+    - hlca_pilot_10000
+  max_heldout_studies: 5
+  heldout_studies: null
+  reference_proportions:
+    train: 0.60
+    temp_cal: 0.10
+    crc_cal: 0.15
+
+target_calibrated_shift:
+  enabled_for:
+    - hlca_full
+    - hlca_pilot_10000
+  n_per_leaf: [25, 50, 100]
+  min_test_cells_per_leaf: 5
+  reference_proportions:
+    train: 0.60
+    temp_cal: 0.10
+
+quality_control:
+  min_crc_cal_and_test_cells_per_label: 30
+  note: >
+    The splitter reports violations rather than filtering labels. If a split is
+    used for the primary benchmark, rerun preprocessing with the selected split
+    if labels must be excluded after donor-blocked splitting.
+
+outputs:
+  split_dir: splits
+  logs_dir: logs

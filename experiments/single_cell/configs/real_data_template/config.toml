@@ -1,0 +1,47 @@
+[experiment]
+reps = 1
+alpha = 0.1
+w = 0.5
+seed = 0
+workers = "max"
+progress = true
+methods = ["top1", "leaf_crc", "hcrc_compress", "hcrc_cover", "softmax_threshold"]
+calibration_rule = "paper"
+
+[dataset]
+name = "my_real_dataset"
+loader = "anndata"
+root = "/path/to/my/data"
+adata_path = "my_real_dataset.h5ad"
+tree_path = "my_real_dataset_tree.json"
+load_features = true
+load_precomputed_scores = false
+cell_id_col = "cell_id"
+label_col = "cell_type"
+
+[preprocessing]
+train_fraction = 0.6
+cal_fraction = 0.2
+test_fraction = 0.2
+stratify = true
+shuffle = true
+drop_unknown_labels = false
+
+[model]
+type = "torch_mlp"
+epochs = 20
+batch_size = 512
+lr = 0.001
+weight_decay = 0.0001
+hidden_dims = [256]
+dropout = 0.1
+device = "auto"
+seed = 0
+num_workers = 0
+
+[nonconformity]
+type = "thr"
+
+[output]
+rows_csv = "experiments/single_cell/configs/real_data_template/results/rows.csv"
+summary_csv = "experiments/single_cell/configs/real_data_template/results/summary.csv"

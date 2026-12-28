@@ -1,0 +1,51 @@
+cell_type_harmonized	cell_ontology_id	cell_ontology_name	source	manual_review_status
+B cell	CL:0000236	B cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+CD1c-positive myeloid dendritic cell	CL:0002399	CD1c-positive myeloid dendritic cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+CD4-positive, alpha-beta T cell	CL:0000624	CD4-positive, alpha-beta T cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+CD8-positive, alpha-beta T cell	CL:0000625	CD8-positive, alpha-beta T cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+T cell	CL:0000084	T cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+acinar cell	CL:0000622	acinar cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+alveolar macrophage	CL:0000583	alveolar macrophage	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+alveolar type 1 fibroblast cell	CL:4028004	alveolar type 1 fibroblast cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+alveolar type 2 fibroblast cell	CL:4028006	alveolar adventitial fibroblast	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+bronchial goblet cell	CL:1000312	bronchial goblet cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+bronchus fibroblast of lung	CL:2000093	bronchus fibroblast of lung	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+brush cell of trachebronchial tree	CL:0002075	brush cell of tracheobronchial tree	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+capillary endothelial cell	CL:0002144	capillary endothelial cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+ciliated columnar cell of tracheobronchial tree	CL:0002145	multiciliated columnar cell of tracheobronchial tree	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+classical monocyte	CL:0000860	classical monocyte	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+club cell	CL:0000158	club cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+conventional dendritic cell	CL:0000990	conventional dendritic cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+dendritic cell	CL:0000451	dendritic cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+elicited macrophage	CL:0000861	elicited macrophage	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+endothelial cell of lymphatic vessel	CL:0002138	endothelial cell of lymphatic vessel	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+epithelial cell of alveolus of lung	CL:0000322	pulmonary alveolar epithelial cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+epithelial cell of lower respiratory tract	CL:0002632	epithelial cell of lower respiratory tract	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+fibroblast	CL:0000057	fibroblast	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+hematopoietic stem cell	CL:0000037	hematopoietic stem cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+ionocyte	CL:0005006	ionocyte	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+lung macrophage	CL:1001603	lung macrophage	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+lung neuroendocrine cell	CL:1000223	pulmonary neuroendocrine cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+lung pericyte	CL:0009089	lung pericyte	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+mast cell	CL:0000097	mast cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+mesothelial cell	CL:0000077	mesothelial cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+mucus secreting cell	CL:0000319	mucus secreting cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+multi-ciliated epithelial cell	CL:0005012	multiciliated epithelial cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+myofibroblast cell	CL:0000186	myofibroblast cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+nasal mucosa goblet cell	CL:0002480	nasal mucosa goblet cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+natural killer cell	CL:0000623	natural killer cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+non-classical monocyte	CL:0000875	non-classical monocyte	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+plasma cell	CL:0000786	plasma cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+plasmacytoid dendritic cell	CL:0000784	plasmacytoid dendritic cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+pulmonary artery endothelial cell	CL:1001568	pulmonary artery endothelial cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+respiratory basal cell	CL:0002633	respiratory basal cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+respiratory hillock cell	CL:4030023	respiratory tract hillock cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+serous secreting cell	CL:0000313	serous secreting cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+smooth muscle cell	CL:0000192	smooth muscle cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+stromal cell	CL:0000499	stromal cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+tracheobronchial goblet cell	CL:0019003	tracheobronchial goblet cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+tracheobronchial serous cell	CL:0019001	tracheobronchial serous cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+tracheobronchial smooth muscle cell	CL:0019019	tracheobronchial smooth muscle cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+type I pneumocyte	CL:0002062	pulmonary alveolar type 1 cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+type II pneumocyte	CL:0002063	pulmonary alveolar type 2 cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata
+vein endothelial cell	CL:0002543	vein endothelial cell	hlca_pilot_10000.h5ad:cell_type_harmonized,cell_ontology_id	auto_from_anndata

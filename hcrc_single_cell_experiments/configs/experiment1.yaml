@@ -1,0 +1,42 @@
+schema_version: 1
+description: Main Experiment 1, in-distribution risk control.
+
+datasets:
+  - name: hlca_pilot_10000
+    display_name: HLCA pilot
+    role: local_verification
+    seeds: [0]
+
+alpha_grid: [0.01, 0.025, 0.05, 0.10, 0.20]
+
+score_source_policy:
+  allowed:
+    - calibrated
+  formal_required: calibrated
+  note: >
+    Experiment 1 requires calibrated Step 7 probabilities. Use raw-softmax only
+    through an explicit debugging override outside manuscript summaries.
+
+methods:
+  - method: leaf_crc
+    label: Leaf-CRC
+  - method: hcrc_compress
+    label: HCRC-Compress
+    w: 0.5
+  - method: hcrc_cover
+    label: HCRC-Cover
+    w: 0.5
+    aggregation: max
+
+bootstrap:
+  cluster: donor
+  n_resamples: 2000
+  random_seed: 20260517
+  write_samples: false
+
+outputs:
+  metrics_dir: metrics
+  results_dir: results/main
+  figures_dir: figures/main
+  logs_dir: logs
+  write_figure: true

@@ -1,0 +1,502 @@
+cell_id,popv_prediction,consensus_score,true_label,correct
+AAACCTGAGCTGAACG_F02522,epithelial cell of alveolus of lung,1.0,type I pneumocyte,0
+AAACCTGTCTGAGTGT_F01607,CD1c-positive myeloid dendritic cell,2.0,elicited macrophage,0
+AAAGTAGTCAGCTCTC_F02526,capillary endothelial cell,2.0,pulmonary artery endothelial cell,0
+AACCGCGAGTGGTAGC_F02617,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+AACTCAGAGGTGTGGT_F02617,alveolar macrophage,2.0,alveolar macrophage,1
+AACTCAGCAGTTTACG_HD68,capillary endothelial cell,2.0,capillary endothelial cell,1
+AACTCTTTCTGGCGTG_F01365,non-classical monocyte,2.0,non-classical monocyte,1
+AACTTTCCAGGTCGTC_F01851,type II pneumocyte,2.0,type II pneumocyte,1
+AAGACCTGTGCCTGTG_F02611,pulmonary artery endothelial cell,1.0,pulmonary artery endothelial cell,1
+AAGGTTCGTATATGGA_F02524,vein endothelial cell,2.0,vein endothelial cell,1
+AAGTCTGCATCGGAAG_HD67,"CD4-positive, alpha-beta T cell",1.0,"CD4-positive, alpha-beta T cell",1
+AAGTCTGTCTCAAACG_F01403,pulmonary artery endothelial cell,2.0,pulmonary artery endothelial cell,1
+AATCCAGAGTGTACCT_F02617,type I pneumocyte,2.0,type II pneumocyte,0
+AATCCAGCATAAGACA_F02992,classical monocyte,1.0,classical monocyte,1
+ACACCGGCAATGGACG_F02611,type II pneumocyte,2.0,type II pneumocyte,1
+ACACTGATCGGCGCTA_F02607,vein endothelial cell,2.0,vein endothelial cell,1
+ACATACGCAGTAGAGC_F02617,epithelial cell of alveolus of lung,2.0,epithelial cell of alveolus of lung,1
+ACCAGTATCTTTCCTC_HD66,ciliated columnar cell of tracheobronchial tree,2.0,ciliated columnar cell of tracheobronchial tree,1
+ACCTTTAGTGTTGGGA_F01607,alveolar macrophage,1.0,elicited macrophage,0
+ACGATACTCTCAACTT_F02617,epithelial cell of lower respiratory tract,2.0,epithelial cell of lower respiratory tract,1
+ACGCAGCGTATTCTCT_F02617,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+ACGCAGCTCACCGGGT_HD66,hematopoietic stem cell,2.0,hematopoietic stem cell,1
+ACTGTCCGTACAGACG_HD101,vein endothelial cell,2.0,vein endothelial cell,1
+ACTGTCCTCTGCTGCT_HD70,vein endothelial cell,2.0,vein endothelial cell,1
+ACTTACTGTCAATACC_F02992,classical monocyte,2.0,classical monocyte,1
+ACTTACTGTCTTCTCG_F01366,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+AGATTGCTCCGTACAA_F02617,pulmonary artery endothelial cell,2.0,pulmonary artery endothelial cell,1
+AGCAGCCAGGTGGGTT_F02524,epithelial cell of lower respiratory tract,2.0,epithelial cell of lower respiratory tract,1
+AGCATACAGCGATATA_F02522,elicited macrophage,2.0,elicited macrophage,1
+AGCCTAAAGAAAGTGG_F01508,lung macrophage,1.0,non-classical monocyte,0
+AGCCTAAGTGATGATA_F02611,multi-ciliated epithelial cell,2.0,multi-ciliated epithelial cell,1
+AGCTCCTCAGGCTGAA_HD66,ciliated columnar cell of tracheobronchial tree,1.0,ciliated columnar cell of tracheobronchial tree,1
+AGCTTGACACGGTAGA_HD67,capillary endothelial cell,2.0,capillary endothelial cell,1
+AGGGAGTGTCTGGAGA_F01607,alveolar macrophage,1.0,elicited macrophage,0
+AGGTCCGCATTGAGCT_F01639,elicited macrophage,1.0,elicited macrophage,1
+AGTAGTCAGATGCCAG_F01692,pulmonary artery endothelial cell,2.0,pulmonary artery endothelial cell,1
+AGTGAGGGTGTGGCTC_F02524,pulmonary artery endothelial cell,1.0,pulmonary artery endothelial cell,1
+AGTGAGGTCTGCAAGT_F02526,epithelial cell of alveolus of lung,1.0,epithelial cell of alveolus of lung,1
+ATAAGAGTCTGATTCT_HD66,hematopoietic stem cell,2.0,hematopoietic stem cell,1
+ATAGACCCAGATCGGA_F01513,elicited macrophage,2.0,elicited macrophage,1
+ATCACGAGTGTGCCTG_HD101,type I pneumocyte,2.0,type I pneumocyte,1
+ATCATGGTCTGCGACG_F01157,type II pneumocyte,2.0,type II pneumocyte,1
+ATGAGGGCAAGAAAGG_F01639,non-classical monocyte,2.0,non-classical monocyte,1
+ATGGGAGTCATCGGAT_HD66,hematopoietic stem cell,2.0,hematopoietic stem cell,1
+ATGTGTGTCTGAGGGA_F01365,mesothelial cell,2.0,mesothelial cell,1
+ATTACTCAGAATGTTG_F01874,vein endothelial cell,2.0,vein endothelial cell,1
+ATTACTCTCATACGGT_F02617,type II pneumocyte,2.0,type II pneumocyte,1
+ATTATCCAGGTGCAAC_F01851,alveolar macrophage,2.0,alveolar macrophage,1
+ATTATCCGTCCTAGCG_F02992,lung macrophage,2.0,lung macrophage,1
+ATTGGACGTCTGGTCG_HD67,epithelial cell of alveolus of lung,2.0,epithelial cell of alveolus of lung,1
+ATTGGTGAGGCCCTCA_F02522,alveolar macrophage,1.0,alveolar macrophage,1
+ATTTCTGTCTGGTATG_HD67,multi-ciliated epithelial cell,2.0,multi-ciliated epithelial cell,1
+CAACCTCAGTGCTGCC_F02526,epithelial cell of alveolus of lung,2.0,epithelial cell of alveolus of lung,1
+CAACTAGGTGCCTGTG_F01483,type II pneumocyte,2.0,type II pneumocyte,1
+CAAGAAAAGACCACGA_F02617,alveolar macrophage,1.0,endothelial cell of lymphatic vessel,0
+CAAGATCTCAAAGACA_F01607,alveolar macrophage,1.0,elicited macrophage,0
+CAAGTTGAGAGCTTCT_F01851,type II pneumocyte,2.0,type II pneumocyte,1
+CACAAACCACGTCTCT_F02522,capillary endothelial cell,2.0,capillary endothelial cell,1
+CACAGGCTCCGCATAA_F01851,alveolar macrophage,2.0,alveolar macrophage,1
+CACATTTTCGTCTGAA_F01851,ciliated columnar cell of tracheobronchial tree,1.0,multi-ciliated epithelial cell,0
+CACCTTGCACGCTTTC_F01394,alveolar macrophage,2.0,alveolar macrophage,1
+CACTCCACAATAGCAA_F02617,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+CAGAGAGAGAACTCGG_F02611,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+CAGATCACAATGAATG_F01157,type II pneumocyte,2.0,type II pneumocyte,1
+CAGCCGAAGCTAGTCT_F02526,epithelial cell of alveolus of lung,1.0,epithelial cell of alveolus of lung,1
+CATATGGAGCCACGCT_F02617,type II pneumocyte,2.0,type II pneumocyte,1
+CATATGGCATGGAATA_F02524,ciliated columnar cell of tracheobronchial tree,2.0,ciliated columnar cell of tracheobronchial tree,1
+CATCGAACAGGGTACA_HD68,vein endothelial cell,2.0,vein endothelial cell,1
+CATGCCTGTAGAGCTG_F02607,vein endothelial cell,2.0,vein endothelial cell,1
+CCACGGATCCCACTTG_F02524,myofibroblast cell,2.0,myofibroblast cell,1
+CCAGCGAAGTCGCCGT_F01157,lung macrophage,2.0,elicited macrophage,0
+CCATGTCCAATCTACG_F02092,epithelial cell of lower respiratory tract,2.0,epithelial cell of lower respiratory tract,1
+CCCAGTTGTTGTACAC_F01365,classical monocyte,2.0,classical monocyte,1
+CCCAGTTTCCTTGCCA_F03045,alveolar macrophage,2.0,alveolar macrophage,1
+CCCATACAGCGATATA_F01851,epithelial cell of alveolus of lung,1.0,type II pneumocyte,0
+CCTACACAGAGCTATA_F01394,multi-ciliated epithelial cell,2.0,multi-ciliated epithelial cell,1
+CCTACACGTTACGACT_F01365,capillary endothelial cell,2.0,pulmonary artery endothelial cell,0
+CCTACCACAGCATACT_HD68,pulmonary artery endothelial cell,2.0,pulmonary artery endothelial cell,1
+CCTAGCTGTAATAGCA_F02617,epithelial cell of alveolus of lung,1.0,epithelial cell of alveolus of lung,1
+CCTCAGTTCGTTTAGG_HD67,alveolar type 2 fibroblast cell,2.0,alveolar type 2 fibroblast cell,1
+CCTTCGAAGAGCTGCA_F02613,multi-ciliated epithelial cell,2.0,multi-ciliated epithelial cell,1
+CCTTCGAAGATCTGCT_F02522,pulmonary artery endothelial cell,2.0,pulmonary artery endothelial cell,1
+CGAACATTCTTGTATC_F02522,epithelial cell of lower respiratory tract,2.0,epithelial cell of lower respiratory tract,1
+CGAATGTTCCGAAGAG_HD66,hematopoietic stem cell,2.0,hematopoietic stem cell,1
+CGACTTCTCAACTCTT_HD67,hematopoietic stem cell,2.0,hematopoietic stem cell,1
+CGACTTCTCTTTAGGG_F02526,"CD4-positive, alpha-beta T cell",2.0,"CD4-positive, alpha-beta T cell",1
+CGAGCCACACTAAGTC_F01367,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+CGATGGCAGGATGCGT_F02617,vein endothelial cell,2.0,vein endothelial cell,1
+CGGACTGTCTCATTCA_F02611,type II pneumocyte,2.0,type II pneumocyte,1
+CGGAGTCTCCTTTCTC_F01506,type II pneumocyte,2.0,type II pneumocyte,1
+CGTAGGCTCTGCTGTC_F01157,alveolar macrophage,1.0,elicited macrophage,0
+CGTGAGCGTCTCCACT_F01365,hematopoietic stem cell,2.0,hematopoietic stem cell,1
+CGTGTCTTCTGAAAGA_F01639,ciliated columnar cell of tracheobronchial tree,2.0,ciliated columnar cell of tracheobronchial tree,1
+CTAAGACCAACGCACC_F02607,epithelial cell of alveolus of lung,2.0,epithelial cell of lower respiratory tract,0
+CTAATGGGTAGCACGA_F02617,vein endothelial cell,2.0,vein endothelial cell,1
+CTACGTCAGTCTCCTC_HD67,epithelial cell of alveolus of lung,2.0,epithelial cell of alveolus of lung,1
+CTAGCCTAGTCTCGGC_F02524,vein endothelial cell,2.0,vein endothelial cell,1
+CTAGCCTCAAGAAGAG_F02611,club cell,1.0,epithelial cell of lower respiratory tract,0
+CTCATTATCATTTGGG_F02992,classical monocyte,2.0,classical monocyte,1
+CTCCTAGAGTTAGGTA_F02522,epithelial cell of alveolus of lung,2.0,epithelial cell of alveolus of lung,1
+CTCCTAGGTACGACCC_F02528,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+CTCGTACTCCACGAAT_F01851,non-classical monocyte,2.0,non-classical monocyte,1
+CTCGTCAGTCCCGACA_HD68,alveolar macrophage,1.0,vein endothelial cell,0
+CTCTAATTCCTCAACC_F02607,elicited macrophage,2.0,elicited macrophage,1
+CTCTAATTCTCGTATT_F02617,epithelial cell of alveolus of lung,2.0,epithelial cell of alveolus of lung,1
+CTCTACGCAGGATTGG_F02528,vein endothelial cell,2.0,vein endothelial cell,1
+CTGATAGGTCCTAGCG_F01641,mesothelial cell,2.0,mesothelial cell,1
+CTGATCCTCGAGAACG_HD67,alveolar macrophage,2.0,alveolar macrophage,1
+CTGATCCTCGTCCGTT_HD68,alveolar macrophage,2.0,alveolar macrophage,1
+CTGTTTAGTCGCGGTT_F02611,type II pneumocyte,2.0,ciliated columnar cell of tracheobronchial tree,0
+CTTACCGAGCCAGGAT_F03045,vein endothelial cell,2.0,vein endothelial cell,1
+CTTCTCTCACAAGCCC_F02528,pulmonary artery endothelial cell,2.0,pulmonary artery endothelial cell,1
+CTTCTCTTCCCTCTTT_F00409,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+F00431_ACCGTAAGTAACGTTC_haberman,conventional dendritic cell,2.0,conventional dendritic cell,1
+F01172_TGAAAGACAACAACCT_haberman,elicited macrophage,2.0,elicited macrophage,1
+F01173_ACATCAGTCCCTTGTG_haberman,CD1c-positive myeloid dendritic cell,1.0,non-classical monocyte,0
+F01173_ACGTCAATCACCCGAG_haberman,elicited macrophage,2.0,elicited macrophage,1
+F01173_AGGGATGGTATTCGTG_haberman,mesothelial cell,2.0,mesothelial cell,1
+F01173_CTGTGCTGTTACGCGC_haberman,vein endothelial cell,2.0,vein endothelial cell,1
+F01173_GACCAATCAAGAAAGG_haberman,epithelial cell of lower respiratory tract,2.0,epithelial cell of lower respiratory tract,1
+F01214_CTCTGGTTCAAGATCC_haberman,lung macrophage,2.0,lung macrophage,1
+F01214_TGACTTTAGTGACTCT_haberman,epithelial cell of alveolus of lung,2.0,epithelial cell of alveolus of lung,1
+F01303_CAGATCAAGTCAATAG_haberman,CD1c-positive myeloid dendritic cell,2.0,CD1c-positive myeloid dendritic cell,1
+F01303_CTCGAAATCTACTCAT_haberman,elicited macrophage,2.0,elicited macrophage,1
+F01375_AGTGGGATCAGTTAGC_haberman,classical monocyte,2.0,classical monocyte,1
+F01376_TTCTCCTGTCTCCCTA_haberman,alveolar macrophage,2.0,elicited macrophage,0
+F01379_ACGCCAGAGTCAATAG_haberman,myofibroblast cell,2.0,myofibroblast cell,1
+F01379_CATTATCCAGCTGTAT_haberman,elicited macrophage,2.0,elicited macrophage,1
+F01380_TAAGTGCAGTGTACGG_haberman,elicited macrophage,2.0,alveolar macrophage,0
+F01386_GATGAAATCAGCACAT_haberman,CD1c-positive myeloid dendritic cell,2.0,CD1c-positive myeloid dendritic cell,1
+F01390_AACTCCCAGTGTACTC_haberman,epithelial cell of lower respiratory tract,2.0,epithelial cell of lower respiratory tract,1
+F01390_ACTGAACTCCGTAGTA_haberman,epithelial cell of lower respiratory tract,2.0,epithelial cell of lower respiratory tract,1
+F01391_CTGATCCAGTCTTGCA_haberman,epithelial cell of lower respiratory tract,2.0,epithelial cell of lower respiratory tract,1
+F01392_CCTCAGTCAAGTTCTG_haberman,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+GAATAAGCAGGCTGAA_F02092,vein endothelial cell,2.0,vein endothelial cell,1
+GAATGAAAGATCCCAT_F02607,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+GACACGCCACAGGCCT_F02526,conventional dendritic cell,2.0,conventional dendritic cell,1
+GACCTGGTCCGAGCCA_F02524,natural killer cell,2.0,natural killer cell,1
+GACGGCTGTAGAGCTG_F01607,lung macrophage,2.0,lung macrophage,1
+GACGGCTTCCCTTGTG_HD66,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+GACGTGCGTCGCTTTC_HD67,classical monocyte,2.0,lung macrophage,0
+GACTACAAGACTTGAA_F02607,capillary endothelial cell,2.0,capillary endothelial cell,1
+GACTGCGAGCCGGTAA_F01851,epithelial cell of alveolus of lung,2.0,epithelial cell of alveolus of lung,1
+GATCGCGGTAAACCTC_F01365,T cell,2.0,T cell,1
+GATCGTAAGCTAAACA_F02617,vein endothelial cell,2.0,vein endothelial cell,1
+GATCTAGAGTGGGCTA_F00409,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+GATCTAGGTCTTGCGG_F02524,epithelial cell of lower respiratory tract,2.0,epithelial cell of lower respiratory tract,1
+GCAAACTCATAGTAAG_F02992,classical monocyte,1.0,non-classical monocyte,0
+GCATGATAGGTGTTAA_F01483,type II pneumocyte,2.0,type II pneumocyte,1
+GCATGCGCAGGTCGTC_F01607,vein endothelial cell,2.0,vein endothelial cell,1
+GCATGCGTCACATACG_F01851,multi-ciliated epithelial cell,2.0,multi-ciliated epithelial cell,1
+GCCTCTAAGGACTGGT_F02607,capillary endothelial cell,2.0,capillary endothelial cell,1
+GCCTCTACAGCTGTAT_F01403,T cell,1.0,alveolar macrophage,0
+GCCTCTATCAAGCCTA_F02509,alveolar macrophage,1.0,elicited macrophage,0
+GCGAGAAGTATATCCG_HD66,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+GCTCCTAAGGAATGGA_F02522,myofibroblast cell,2.0,myofibroblast cell,1
+GCTCCTAAGTCACGCC_F02617,alveolar macrophage,2.0,alveolar macrophage,1
+GCTCTGTGTCCAACTA_F01851,conventional dendritic cell,2.0,conventional dendritic cell,1
+GCTGCAGAGCGAAGGG_F02524,hematopoietic stem cell,2.0,hematopoietic stem cell,1
+GCTGCGAGTAACGTTC_F01851,type II pneumocyte,2.0,type II pneumocyte,1
+GCTGGGTTCGGTCTAA_F02617,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+GCTTGAAGTTGCCTCT_F01403,lung macrophage,2.0,non-classical monocyte,0
+GGAAAGCAGTGTTTGC_HD70,pulmonary artery endothelial cell,2.0,pulmonary artery endothelial cell,1
+GGACAAGGTCCGAGTC_F02092,type II pneumocyte,2.0,type II pneumocyte,1
+GGACGTCGTTGGACCC_F01366,vein endothelial cell,2.0,vein endothelial cell,1
+GGAGCAAAGTGTACTC_F02617,epithelial cell of alveolus of lung,2.0,epithelial cell of lower respiratory tract,0
+GGCAATTCACACTGCG_F02607,epithelial cell of alveolus of lung,2.0,epithelial cell of alveolus of lung,1
+GGCAATTCATTGCGGC_F01365,classical monocyte,2.0,non-classical monocyte,0
+GGCGTGTTCGGGAGTA_F02617,type II pneumocyte,2.0,type II pneumocyte,1
+GGCTCGAAGCGCTTAT_HD66,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+GGCTCGATCAGGATCT_F01851,club cell,2.0,club cell,1
+GGCTGGTTCCTCATTA_F02617,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+GGGAATGAGGTGATTA_F02528,pulmonary artery endothelial cell,2.0,pulmonary artery endothelial cell,1
+GGTGAAGTCAGAGCTT_F01394,alveolar macrophage,1.0,non-classical monocyte,0
+GGTGTTATCAAGCCTA_F01639,alveolar macrophage,2.0,alveolar macrophage,1
+GGTGTTATCTTCGAGA_F01394,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+GTAACTGCACGGCCAT_F02526,classical monocyte,2.0,classical monocyte,1
+GTAGTCAGTGAGGGAG_F02528,epithelial cell of alveolus of lung,2.0,epithelial cell of alveolus of lung,1
+GTCAAGTTCATCGATG_F02730,conventional dendritic cell,2.0,conventional dendritic cell,1
+GTCACGGCAAACCCAT_HD68,capillary endothelial cell,2.0,capillary endothelial cell,1
+GTCCTCAAGAAGCCCA_F02607,capillary endothelial cell,2.0,capillary endothelial cell,1
+GTCTTCGGTAGAAAGG_F01157,alveolar macrophage,1.0,elicited macrophage,0
+GTCTTCGGTGGTAACG_F02613,alveolar macrophage,1.0,elicited macrophage,0
+GTGAAGGCAGTGACAG_F02611,epithelial cell of lower respiratory tract,1.0,epithelial cell of lower respiratory tract,1
+GTGCATAAGGCATGTG_F02092,epithelial cell of alveolus of lung,1.0,epithelial cell of lower respiratory tract,0
+GTGCATACAAGTACCT_F02611,acinar cell,1.0,epithelial cell of lower respiratory tract,0
+GTGCTTCCAAAGGCGT_F01851,ciliated columnar cell of tracheobronchial tree,1.0,ciliated columnar cell of tracheobronchial tree,1
+GTGGGTCAGTTGCAGG_F01394,alveolar macrophage,2.0,non-classical monocyte,0
+GTTAAGCAGATGCCTT_F01639,non-classical monocyte,2.0,non-classical monocyte,1
+GTTCATTTCGTCTGAA_F01394,CD1c-positive myeloid dendritic cell,2.0,CD1c-positive myeloid dendritic cell,1
+GTTCATTTCTTGTATC_F02522,type II pneumocyte,2.0,type II pneumocyte,1
+GTTCGGGAGTGGACGT_F02607,capillary endothelial cell,2.0,capillary endothelial cell,1
+ILD53_CCTTTCTGTGCAGGTA_haberman,CD1c-positive myeloid dendritic cell,2.0,CD1c-positive myeloid dendritic cell,1
+ILD53_CTAAGACTCCTTGACC_haberman,epithelial cell of alveolus of lung,2.0,type II pneumocyte,0
+ILD53_GCATACATCTCCGGTT_haberman,epithelial cell of lower respiratory tract,2.0,epithelial cell of lower respiratory tract,1
+ILD55_GCATGTATCGTACCGG_haberman,classical monocyte,2.0,classical monocyte,1
+ILD55_GTAGGCCAGGGTGTTG_haberman,epithelial cell of alveolus of lung,2.0,epithelial cell of lower respiratory tract,0
+ILD55_TGACTTTTCCCGACTT_haberman,pulmonary artery endothelial cell,2.0,pulmonary artery endothelial cell,1
+ILD57_AGTAGTCTCTATCGCC_haberman,epithelial cell of lower respiratory tract,2.0,epithelial cell of lower respiratory tract,1
+ILD57_ATGCGATGTAGAAAGG_haberman,vein endothelial cell,2.0,vein endothelial cell,1
+ILD57_CAAGAAAGTACTCAAC_haberman,capillary endothelial cell,2.0,capillary endothelial cell,1
+ILD57_CGAATGTGTCTTGATG_haberman,capillary endothelial cell,2.0,capillary endothelial cell,1
+ILD57_GGGTTGCTCGCCTGTT_haberman,vein endothelial cell,2.0,vein endothelial cell,1
+ILD58_AGCTCTCTCAATCACG_haberman,myofibroblast cell,2.0,myofibroblast cell,1
+ILD58_CAGCTGGCACCAGTTA_haberman,alveolar macrophage,2.0,alveolar macrophage,1
+ILD58_CATCCACCAAGTCTGT_haberman,alveolar macrophage,2.0,alveolar macrophage,1
+ILD58_CTACACCAGCGTGAGT_haberman,capillary endothelial cell,2.0,capillary endothelial cell,1
+ILD58_CTCTACGTCACAGGCC_haberman,alveolar macrophage,2.0,alveolar macrophage,1
+ILD58_TGGGAAGCAGTATAAG_haberman,alveolar macrophage,2.0,alveolar macrophage,1
+ILD59-1_ACATACGTCCCATTTA_haberman,alveolar macrophage,2.0,alveolar macrophage,1
+ILD59-1_ACTTACTAGCCAGAAC_haberman,elicited macrophage,2.0,elicited macrophage,1
+ILD59-1_ATTTCTGGTACAGACG_haberman,alveolar macrophage,2.0,alveolar macrophage,1
+ILD59-1_CTAGAGTCAGTTCCCT_haberman,vein endothelial cell,2.0,vein endothelial cell,1
+ILD59-1_GGGAATGGTCACCCAG_haberman,vein endothelial cell,2.0,vein endothelial cell,1
+ILD59-1_GTCAAGTAGAAACGAG_haberman,alveolar macrophage,2.0,alveolar macrophage,1
+ILD59-1_GTGAAGGTCAGCAACT_haberman,alveolar macrophage,2.0,alveolar macrophage,1
+ILD59-1_GTGCAGCGTAAAGTCA_haberman,conventional dendritic cell,2.0,conventional dendritic cell,1
+ILD59-1_TATTACCGTGCAGGTA_haberman,alveolar macrophage,2.0,alveolar macrophage,1
+ILD59-1_TGAAAGATCCGCGTTT_haberman,alveolar macrophage,2.0,alveolar macrophage,1
+ILD59-2_CTGATAGCATTTGCCC_haberman,pulmonary artery endothelial cell,2.0,pulmonary artery endothelial cell,1
+ILD59-2_GCGCAACTCCGTCATC_haberman,type II pneumocyte,2.0,type II pneumocyte,1
+ILD59-2_GGACGTCCATGGTCTA_haberman,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+ILD59-2_GGCAATTGTTTACTCT_haberman,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+ILD59-2_GGGCACTCAGCGAACA_haberman,alveolar macrophage,2.0,alveolar macrophage,1
+ILD59-2_TAGTGGTCATCTGGTA_haberman,type II pneumocyte,2.0,type II pneumocyte,1
+ILD59-2_TGTATTCTCTTGAGAC_haberman,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+ILD60-1_CTGGTCTGTCTCCACT_haberman,ciliated columnar cell of tracheobronchial tree,2.0,ciliated columnar cell of tracheobronchial tree,1
+ILD60-1_TAGACCAAGACCGGAT_haberman,conventional dendritic cell,2.0,conventional dendritic cell,1
+ILD60-1_TGGCCAGAGAAACGAG_haberman,epithelial cell of lower respiratory tract,2.0,epithelial cell of lower respiratory tract,1
+ILD60-1_TTTCCTCAGATGGGTC_haberman,epithelial cell of alveolus of lung,2.0,epithelial cell of alveolus of lung,1
+ILD60-2_AAGGTTCGTTAAAGAC_haberman,epithelial cell of lower respiratory tract,2.0,epithelial cell of lower respiratory tract,1
+ILD60-2_AGGGTGAGTAGAGGAA_haberman,ciliated columnar cell of tracheobronchial tree,2.0,ciliated columnar cell of tracheobronchial tree,1
+ILD60-2_GAATGAATCTGGCGTG_haberman,ciliated columnar cell of tracheobronchial tree,2.0,ciliated columnar cell of tracheobronchial tree,1
+ILD60-2_GTTCTCGGTCCGAATT_haberman,ciliated columnar cell of tracheobronchial tree,2.0,ciliated columnar cell of tracheobronchial tree,1
+ILD60-2_TTCCCAGTCTGTCAAG_haberman,multi-ciliated epithelial cell,2.0,multi-ciliated epithelial cell,1
+ILD61-1_GAACATCCATCGGGTC_haberman,conventional dendritic cell,2.0,conventional dendritic cell,1
+ILD61-1_GTATCTTCACCTGGTG_haberman,type II pneumocyte,2.0,type II pneumocyte,1
+ILD61-1_TTATGCTAGATGAGAG_haberman,non-classical monocyte,2.0,non-classical monocyte,1
+ILD61-2_AAACGGGCAGCGTTCG_haberman,ciliated columnar cell of tracheobronchial tree,2.0,ciliated columnar cell of tracheobronchial tree,1
+ILD61-2_AGTGTCAGTAGGGTAC_haberman,epithelial cell of lower respiratory tract,2.0,epithelial cell of lower respiratory tract,1
+ILD61-2_CATTATCGTTGGTAAA_haberman,ciliated columnar cell of tracheobronchial tree,2.0,ciliated columnar cell of tracheobronchial tree,1
+ILD61-2_CTCCTAGGTCTCTTTA_haberman,ciliated columnar cell of tracheobronchial tree,2.0,ciliated columnar cell of tracheobronchial tree,1
+ILD61-2_CTGCTGTTCTGCTGCT_haberman,ciliated columnar cell of tracheobronchial tree,2.0,ciliated columnar cell of tracheobronchial tree,1
+ILD61-2_CTTAGGATCGTTTAGG_haberman,capillary endothelial cell,1.0,pulmonary artery endothelial cell,0
+ILD61-2_GAAATGAAGCGTTTAC_haberman,mesothelial cell,2.0,mesothelial cell,1
+ILD61-2_GAAGCAGCATGTCTCC_haberman,ciliated columnar cell of tracheobronchial tree,2.0,ciliated columnar cell of tracheobronchial tree,1
+ILD61-2_TTGCCGTGTTATCGGT_haberman,ciliated columnar cell of tracheobronchial tree,2.0,ciliated columnar cell of tracheobronchial tree,1
+ILD62-1_ACGATGTAGCCAGTTT_haberman,epithelial cell of lower respiratory tract,2.0,epithelial cell of lower respiratory tract,1
+ILD62-1_AGGCCACAGTACGACG_haberman,mesothelial cell,2.0,mesothelial cell,1
+ILD62-1_AGGGTGAAGCGGATCA_haberman,capillary endothelial cell,2.0,capillary endothelial cell,1
+ILD62-1_GGATGTTTCAATCTCT_haberman,epithelial cell of lower respiratory tract,2.0,epithelial cell of lower respiratory tract,1
+ILD63_AACTGGTTCTCGCATC_haberman,epithelial cell of lower respiratory tract,2.0,epithelial cell of lower respiratory tract,1
+TAAGTGCAGCCCTAAT_HD67,pulmonary artery endothelial cell,2.0,pulmonary artery endothelial cell,1
+TAAGTGCCAAGGACAC_F02607,capillary endothelial cell,2.0,capillary endothelial cell,1
+TAAGTGCGTGCGCTTG_F02611,elicited macrophage,2.0,elicited macrophage,1
+TACCTATGTAAGCACG_F01483,type II pneumocyte,2.0,type II pneumocyte,1
+TACTCGCCAAGCTGAG_HD68,capillary endothelial cell,2.0,capillary endothelial cell,1
+TAGAGCTAGCGCTTAT_HD66,epithelial cell of alveolus of lung,2.0,epithelial cell of alveolus of lung,1
+TATCAGGAGTGCCATT_F02607,natural killer cell,2.0,natural killer cell,1
+TATCAGGCATACGCTA_F02526,smooth muscle cell,2.0,myofibroblast cell,0
+TATCAGGTCACCCTCA_F01483,type II pneumocyte,2.0,type II pneumocyte,1
+TATTACCTCCGTTGTC_F02092,vein endothelial cell,2.0,vein endothelial cell,1
+TCAATCTAGTTTAGGA_HD66,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+TCACAAGTCCTTTCTC_F02092,type II pneumocyte,2.0,type II pneumocyte,1
+TCAGCTCTCGCATGAT_F02522,vein endothelial cell,2.0,vein endothelial cell,1
+TCAGGATGTGGTCTCG_HD67,epithelial cell of alveolus of lung,2.0,epithelial cell of alveolus of lung,1
+TCATTACTCCGTAGTA_F03045,alveolar macrophage,1.0,elicited macrophage,0
+TCCACACCATAGTAAG_F02607,alveolar macrophage,2.0,non-classical monocyte,0
+TCCACACGTAGGACAC_F02092,lung macrophage,2.0,non-classical monocyte,0
+TCCACACGTCAAAGAT_F02528,vein endothelial cell,2.0,vein endothelial cell,1
+TCCCGATGTATTACCG_F01365,conventional dendritic cell,2.0,conventional dendritic cell,1
+TCGCGAGAGAGTCTGG_F02526,epithelial cell of alveolus of lung,2.0,epithelial cell of alveolus of lung,1
+TCGCGTTCAGCAGTTT_F02992,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+TCGTACCAGGAACTGC_F02617,club cell,1.0,multi-ciliated epithelial cell,0
+TCGTACCTCTGCAGTA_F02607,elicited macrophage,2.0,elicited macrophage,1
+TCGTAGACACGAAAGC_HD66,epithelial cell of alveolus of lung,2.0,epithelial cell of alveolus of lung,1
+TCGTAGATCGCTAGCG_HD101,non-classical monocyte,2.0,non-classical monocyte,1
+TGACTAGAGCCCAATT_F01639,lung macrophage,2.0,lung macrophage,1
+TGACTAGTCAAACGGG_HD66,hematopoietic stem cell,2.0,hematopoietic stem cell,1
+TGACTTTGTAAGTAGT_F02617,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+TGAGCCGGTAAGGATT_F02617,type I pneumocyte,2.0,type I pneumocyte,1
+TGATTTCCAGCTGGCT_F02617,epithelial cell of alveolus of lung,2.0,epithelial cell of alveolus of lung,1
+TGCCAAAGTACTTCTT_HD67,classical monocyte,2.0,classical monocyte,1
+TGCGGGTCATAGTAAG_F02526,capillary endothelial cell,2.0,pulmonary artery endothelial cell,0
+TGCGGGTTCTAACGGT_F01394,non-classical monocyte,2.0,non-classical monocyte,1
+TGCGTGGAGGGATCTG_F02526,natural killer cell,2.0,"CD8-positive, alpha-beta T cell",0
+TGCTACCGTGGCAAAC_F01851,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+TGGCGCAAGTCGCCGT_HD101,pulmonary artery endothelial cell,2.0,pulmonary artery endothelial cell,1
+TGGCTGGAGTAAGTAC_HD70,epithelial cell of alveolus of lung,2.0,epithelial cell of alveolus of lung,1
+TGGCTGGCACGAAATA_F02607,classical monocyte,1.0,non-classical monocyte,0
+TGGGAAGGTCTCACCT_HD66,multi-ciliated epithelial cell,2.0,multi-ciliated epithelial cell,1
+TGGTTAGCACGAAACG_F02617,mesothelial cell,1.0,mesothelial cell,1
+TGTGGTATCCAGAAGG_HD67,multi-ciliated epithelial cell,2.0,multi-ciliated epithelial cell,1
+TTCCCAGAGCATGGCA_F01851,epithelial cell of alveolus of lung,2.0,epithelial cell of alveolus of lung,1
+TTCTCCTTCGGAGCAA_F01641,lung macrophage,2.0,classical monocyte,0
+TTCTTAGTCCGAGCCA_F02611,club cell,1.0,epithelial cell of lower respiratory tract,0
+TTGAACGCATGTAGTC_F01851,epithelial cell of alveolus of lung,2.0,type II pneumocyte,0
+TTGCGTCTCCTCGCAT_F01851,"CD8-positive, alpha-beta T cell",1.0,non-classical monocyte,0
+AAACGGGGTAAGTGGC_F02617,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+AACGTTGGTTACCAGT_F02617,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+AACTTTCAGCACCGCT_HD67,natural killer cell,2.0,natural killer cell,1
+AAGGAGCAGCTGCAAG_F02617,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+AAGGCAGGTCGATTGT_F02617,mesothelial cell,2.0,mesothelial cell,1
+AATCGGTGTGCTGTAT_HD66,epithelial cell of alveolus of lung,2.0,epithelial cell of alveolus of lung,1
+ACACCGGCAAAGCAAT_HD66,epithelial cell of lower respiratory tract,2.0,epithelial cell of lower respiratory tract,1
+ACATACGAGTGTGGCA_F01641,epithelial cell of alveolus of lung,2.0,epithelial cell of alveolus of lung,1
+ACATACGTCAGTGTTG_HD68,capillary endothelial cell,2.0,capillary endothelial cell,1
+ACATGGTTCAGGCAAG_F01394,non-classical monocyte,2.0,non-classical monocyte,1
+ACCGTAATCCTCCTAG_F01851,type II pneumocyte,2.0,type II pneumocyte,1
+ACGGAGACAATGGAGC_F02617,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+ACGTCAAGTAAACCTC_F02617,type I pneumocyte,2.0,type I pneumocyte,1
+ACTGAACAGCGCCTTG_F02524,lung pericyte,2.0,lung pericyte,1
+ACTGATGGTTAAAGAC_F01851,epithelial cell of alveolus of lung,1.0,type I pneumocyte,0
+ACTTACTCAAGCCGTC_F01506,elicited macrophage,2.0,elicited macrophage,1
+AGCATACCACACCGAC_F02092,type II pneumocyte,2.0,type II pneumocyte,1
+AGCCTAACATACGCCG_F01851,epithelial cell of lower respiratory tract,1.0,epithelial cell of lower respiratory tract,1
+AGCTCTCAGGTCATCT_F01639,mesothelial cell,2.0,mesothelial cell,1
+AGCTCTCTCTTACCTA_F01639,mesothelial cell,2.0,mesothelial cell,1
+AGCTTGAAGGCTCATT_F01367,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+AGCTTGACAAGCTGGA_F02526,hematopoietic stem cell,2.0,hematopoietic stem cell,1
+AGGGATGGTTCTGTTT_F02607,capillary endothelial cell,2.0,capillary endothelial cell,1
+AGGGTGATCTGTGCAA_F01365,"CD8-positive, alpha-beta T cell",2.0,"CD8-positive, alpha-beta T cell",1
+AGTTGGTTCCGTACAA_F02617,type I pneumocyte,2.0,type I pneumocyte,1
+ATCACGATCTCGGACG_HD66,multi-ciliated epithelial cell,2.0,multi-ciliated epithelial cell,1
+ATCATGGTCCCTTGTG_F02613,lung macrophage,2.0,lung macrophage,1
+ATCGAGTCAGACACTT_F01607,alveolar macrophage,2.0,elicited macrophage,0
+ATCTGCCGTAAACGCG_F01639,conventional dendritic cell,2.0,conventional dendritic cell,1
+ATGGGAGAGGTGGGTT_HD67,club cell,1.0,club cell,1
+ATTATCCCAACTGCGC_HD67,T cell,2.0,T cell,1
+ATTCTACGTCAAAGCG_F02524,hematopoietic stem cell,2.0,hematopoietic stem cell,1
+ATTTCTGAGCGTGAAC_HD67,lung macrophage,2.0,lung macrophage,1
+CAAGAAATCGACGGAA_F01367,plasma cell,2.0,plasma cell,1
+CACACTCGTATCTGCA_F01641,fibroblast,2.0,fibroblast,1
+CAGAGAGAGGGTCTCC_F02617,alveolar type 2 fibroblast cell,1.0,fibroblast,0
+CAGATCACACAACGCC_F02617,epithelial cell of alveolus of lung,2.0,epithelial cell of alveolus of lung,1
+CAGCTAACAGCTGCTG_F01692,lung macrophage,2.0,non-classical monocyte,0
+CAGCTAAGTCGAGATG_HD68,classical monocyte,2.0,classical monocyte,1
+CATTCGCGTTAAAGTG_F02607,vein endothelial cell,2.0,vein endothelial cell,1
+CCAATCCAGAAGAAGC_F02524,natural killer cell,2.0,natural killer cell,1
+CCACCTACAGAGTGTG_F01851,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+CCACCTACAGGTTTCA_F02611,lung neuroendocrine cell,2.0,lung neuroendocrine cell,1
+CCCAATCGTTCGTTGA_HD66,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+CCCAATCTCCCAGGTG_F02611,club cell,1.0,club cell,1
+CCCATACAGCCCTAAT_F01639,classical monocyte,2.0,classical monocyte,1
+CCGTTCAAGTAGGCCA_F02524,lung pericyte,2.0,lung pericyte,1
+CCGTTCACATATACGC_HD68,capillary endothelial cell,2.0,capillary endothelial cell,1
+CCGTTCAGTCGCTTCT_F02617,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+CCTAAAGAGTCGAGTG_F01851,type II pneumocyte,2.0,type II pneumocyte,1
+CCTCTGAGTAGCTCCG_F02509,elicited macrophage,2.0,elicited macrophage,1
+CCTTCGATCAGTTAGC_F02617,pulmonary artery endothelial cell,2.0,pulmonary artery endothelial cell,1
+CGCGTTTAGCCGATTT_F02617,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+CGCGTTTAGCGTGAAC_HD67,natural killer cell,2.0,"CD8-positive, alpha-beta T cell",0
+CGCTGGAGTGTGAAAT_F01851,type II pneumocyte,2.0,type II pneumocyte,1
+CGGACGTTCCGTTGTC_F02611,conventional dendritic cell,2.0,conventional dendritic cell,1
+CGGACTGTCTCTTATG_F01365,mesothelial cell,2.0,mesothelial cell,1
+CGTGTCTGTCATGCAT_F01851,type I pneumocyte,2.0,type I pneumocyte,1
+CGTTAGAAGGTTCCTA_HD66,T cell,2.0,T cell,1
+CGTTAGACACGAAGCA_HD101,epithelial cell of alveolus of lung,1.0,epithelial cell of alveolus of lung,1
+CTAAGACTCAGTTAGC_F01394,multi-ciliated epithelial cell,2.0,multi-ciliated epithelial cell,1
+CTACACCGTAACGCGA_F01494,natural killer cell,2.0,natural killer cell,1
+CTACATTGTTATTCTC_HD68,alveolar type 1 fibroblast cell,2.0,alveolar type 1 fibroblast cell,1
+CTACGTCCATCATCCC_F02522,type II pneumocyte,2.0,type II pneumocyte,1
+CTAGCCTTCCACGTGG_F01851,vein endothelial cell,2.0,vein endothelial cell,1
+CTCACACTCAACACGT_F02611,club cell,2.0,club cell,1
+CTCGGAGGTTCAGGCC_HD68,alveolar macrophage,2.0,alveolar macrophage,1
+CTCGTACAGCCGCCTA_F02526,epithelial cell of lower respiratory tract,1.0,bronchial goblet cell,0
+CTCGTACGTTACTGAC_F01511,type II pneumocyte,2.0,type II pneumocyte,1
+CTCGTCAAGAATCTCC_F02617,ionocyte,2.0,ionocyte,1
+CTCTACGAGGCTCAGA_F02617,alveolar type 1 fibroblast cell,2.0,alveolar type 1 fibroblast cell,1
+CTGATCCGTACACCGC_F02617,vein endothelial cell,2.0,vein endothelial cell,1
+CTGTGCTGTCCTCTTG_F01157,type II pneumocyte,2.0,type II pneumocyte,1
+CTTAACTCATGGTCAT_F02617,club cell,2.0,epithelial cell of lower respiratory tract,0
+F00431_AGGGATGGTCATATGC_haberman,alveolar type 2 fibroblast cell,2.0,alveolar type 2 fibroblast cell,1
+F00431_TGCCAAACAAGACACG_haberman,alveolar type 2 fibroblast cell,2.0,alveolar type 2 fibroblast cell,1
+F01172_ATCGAGTCAGATCCAT_haberman,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+F01172_GGCTGGTCATAGACTC_haberman,"CD4-positive, alpha-beta T cell",2.0,"CD4-positive, alpha-beta T cell",1
+F01172_TCGGGACTCTAGAGTC_haberman,CD1c-positive myeloid dendritic cell,2.0,CD1c-positive myeloid dendritic cell,1
+F01172_TCTTCGGCAAAGGCGT_haberman,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+F01172_TTCGGTCCATGGTTGT_haberman,lung pericyte,2.0,lung pericyte,1
+F01173_TAAACCGTCTAAGCCA_haberman,"CD4-positive, alpha-beta T cell",2.0,"CD4-positive, alpha-beta T cell",1
+F01214_AAGGTTCTCAATCTCT_haberman,dendritic cell,2.0,dendritic cell,1
+F01214_ACTGTCCGTAGGACAC_haberman,vein endothelial cell,2.0,vein endothelial cell,1
+F01302_AGACGTTGTCACAAGG_haberman,classical monocyte,1.0,classical monocyte,1
+F01302_CCCAATCGTTGTGGCC_haberman,T cell,2.0,T cell,1
+F01303_AGGTCATCAAGCCATT_haberman,vein endothelial cell,2.0,vein endothelial cell,1
+F01303_GATTCAGAGGCTCAGA_haberman,alveolar type 2 fibroblast cell,2.0,alveolar type 2 fibroblast cell,1
+F01303_TGCGCAGCATGAGCGA_haberman,vein endothelial cell,2.0,vein endothelial cell,1
+F01375_CTGAAGTTCCAGAGGA_haberman,mast cell,2.0,mast cell,1
+F01375_CTGTGCTGTTCAGTAC_haberman,vein endothelial cell,2.0,vein endothelial cell,1
+F01379_AACTGGTGTACACCGC_haberman,myofibroblast cell,2.0,myofibroblast cell,1
+F01379_ACCTTTAGTCTCAACA_haberman,dendritic cell,2.0,dendritic cell,1
+F01379_CAACTAGAGTTGAGAT_haberman,myofibroblast cell,2.0,myofibroblast cell,1
+F01379_TCACGAACAGCTCGAC_haberman,mast cell,2.0,mast cell,1
+F01380_GCATACAGTCACCCAG_haberman,vein endothelial cell,2.0,vein endothelial cell,1
+F01386_GAAACTCTCGGACAAG_haberman,plasmacytoid dendritic cell,2.0,plasmacytoid dendritic cell,1
+F01390_GCCAAATGTGACCAAG_haberman,club cell,2.0,club cell,1
+F01390_TGAGCATTCGGAGGTA_haberman,epithelial cell of lower respiratory tract,2.0,epithelial cell of lower respiratory tract,1
+F01391_TGCGGGTCAAACAACA_haberman,CD1c-positive myeloid dendritic cell,2.0,CD1c-positive myeloid dendritic cell,1
+GAACATCCAGATCCAT_HD67,"CD4-positive, alpha-beta T cell",2.0,"CD4-positive, alpha-beta T cell",1
+GAACCTAAGATATGCA_F02617,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+GAACCTAAGTGACTCT_F02528,type I pneumocyte,2.0,type I pneumocyte,1
+GAATGAAAGAATGTGT_F01394,"CD4-positive, alpha-beta T cell",1.0,non-classical monocyte,0
+GACACGCTCTCTGCTG_F02524,myofibroblast cell,1.0,myofibroblast cell,1
+GACGGCTCACGGCCAT_F02524,natural killer cell,2.0,natural killer cell,1
+GAGCAGACAACTGCTA_F02992,elicited macrophage,2.0,elicited macrophage,1
+GATCAGTAGGGTCGAT_F02617,endothelial cell of lymphatic vessel,1.0,endothelial cell of lymphatic vessel,1
+GATCGATCACAGACAG_HD67,"CD8-positive, alpha-beta T cell",1.0,T cell,0
+GATCGATCACGACGAA_F01639,epithelial cell of lower respiratory tract,2.0,epithelial cell of lower respiratory tract,1
+GATTCAGGTGTGACGA_F00409,natural killer cell,2.0,"CD8-positive, alpha-beta T cell",0
+GCATACAGTTCGGGCT_HD101,non-classical monocyte,2.0,non-classical monocyte,1
+GCCAAATAGGGATACC_F01508,elicited macrophage,1.0,elicited macrophage,1
+GCGAGAATCAAGATCC_F01639,alveolar type 1 fibroblast cell,1.0,bronchus fibroblast of lung,0
+GCGCAGTAGCCCGAAA_F01853,hematopoietic stem cell,2.0,hematopoietic stem cell,1
+GCGCAGTTCCGTCAAA_F01483,type II pneumocyte,2.0,type II pneumocyte,1
+GCTGGGTGTAAGAGGA_F02522,capillary endothelial cell,2.0,capillary endothelial cell,1
+GCTGGGTTCCTGCCAT_HD101,smooth muscle cell,2.0,tracheobronchial smooth muscle cell,0
+GCTTCCAAGGTTCCTA_F01508,T cell,1.0,type II pneumocyte,0
+GCTTGAAAGAAAGTGG_F02524,"CD4-positive, alpha-beta T cell",1.0,"CD4-positive, alpha-beta T cell",1
+GGACATTCATGTCTCC_F02613,hematopoietic stem cell,2.0,hematopoietic stem cell,1
+GGACGTCAGGCCCTTG_F02524,myofibroblast cell,2.0,myofibroblast cell,1
+GGCCGATCAGGCAGTA_HD70,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+GGCTGGTAGAAACGAG_F01157,mast cell,2.0,mast cell,1
+GGGCATCGTGCATCTA_F01639,plasmacytoid dendritic cell,2.0,plasmacytoid dendritic cell,1
+GGTGCGTAGTGGACGT_F02524,B cell,2.0,B cell,1
+GGTGCGTTCTAACTTC_F01692,tracheobronchial smooth muscle cell,2.0,tracheobronchial smooth muscle cell,1
+GGTGTTAGTTACAGAA_F02522,vein endothelial cell,2.0,vein endothelial cell,1
+GTACTCCGTCCATCCT_HD68,lung pericyte,2.0,lung pericyte,1
+GTAGGCCGTCAGCTAT_F02524,"CD4-positive, alpha-beta T cell",2.0,"CD4-positive, alpha-beta T cell",1
+GTAGGCCTCAGCGACC_F02524,classical monocyte,2.0,classical monocyte,1
+GTATCTTTCACAAACC_HD67,tracheobronchial smooth muscle cell,2.0,stromal cell,0
+GTCACGGGTGGTCCGT_F02607,pulmonary artery endothelial cell,2.0,pulmonary artery endothelial cell,1
+GTCACGGGTTGGAGGT_F01639,lung macrophage,2.0,lung macrophage,1
+GTCCTCAAGTAGGTGC_F01851,type II pneumocyte,2.0,type II pneumocyte,1
+GTCGGGTGTAAGTGTA_F02092,epithelial cell of lower respiratory tract,1.0,epithelial cell of lower respiratory tract,1
+GTGAAGGTCGGTGTTA_F02617,fibroblast,2.0,fibroblast,1
+GTTAAGCCAACGATCT_F02509,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+GTTCATTTCCTTTCTC_F02611,endothelial cell of lymphatic vessel,1.0,club cell,0
+ILD55_CAGCTGGGTTATCGGT_haberman,dendritic cell,2.0,dendritic cell,1
+ILD55_GAAATGAAGGTGCAAC_haberman,tracheobronchial smooth muscle cell,2.0,tracheobronchial smooth muscle cell,1
+ILD55_GCAGTTAGTAAGAGAG_haberman,smooth muscle cell,2.0,smooth muscle cell,1
+ILD55_GCTGCAGCAGGACGTA_haberman,respiratory basal cell,2.0,respiratory basal cell,1
+ILD55_GGAAAGCGTGCCTGGT_haberman,vein endothelial cell,2.0,vein endothelial cell,1
+ILD57_CCTAGCTAGTGTTTGC_haberman,alveolar type 1 fibroblast cell,2.0,alveolar type 1 fibroblast cell,1
+ILD58_AACTTTCAGGTGTTAA_haberman,bronchus fibroblast of lung,2.0,bronchus fibroblast of lung,1
+ILD58_AGGTCATCAGTGGGAT_haberman,"CD8-positive, alpha-beta T cell",1.0,"CD8-positive, alpha-beta T cell",1
+ILD58_CAGCGACCAGTCACTA_haberman,dendritic cell,2.0,dendritic cell,1
+ILD58_CCTACCACATACTACG_haberman,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+ILD58_CCTAGCTTCCGCAAGC_haberman,conventional dendritic cell,2.0,conventional dendritic cell,1
+ILD59-1_AACCATGAGGCCCTCA_haberman,conventional dendritic cell,2.0,conventional dendritic cell,1
+ILD59-2_GTACTCCAGTGCCATT_haberman,alveolar type 2 fibroblast cell,2.0,alveolar type 2 fibroblast cell,1
+ILD60-2_AGCGTATTCCTCCTAG_haberman,vein endothelial cell,2.0,vein endothelial cell,1
+ILD60-2_CCGGGATAGGGTTCCC_haberman,multi-ciliated epithelial cell,2.0,multi-ciliated epithelial cell,1
+ILD60-2_CCTTCCCTCGTTGACA_haberman,club cell,1.0,respiratory basal cell,0
+ILD60-2_GCGGGTTGTGTCAATC_haberman,ciliated columnar cell of tracheobronchial tree,2.0,ciliated columnar cell of tracheobronchial tree,1
+ILD60-2_GGGACCTGTCTGGAGA_haberman,ciliated columnar cell of tracheobronchial tree,2.0,ciliated columnar cell of tracheobronchial tree,1
+ILD61-1_ACGTCAAAGCCAGGAT_haberman,CD1c-positive myeloid dendritic cell,1.0,CD1c-positive myeloid dendritic cell,1
+ILD61-1_CCTATTAAGAATGTTG_haberman,T cell,2.0,T cell,1
+ILD61-2_AGCAGCCAGGATTCGG_haberman,fibroblast,2.0,fibroblast,1
+ILD61-2_CGGAGTCCAATGACCT_haberman,ciliated columnar cell of tracheobronchial tree,2.0,ciliated columnar cell of tracheobronchial tree,1
+ILD61-2_GCGGGTTTCGAATGGG_haberman,ciliated columnar cell of tracheobronchial tree,1.0,ciliated columnar cell of tracheobronchial tree,1
+ILD62-2_ACAGCCGTCGAGGTAG_haberman,conventional dendritic cell,2.0,conventional dendritic cell,1
+ILD62-2_CCTCTGAAGTGAACGC_haberman,dendritic cell,2.0,dendritic cell,1
+ILD62-2_GGGACCTTCCGTACAA_haberman,B cell,2.0,B cell,1
+ILD62-2_GGGAGATGTAAACCTC_haberman,conventional dendritic cell,2.0,CD1c-positive myeloid dendritic cell,0
+ILD62-2_GTGGGTCCAGTATCTG_haberman,alveolar macrophage,2.0,alveolar macrophage,1
+ILD62-2_TGGCTGGCAGATGAGC_haberman,CD1c-positive myeloid dendritic cell,2.0,CD1c-positive myeloid dendritic cell,1
+TAAACCGGTAGAAAGG_HD101,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+TACCTTACAGTAAGCG_HD67,multi-ciliated epithelial cell,2.0,multi-ciliated epithelial cell,1
+TACGGGCAGTCGCCGT_F01639,vein endothelial cell,2.0,vein endothelial cell,1
+TACGGGCAGTCGTACT_F02524,alveolar type 2 fibroblast cell,2.0,alveolar type 2 fibroblast cell,1
+TACGGTATCATCACCC_HD68,pulmonary artery endothelial cell,2.0,pulmonary artery endothelial cell,1
+TACTCATTCATCTGTT_F02617,vein endothelial cell,2.0,vein endothelial cell,1
+TACTCGCCAGGAATGC_F01394,"CD4-positive, alpha-beta T cell",1.0,"CD8-positive, alpha-beta T cell",0
+TACTTACCAAGCTGTT_F01851,type II pneumocyte,2.0,type II pneumocyte,1
+TCAATCTGTAGTACCT_HD67,alveolar macrophage,2.0,alveolar macrophage,1
+TCACGAAAGTGCAAGC_F01367,mast cell,2.0,mast cell,1
+TCACGAACAATGGACG_F01394,myofibroblast cell,2.0,myofibroblast cell,1
+TCACGAATCGGATGTT_F03045,alveolar macrophage,2.0,alveolar macrophage,1
+TCAGGTACAAGCCTAT_F01639,capillary endothelial cell,2.0,pulmonary artery endothelial cell,0
+TCAGGTAGTAGTGAAT_F02607,capillary endothelial cell,2.0,capillary endothelial cell,1
+TCCACACTCGAACTGT_F02526,non-classical monocyte,2.0,non-classical monocyte,1
+TCGGTAACACGGCCAT_F02617,alveolar macrophage,1.0,mesothelial cell,0
+TCGGTAACATGTAAGA_F02617,type II pneumocyte,2.0,type II pneumocyte,1
+TCTCATAGTTCCCGAG_F02617,fibroblast,1.0,fibroblast,1
+TCTTTCCTCACAAACC_F02617,endothelial cell of lymphatic vessel,2.0,endothelial cell of lymphatic vessel,1
+TGAAAGACAGCTGTAT_HD68,lung macrophage,2.0,lung macrophage,1
+TGACTAGAGGAATTAC_F02524,vein endothelial cell,2.0,vein endothelial cell,1
+TGAGAGGAGTTCGCGC_F01851,pulmonary artery endothelial cell,2.0,pulmonary artery endothelial cell,1
+TGAGCATTCAGCTTAG_F01851,vein endothelial cell,2.0,vein endothelial cell,1
+TGCCAAAAGTAGGCCA_F02617,classical monocyte,2.0,classical monocyte,1
+TGCCCTACAATCTACG_F02509,mast cell,2.0,mast cell,1
+TGCTGCTTCCGTCAAA_F02611,ciliated columnar cell of tracheobronchial tree,1.0,ciliated columnar cell of tracheobronchial tree,1
+TGGGAAGGTGAGTATA_F02524,natural killer cell,2.0,natural killer cell,1
+TGGTTCCTCAGCCTAA_F01366,alveolar macrophage,1.0,alveolar macrophage,1
+TTCGAAGGTGGTGTAG_F01851,hematopoietic stem cell,2.0,hematopoietic stem cell,1
+TTGAACGCAACGATGG_F02617,ciliated columnar cell of tracheobronchial tree,1.0,multi-ciliated epithelial cell,0
+TTGACTTCAGGTCTCG_HD101,epithelial cell of alveolus of lung,2.0,epithelial cell of alveolus of lung,1
+TTGCGTCTCGGTCCGA_F02617,lung neuroendocrine cell,2.0,lung neuroendocrine cell,1
+TTTATGCAGCCTCGTG_F01366,capillary endothelial cell,1.0,vein endothelial cell,0
+TTTATGCGTCGACTAT_F02092,CD1c-positive myeloid dendritic cell,1.0,lung macrophage,0
+TTTGTCATCGTCTGAA_F01639,stromal cell,1.0,tracheobronchial smooth muscle cell,0

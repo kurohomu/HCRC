@@ -1,0 +1,68 @@
+schema_version: 1
+description: Main Experiment 3, cross-study domain shift.
+
+shift_runs:
+  - name: hlca_pilot_10000_shift_Banovich_Kropski_2020_source
+    display_name: HLCA pilot, Banovich/Kropski source calibration
+    heldout_study: Banovich_Kropski_2020
+    calibration_mode: source
+    seeds: [0]
+  - name: hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n25
+    display_name: HLCA pilot, Banovich/Kropski target calibration n=25
+    heldout_study: Banovich_Kropski_2020
+    calibration_mode: target
+    target_n_per_leaf: 25
+    seeds: [0]
+  - name: hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n50
+    display_name: HLCA pilot, Banovich/Kropski target calibration n=50
+    heldout_study: Banovich_Kropski_2020
+    calibration_mode: target
+    target_n_per_leaf: 50
+    seeds: [0]
+  - name: hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n100
+    display_name: HLCA pilot, Banovich/Kropski target calibration n=100
+    heldout_study: Banovich_Kropski_2020
+    calibration_mode: target
+    target_n_per_leaf: 100
+    seeds: [0]
+
+alpha_grid: [0.01, 0.025, 0.05, 0.10, 0.20]
+primary_alpha: 0.05
+preferred_target_n_per_leaf: 25
+
+score_source_policy:
+  allowed:
+    - calibrated
+  formal_required: calibrated
+
+shift_run_quality:
+  # These gates prevent unsupported pilot configurations from entering the
+  # formal Experiment 3 summaries. Excluded runs remain in
+  # results/main/experiment3_shift_run_quality.csv with the reason recorded.
+  exclude_failed_quality_runs: true
+  exclude_duplicate_target_splits: true
+  min_test_cells_by_mode:
+    source: 100
+    target: 50
+  min_test_donors_by_mode:
+    source: 5
+    target: 5
+
+methods:
+  - method: leaf_crc
+    label: Leaf-CRC
+  - method: hcrc_compress
+    label: HCRC-Compress
+    w: 0.5
+  - method: hcrc_cover
+    label: HCRC-Cover
+    w: 0.5
+    aggregation: max
+
+outputs:
+  metrics_dir: metrics
+  results_dir: results/main
+  figures_dir: figures/main
+  supp_figures_dir: figures/supp
+  logs_dir: logs
+  write_figure: true

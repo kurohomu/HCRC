@@ -1,0 +1,42 @@
+schema_version: 1
+description: Ontology construction policy for HCRC single-cell experiments.
+
+cell_ontology:
+  obo_path: ontology/cl.obo
+  source_url: https://purl.obolibrary.org/obo/cl.obo
+  selected_root_id: CL:0000000
+  selected_root_name: cell
+  edge_priority:
+    - is_a
+  dag_to_tree_rule:
+    - prefer is_a edges
+    - prefer shortest path to root
+    - prefer dataset hierarchy name match when available
+    - break remaining ties lexicographically by ontology ID
+
+dataset_leaf_policy:
+  representation: dataset_leaf_child_under_mapped_cell_ontology_term
+  rationale: >
+    Single-cell label sets may contain both broad and fine labels, for example
+    T cell and CD4-positive T cell. Creating one dataset leaf node per retained
+    harmonized label guarantees every retained cell type is a leaf while still
+    preserving Cell Ontology ancestors for compression.
+
+default_columns:
+  label_col: cell_type_harmonized
+  ontology_col: cell_ontology_id
+  hierarchy_columns:
+    - ann_level_1
+    - ann_level_2
+    - ann_level_3
+    - ann_level_4
+    - ann_level_5
+
+outputs:
+  nodes: ontology/{dataset}_nodes.tsv
+  edges: ontology/{dataset}_edges.tsv
+  leaf_covers: ontology/{dataset}_leaf_covers.pkl
+  tree: ontology/{dataset}_tree.json
+  dataset_label_map: ontology/{dataset}_label_to_cl.tsv
+  global_label_map: ontology/label_to_cl.tsv
+  qc: logs/ontology_qc_{dataset}.txt

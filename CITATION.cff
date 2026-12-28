@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or reproduce these experiments, please cite our paper."
+title: "Hierarchical Conformal Risk Control for Ontology-Guided Cell-Type Annotation"
+type: software
+license: MIT
+authors:
+  - family-names: Zou
+    given-names: Yuanjie
+    affiliation: "New Jersey Institute of Technology"
+  - family-names: Xu
+    given-names: Yunpeng
+    affiliation: "New Jersey Institute of Technology"
+  - family-names: Wei
+    given-names: Zhi
+    affiliation: "New Jersey Institute of Technology"
+preferred-citation:
+  type: article
+  title: "Hierarchical Conformal Risk Control for Ontology-Guided Cell-Type Annotation"
+  journal: "Bioinformatics"
+  year: 2026
+  authors:
+    - family-names: Zou
+      given-names: Yuanjie
+    - family-names: Xu
+      given-names: Yunpeng
+    - family-names: Wei
+      given-names: Zhi

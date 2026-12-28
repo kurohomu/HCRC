@@ -1,0 +1,41 @@
+schema_version: 1
+description: Default preprocessing policy for HCRC single-cell experiments.
+
+required_obs_fields:
+  - cell_id
+  - donor_id
+  - study_id
+  - dataset_id
+  - assay
+  - tissue
+  - disease_status
+  - cell_type_original
+  - cell_type_harmonized
+  - cell_ontology_id
+  - split
+
+required_var_fields:
+  - gene_symbol
+  - ensembl_id
+
+filtering:
+  min_cells_per_label_primary: 100
+  min_split_cells_per_label_after_splitting: 30
+  remove_missing_cell_type: true
+  remove_missing_donor_or_study: true
+  remove_doublets_when_annotation_available: true
+
+mode_a_log1p_hvg:
+  target_sum: 10000
+  n_hvg: 3000
+  hvg_selection_scope: train_only
+  output_suffix: _log1p_hvg.h5ad
+
+mode_b_raw_counts:
+  prefer_raw: true
+  retained_batch_covariates:
+    - donor_id
+    - study_id
+    - assay
+    - disease_status
+  output_suffix: _raw_counts.h5ad

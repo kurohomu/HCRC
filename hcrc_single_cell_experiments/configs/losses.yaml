@@ -1,0 +1,31 @@
+schema_version: 1
+description: Step 9 loss functions for HCRC single-cell prediction sets.
+
+losses:
+  - miss
+  - hierarchical_distance
+  - major_lineage_miss
+
+hierarchical_distance:
+  normalization: tree_diameter_over_dataset_leaves
+  empty_prediction_loss: 1.0
+
+major_lineage:
+  categories:
+    - immune
+    - epithelial
+    - endothelial
+    - stromal
+    - myeloid
+    - lymphoid
+    - other
+  default_mapping: infer_from_ontology_path_names
+  override_columns:
+    - leaf_node_id
+    - major_lineage
+
+outputs:
+  prediction_sets_dir: prediction_sets
+  metadata_dir: metadata
+  loss_metrics_dir: metrics/losses
+  logs_dir: logs

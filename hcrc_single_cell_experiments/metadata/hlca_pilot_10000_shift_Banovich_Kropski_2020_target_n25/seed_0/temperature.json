@@ -1,0 +1,55 @@
+{
+  "dataset_name": "hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n25",
+  "dataset_version": "hlca_full_cellxgene_2024-06-09_pilot_seed0",
+  "metrics": {
+    "crc_cal": {
+      "ece_after": 0.040089766851207596,
+      "ece_before": 0.039696738423917126,
+      "n_cells": 298,
+      "nll_after": 0.34228238463401794,
+      "nll_before": 0.34461602568626404
+    },
+    "temp_cal": {
+      "ece_after": 0.020651612129412057,
+      "ece_before": 0.030235648637450603,
+      "n_cells": 618,
+      "nll_after": 0.23307372629642487,
+      "nll_before": 0.23333340883255005
+    },
+    "test": {
+      "ece_after": 0.03615280457318121,
+      "ece_before": 0.028604403064756003,
+      "n_cells": 203,
+      "nll_after": 0.29199376702308655,
+      "nll_before": 0.291787326335907
+    }
+  },
+  "ontology_version": "cl_2026-03-26_hlca_pilot_10000",
+  "optimizer": {
+    "lower_log_temperature": -2.995732273553991,
+    "optimizer_fun": 0.23307372629642487,
+    "optimizer_message": "Solution found.",
+    "optimizer_nfev": 22,
+    "optimizer_success": true,
+    "upper_log_temperature": 2.995732273553991
+  },
+  "outputs": {
+    "probs_crc_cal": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/calibrated_probs/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n25/seed_0/probs_crc_cal.npy",
+    "probs_temp_cal": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/calibrated_probs/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n25/seed_0/probs_temp_cal.npy",
+    "probs_test": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/calibrated_probs/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n25/seed_0/probs_test.npy",
+    "reliability_figure": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/figures/calibration/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n25_seed_0_reliability.pdf",
+    "reliability_table": "/mmfs1/project/zhiwei/yz88/conformal/hcrc_single_cell_experiments/metadata/hlca_pilot_10000_shift_Banovich_Kropski_2020_target_n25/seed_0/temperature_reliability.tsv"
+  },
+  "peak_memory_gb": 0.14435195922851562,
+  "runtime_seconds": 2.0478665828704834,
+  "seed": 0,
+  "software": {
+    "matplotlib": "3.9.4",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "platform": "Linux-5.14.0-503.11.1.el9_5.x86_64-x86_64-with-glibc2.34",
+    "python": "3.9.25 (main, Mar 26 2026, 00:00:00)  [GCC 11.5.0 20240719 (Red Hat 11.5.0-11)]",
+    "scipy": "1.13.1"
+  },
+  "temperature": 1.0314809334977297
+}

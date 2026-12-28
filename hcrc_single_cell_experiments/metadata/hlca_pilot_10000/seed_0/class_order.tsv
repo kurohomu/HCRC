@@ -1,0 +1,51 @@
+class_index	cell_type_harmonized	leaf_node_id	cell_ontology_id
+0	B cell	leaf:B%20cell	CL:0000236
+1	CD1c-positive myeloid dendritic cell	leaf:CD1c-positive%20myeloid%20dendritic%20cell	CL:0002399
+2	CD4-positive, alpha-beta T cell	leaf:CD4-positive%2C%20alpha-beta%20T%20cell	CL:0000624
+3	CD8-positive, alpha-beta T cell	leaf:CD8-positive%2C%20alpha-beta%20T%20cell	CL:0000625
+4	T cell	leaf:T%20cell	CL:0000084
+5	acinar cell	leaf:acinar%20cell	CL:0000622
+6	alveolar macrophage	leaf:alveolar%20macrophage	CL:0000583
+7	alveolar type 1 fibroblast cell	leaf:alveolar%20type%201%20fibroblast%20cell	CL:4028004
+8	alveolar type 2 fibroblast cell	leaf:alveolar%20type%202%20fibroblast%20cell	CL:4028006
+9	bronchial goblet cell	leaf:bronchial%20goblet%20cell	CL:1000312
+10	bronchus fibroblast of lung	leaf:bronchus%20fibroblast%20of%20lung	CL:2000093
+11	brush cell of trachebronchial tree	leaf:brush%20cell%20of%20trachebronchial%20tree	CL:0002075
+12	capillary endothelial cell	leaf:capillary%20endothelial%20cell	CL:0002144
+13	ciliated columnar cell of tracheobronchial tree	leaf:ciliated%20columnar%20cell%20of%20tracheobronchial%20tree	CL:0002145
+14	classical monocyte	leaf:classical%20monocyte	CL:0000860
+15	club cell	leaf:club%20cell	CL:0000158
+16	conventional dendritic cell	leaf:conventional%20dendritic%20cell	CL:0000990
+17	dendritic cell	leaf:dendritic%20cell	CL:0000451
+18	elicited macrophage	leaf:elicited%20macrophage	CL:0000861
+19	endothelial cell of lymphatic vessel	leaf:endothelial%20cell%20of%20lymphatic%20vessel	CL:0002138
+20	epithelial cell of alveolus of lung	leaf:epithelial%20cell%20of%20alveolus%20of%20lung	CL:0000322
+21	epithelial cell of lower respiratory tract	leaf:epithelial%20cell%20of%20lower%20respiratory%20tract	CL:0002632
+22	fibroblast	leaf:fibroblast	CL:0000057
+23	hematopoietic stem cell	leaf:hematopoietic%20stem%20cell	CL:0000037
+24	ionocyte	leaf:ionocyte	CL:0005006
+25	lung macrophage	leaf:lung%20macrophage	CL:1001603
+26	lung neuroendocrine cell	leaf:lung%20neuroendocrine%20cell	CL:1000223
+27	lung pericyte	leaf:lung%20pericyte	CL:0009089
+28	mast cell	leaf:mast%20cell	CL:0000097
+29	mesothelial cell	leaf:mesothelial%20cell	CL:0000077
+30	mucus secreting cell	leaf:mucus%20secreting%20cell	CL:0000319
+31	multi-ciliated epithelial cell	leaf:multi-ciliated%20epithelial%20cell	CL:0005012
+32	myofibroblast cell	leaf:myofibroblast%20cell	CL:0000186
+33	nasal mucosa goblet cell	leaf:nasal%20mucosa%20goblet%20cell	CL:0002480
+34	natural killer cell	leaf:natural%20killer%20cell	CL:0000623
+35	non-classical monocyte	leaf:non-classical%20monocyte	CL:0000875
+36	plasma cell	leaf:plasma%20cell	CL:0000786
+37	plasmacytoid dendritic cell	leaf:plasmacytoid%20dendritic%20cell	CL:0000784
+38	pulmonary artery endothelial cell	leaf:pulmonary%20artery%20endothelial%20cell	CL:1001568
+39	respiratory basal cell	leaf:respiratory%20basal%20cell	CL:0002633
+40	respiratory hillock cell	leaf:respiratory%20hillock%20cell	CL:4030023
+41	serous secreting cell	leaf:serous%20secreting%20cell	CL:0000313
+42	smooth muscle cell	leaf:smooth%20muscle%20cell	CL:0000192
+43	stromal cell	leaf:stromal%20cell	CL:0000499
+44	tracheobronchial goblet cell	leaf:tracheobronchial%20goblet%20cell	CL:0019003
+45	tracheobronchial serous cell	leaf:tracheobronchial%20serous%20cell	CL:0019001
+46	tracheobronchial smooth muscle cell	leaf:tracheobronchial%20smooth%20muscle%20cell	CL:0019019
+47	type I pneumocyte	leaf:type%20I%20pneumocyte	CL:0002062
+48	type II pneumocyte	leaf:type%20II%20pneumocyte	CL:0002063
+49	vein endothelial cell	leaf:vein%20endothelial%20cell	CL:0002543

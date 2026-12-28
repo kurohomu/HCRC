@@ -1,0 +1,19 @@
+experiment: tabula_sapiens
+description: Tabula Sapiens replication data-source configuration.
+data_source_registry: configs/data_sources.yaml
+selected_sources:
+  - tabula_sapiens
+primary_source: tabula_sapiens
+replication_design:
+  split_type: donor_blocked_cross_organ
+  use_all_organs_initially: false
+  pilot_organs:
+    - blood
+    - lung
+    - lymph node
+download_policy:
+  default_mode: manifest_only
+  allow_collection_download: false
+  reason: >
+    Tabula Sapiens is a CELLxGENE collection of organ-level H5ADs. Resolve the
+    collection manifest first, then download selected organs/dataset IDs.

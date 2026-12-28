@@ -1,0 +1,14 @@
+{
+  "dataset_name": "tabula_sapiens_heart",
+  "n_cells": 7792,
+  "n_classes": 15,
+  "n_hvg": 3000,
+  "split_counts": {
+    "train": 4675,
+    "temp_cal": 779,
+    "crc_cal": 1169,
+    "test": 1169
+  },
+  "temperature": 1.586675894204365,
+  "test_top1_accuracy": 0.9170230966638152
+}

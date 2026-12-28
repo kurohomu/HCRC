@@ -1,0 +1,78 @@
+schema_version: 1
+description: Step 10 metric computation for HCRC single-cell benchmarks.
+
+risk:
+  losses:
+    - miss
+    - hierarchical_distance
+    - major_lineage_miss
+  report_empirical_coverage: true
+  report_risk_minus_alpha: true
+
+set_size:
+  per_cell_fields:
+    - n_reported_nodes
+    - n_covered_leaves
+    - summary_complexity
+    - mean_selected_depth
+    - min_selected_depth
+    - max_selected_depth
+    - contains_internal_node
+    - contains_root
+  aggregate_by:
+    - dataset
+    - seed
+    - method
+    - alpha
+    - w
+    - cell_type
+    - broad_lineage
+    - donor
+    - study
+    - disease_status
+
+summary_complexity:
+  default_w: 0.5
+
+top1:
+  annotators:
+    - base_logistic_regression
+    - popv
+  metrics:
+    - top1_accuracy
+    - macro_f1
+    - balanced_accuracy
+    - per_cell_type_accuracy
+
+manual_triage:
+  j_bins: 10
+  review_fractions:
+    - 0.05
+    - 0.10
+    - 0.20
+  uncertainty_scores:
+    - summary_complexity
+    - n_reported_nodes
+    - n_covered_leaves
+    - predictive_entropy
+    - one_minus_max_probability
+    - one_minus_popv_consensus_score
+
+runtime:
+  metrics:
+    - training_time_seconds
+    - temperature_scaling_time_seconds
+    - crc_calibration_time_seconds
+    - inference_time_seconds
+    - time_per_10000_cells
+    - peak_memory_gb
+
+score_source: calibrated
+
+outputs:
+  prediction_sets_dir: prediction_sets
+  metadata_dir: metadata
+  loss_metrics_dir: metrics/losses
+  metrics_dir: metrics
+  runtime_dir: metrics/runtime
+  logs_dir: logs

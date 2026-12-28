@@ -1,0 +1,28 @@
+experiment: hlca_shift
+description: HLCA cross-study and target-calibrated shift data-source configuration.
+data_source_registry: configs/data_sources.yaml
+selected_sources:
+  - hlca_full
+primary_source: hlca_full
+shift_design:
+  split_type: leave_one_study_out
+  source_calibration: reference_studies
+  target_calibration_n_per_leaf:
+    - 25
+    - 50
+    - 100
+metadata_columns:
+  study_id_candidates:
+    - study
+    - dataset
+    - dataset_id
+  donor_id_candidates:
+    - donor_id
+    - donor
+  disease_status_candidates:
+    - disease
+    - disease_status
+    - disease_ontology_term_id
+download_policy:
+  default_mode: manifest_only
+  allow_direct_h5ad_download: false
