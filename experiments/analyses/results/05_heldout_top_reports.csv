@@ -1,46 +1,91 @@
-heldout,alpha,report,share
-elicited macrophage,0.01,4 types,0.17750257997936017
-elicited macrophage,0.01,alveolar macrophage,0.09700722394220847
-elicited macrophage,0.01,5 types,0.09391124871001032
-elicited macrophage,0.01,alveolar macrophage / lung macrophage,0.06191950464396285
-elicited macrophage,0.01,CD1c-positive myeloid dendritic cell / alveolar macrophage / lung macrophage,0.05263157894736842
-elicited macrophage,0.05,alveolar macrophage,0.33126934984520123
+scenario,alpha,nodes,share
+elicited macrophage,0.01,tissue-resident macrophage,0.09700722394220847
+elicited macrophage,0.01,macrophage,0.06191950464396285
+elicited macrophage,0.01,macrophage + myeloid dendritic cell,0.05263157894736842
+elicited macrophage,0.01,classical monocyte + macrophage,0.05056759545923633
+elicited macrophage,0.01,macrophage + myeloid dendritic cell + precursor cell,0.048503611971104234
+elicited macrophage,0.05,tissue-resident macrophage,0.33126934984520123
 elicited macrophage,0.05,classical monocyte,0.15995872033023736
 elicited macrophage,0.05,lung macrophage,0.14447884416924664
 elicited macrophage,0.05,non-classical monocyte,0.06191950464396285
-elicited macrophage,0.05,alveolar macrophage / classical monocyte,0.05263157894736842
-elicited macrophage,0.1,alveolar macrophage,0.35294117647058826
+elicited macrophage,0.05,classical monocyte + tissue-resident macrophage,0.05263157894736842
+elicited macrophage,0.1,tissue-resident macrophage,0.35294117647058826
 elicited macrophage,0.1,(no call),0.24974200206398348
 elicited macrophage,0.1,classical monocyte,0.15892672858617132
 elicited macrophage,0.1,lung macrophage,0.13828689370485037
 elicited macrophage,0.1,non-classical monocyte,0.05779153766769866
-"CD8-positive, alpha-beta T cell",0.01,"CD4-positive, alpha-beta T cell / natural killer cell",0.19770408163265307
-"CD8-positive, alpha-beta T cell",0.01,"CD4-positive, alpha-beta T cell / T cell / natural killer cell",0.16581632653061223
-"CD8-positive, alpha-beta T cell",0.01,"CD4-positive, alpha-beta T cell",0.13520408163265307
-"CD8-positive, alpha-beta T cell",0.01,4 types,0.09311224489795919
-"CD8-positive, alpha-beta T cell",0.01,"CD4-positive, alpha-beta T cell / T cell",0.058673469387755105
-"CD8-positive, alpha-beta T cell",0.05,"CD4-positive, alpha-beta T cell",0.5650510204081632
-"CD8-positive, alpha-beta T cell",0.05,natural killer cell,0.14158163265306123
-"CD8-positive, alpha-beta T cell",0.05,"CD4-positive, alpha-beta T cell / natural killer cell",0.1377551020408163
-"CD8-positive, alpha-beta T cell",0.05,T cell,0.044642857142857144
-"CD8-positive, alpha-beta T cell",0.05,"CD4-positive, alpha-beta T cell / T cell",0.03188775510204082
-"CD8-positive, alpha-beta T cell",0.1,"CD4-positive, alpha-beta T cell",0.5816326530612245
+"CD8-positive, alpha-beta T cell",0.01,alpha-beta T cell + innate lymphoid cell,0.19770408163265307
+"CD8-positive, alpha-beta T cell",0.01,T cell + innate lymphoid cell,0.16964285714285715
+"CD8-positive, alpha-beta T cell",0.01,alpha-beta T cell,0.13520408163265307
+"CD8-positive, alpha-beta T cell",0.01,T cell,0.061224489795918366
+"CD8-positive, alpha-beta T cell",0.01,single nucleate cell,0.03571428571428571
+"CD8-positive, alpha-beta T cell",0.05,alpha-beta T cell,0.5650510204081632
+"CD8-positive, alpha-beta T cell",0.05,innate lymphoid cell,0.14158163265306123
+"CD8-positive, alpha-beta T cell",0.05,alpha-beta T cell + innate lymphoid cell,0.1377551020408163
+"CD8-positive, alpha-beta T cell",0.05,T cell,0.07653061224489796
+"CD8-positive, alpha-beta T cell",0.05,T cell + innate lymphoid cell,0.02295918367346939
+"CD8-positive, alpha-beta T cell",0.1,alpha-beta T cell,0.5816326530612245
 "CD8-positive, alpha-beta T cell",0.1,(no call),0.19642857142857142
-"CD8-positive, alpha-beta T cell",0.1,natural killer cell,0.15943877551020408
+"CD8-positive, alpha-beta T cell",0.1,innate lymphoid cell,0.15943877551020408
 "CD8-positive, alpha-beta T cell",0.1,T cell,0.05229591836734694
-"CD8-positive, alpha-beta T cell",0.1,alveolar macrophage,0.003826530612244898
+"CD8-positive, alpha-beta T cell",0.1,tissue-resident macrophage,0.003826530612244898
+nasal mucosa goblet cell,0.01,surfactant secreting cell,0.3313953488372093
+nasal mucosa goblet cell,0.01,bronchial goblet cell + surfactant secreting cell,0.0755813953488372
+nasal mucosa goblet cell,0.01,epithelial fate stem cell + surfactant secreting cell,0.04302325581395349
+nasal mucosa goblet cell,0.01,bronchial goblet cell + epithelial fate stem cell + surfactant secreting cell,0.03372093023255814
+nasal mucosa goblet cell,0.01,secretory epithelial cell + surfactant secreting cell,0.02558139534883721
+nasal mucosa goblet cell,0.05,surfactant secreting cell,0.6674418604651163
+nasal mucosa goblet cell,0.05,hillock cell,0.04534883720930233
+nasal mucosa goblet cell,0.05,bronchial goblet cell,0.04534883720930233
+nasal mucosa goblet cell,0.05,bronchial goblet cell + surfactant secreting cell,0.03255813953488372
+nasal mucosa goblet cell,0.05,respiratory tract multiciliated cell,0.026744186046511628
+nasal mucosa goblet cell,0.1,surfactant secreting cell,0.6558139534883721
+nasal mucosa goblet cell,0.1,(no call),0.18023255813953487
+nasal mucosa goblet cell,0.1,bronchial goblet cell,0.04186046511627907
+nasal mucosa goblet cell,0.1,hillock cell,0.040697674418604654
+nasal mucosa goblet cell,0.1,respiratory tract multiciliated cell,0.02441860465116279
 mesothelial cell,0.01,fibroblast,0.3221884498480243
-mesothelial cell,0.01,alveolar type 2 fibroblast cell / fibroblast,0.2978723404255319
-mesothelial cell,0.01,4 types,0.0851063829787234
-mesothelial cell,0.01,5 types,0.0425531914893617
-mesothelial cell,0.01,acinar cell / alveolar type 2 fibroblast cell / fibroblast,0.030395136778115502
+mesothelial cell,0.01,alveolar adventitial fibroblast + fibroblast,0.2978723404255319
+mesothelial cell,0.01,alveolar adventitial fibroblast + fibroblast + protein secreting cell,0.030395136778115502
+mesothelial cell,0.01,alveolar adventitial fibroblast + fibroblast + hillock cell,0.02127659574468085
+mesothelial cell,0.01,alveolar adventitial fibroblast + fibroblast + myofibroblast cell,0.0121580547112462
 mesothelial cell,0.05,fibroblast,0.851063829787234
-mesothelial cell,0.05,alveolar type 2 fibroblast cell / fibroblast,0.1094224924012158
-mesothelial cell,0.05,alveolar type 2 fibroblast cell,0.00911854103343465
-mesothelial cell,0.05,acinar cell / fibroblast,0.0060790273556231
-mesothelial cell,0.05,fibroblast / serous secreting cell,0.00303951367781155
+mesothelial cell,0.05,alveolar adventitial fibroblast + fibroblast,0.1094224924012158
+mesothelial cell,0.05,alveolar adventitial fibroblast,0.00911854103343465
+mesothelial cell,0.05,fibroblast + protein secreting cell,0.0060790273556231
+mesothelial cell,0.05,fibroblast + serous secreting cell,0.00303951367781155
 mesothelial cell,0.1,fibroblast,0.8875379939209727
 mesothelial cell,0.1,(no call),0.05167173252279635
-mesothelial cell,0.1,alveolar type 2 fibroblast cell,0.0486322188449848
-mesothelial cell,0.1,club cell,0.00303951367781155
-mesothelial cell,0.1,respiratory basal cell,0.00303951367781155
+mesothelial cell,0.1,alveolar adventitial fibroblast,0.0486322188449848
+mesothelial cell,0.1,surfactant secreting cell,0.00303951367781155
+mesothelial cell,0.1,epithelial fate stem cell,0.00303951367781155
+mast cell,0.01,hematopoietic stem cell,0.010723860589812333
+mast cell,0.01,"CD4-positive, alpha-beta T cell",0.00804289544235925
+mast cell,0.01,T cell + hematopoietic stem cell,0.006702412868632708
+mast cell,0.01,"CD4-positive, alpha-beta T cell + hematopoietic stem cell + motile cell",0.006702412868632708
+mast cell,0.01,"CD4-positive, alpha-beta T cell + hematopoietic stem cell",0.006702412868632708
+mast cell,0.05,(no call),0.2037533512064343
+mast cell,0.05,"CD4-positive, alpha-beta T cell",0.1903485254691689
+mast cell,0.05,hematopoietic stem cell,0.14343163538873996
+mast cell,0.05,motile cell,0.08042895442359249
+mast cell,0.05,"CD8-positive, alpha-beta T cell",0.036193029490616625
+mast cell,0.1,(no call),0.6769436997319035
+mast cell,0.1,hematopoietic stem cell,0.09249329758713137
+mast cell,0.1,"CD4-positive, alpha-beta T cell",0.08981233243967829
+mast cell,0.1,motile cell,0.03753351206434316
+mast cell,0.1,antibody secreting cell,0.0160857908847185
+B-cell lineage,0.01,T cell + plasmacytoid dendritic cell,0.053462940461725394
+B-cell lineage,0.01,T cell,0.05224787363304982
+B-cell lineage,0.01,T cell + dendritic cell,0.028554070473876064
+B-cell lineage,0.01,alpha-beta T cell + myeloid dendritic cell + plasmacytoid dendritic cell,0.027946537059538274
+B-cell lineage,0.01,T cell + dendritic cell + myeloid dendritic cell,0.02551640340218712
+B-cell lineage,0.05,"CD4-positive, alpha-beta T cell",0.1913730255164034
+B-cell lineage,0.05,T cell,0.1275820170109356
+B-cell lineage,0.05,plasmacytoid dendritic cell,0.11482381530984204
+B-cell lineage,0.05,(no call),0.07290400972053462
+B-cell lineage,0.05,"CD8-positive, alpha-beta T cell",0.06318347509113001
+B-cell lineage,0.1,(no call),0.47691373025516404
+B-cell lineage,0.1,"CD4-positive, alpha-beta T cell",0.1767922235722965
+B-cell lineage,0.1,T cell,0.12515188335358446
+B-cell lineage,0.1,plasmacytoid dendritic cell,0.0692588092345079
+B-cell lineage,0.1,"CD8-positive, alpha-beta T cell",0.058930741190765495

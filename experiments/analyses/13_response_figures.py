@@ -110,9 +110,12 @@ def rf_no_calls():
     s = pd.read_csv(R / "12_batch_splits_summary.csv").query("arm == 'paper' and design == 'cell'").set_index("alpha")
     prof = pd.read_csv(R / "04_empty_profile.csv").query("alpha == 0.1").set_index("empty")
     held = pd.read_csv(R / "05_heldout_summary.csv")
-    fig = plt.figure(figsize=(WIDTH, 4.7))
-    gs = fig.add_gridspec(2, 2, width_ratios=[1.6, 1], height_ratios=[1, 1.1], left=0.085, right=0.98,
-                          top=0.92, bottom=0.17, wspace=0.42, hspace=0.72)
+    ood = pd.read_csv(R / "05_heldout_qa_ood.csv").query("alpha == 0.10").set_index("scenario")
+    meth = pd.read_csv(R / "05_heldout_methods_summary.csv").query("alpha == 0.01")
+
+    fig = plt.figure(figsize=(WIDTH, 4.9))
+    gs = fig.add_gridspec(2, 2, width_ratios=[1.25, 1.05], height_ratios=[1, 1.25], left=0.09, right=0.98,
+                          top=0.93, bottom=0.14, wspace=0.38, hspace=0.58)
     ax = fig.add_subplot(gs[0, 0])
     alphas = [0.005, 0.01, 0.025, 0.05, 0.1, 0.2]
     ax.plot(range(len(alphas)), 100 * s.loc[alphas, "empty"], color=COMPRESS, marker="o", lw=1.6, ms=4)
@@ -122,7 +125,7 @@ def rf_no_calls():
     ax.set_ylim(0, 19)
     ax.set_ylabel("No-calls (% of reports)")
     ax.set_title("No-calls by target")
-    letter(ax, "a", x=-0.15)
+    letter(ax, "a", x=-0.18)
 
     ax = fig.add_subplot(gs[0, 1])
     vals = [100 * prof.loc[False, "top1_error"], 100 * prof.loc[True, "top1_error"]]
@@ -134,34 +137,56 @@ def rf_no_calls():
     ax.set_ylim(0, 65)
     ax.set_ylabel("Top-1 error (%)")
     ax.set_title("Who receives a no-call, α = 0.10")
-    letter(ax, "b", x=-0.3)
+    letter(ax, "b", x=-0.26)
 
-    ax = fig.add_subplot(gs[1, :])
-    types = [("CD8-positive, alpha-beta T cell", "Withheld CD8 αβ T cells"),
-             ("elicited macrophage", "Withheld elicited macrophages"), ("mesothelial cell", "Withheld mesothelial cells")]
-    parts = [("several_types", "Several seen types", COMPRESS), ("one_type", "One seen type", PALE),
-             ("no_call", "No-call", DARK_GREY)]
-    xs, labels = [], []
-    for g, (name, short) in enumerate(types):
-        for k, a in enumerate([0.01, 0.05, 0.1]):
-            x = g * 4 + k
-            r = held[(held.heldout == name) & (held.alpha == a)].iloc[0]
-            bottom = 0
-            for col, lab, c in parts:
-                h = 100 * r[col]
-                ax.bar(x, h, 0.72, bottom=bottom, color=c, edgecolor="white", linewidth=1.0,
-                       label=lab if (g == 0 and k == 0) else None)
-                bottom += h
-            xs.append(x); labels.append(f"{a:g}")
-        ax.text(g * 4 + 1, 106, short, ha="center", va="bottom", fontsize=7.5)
-    ax.set_xticks(xs); ax.set_xticklabels(labels)
-    ax.set_xlabel("Target risk level α")
-    ax.set_xlim(-0.7, 10.7)
-    ax.set_ylim(0, 100)
-    ax.set_ylabel("Cells of the type (%)")
+    order = [
+        ("CD8-positive, alpha-beta T cell", "CD8+ T"),
+        ("elicited macrophage", "Elic. mac."),
+        ("nasal mucosa goblet cell", "Nasal gob."),
+        ("mesothelial cell", "Mesoth."),
+        ("mast cell", "Mast"),
+        ("B-cell lineage", "B-lineage"),
+    ]
+    x = np.arange(len(order))
+
+    # Panel c: Question A — No-call abstention at alpha = 0.10 across 6 scenarios
+    ax = fig.add_subplot(gs[1, 0])
+    nc_unseen = [100 * ood.loc[k, "unseen_no_call"] for k, _ in order]
+    nc_seen = [100 * ood.loc[k, "seen_no_call"] for k, _ in order]
+    ent_rec = [100 * ood.loc[k, "matched_entropy_recall"] for k, _ in order]
+    ax.bar(x - 0.24, nc_seen, 0.22, color=LIGHT_GREY, label="Seen cells")
+    ax.bar(x, nc_unseen, 0.24, color=COMPRESS, label="Unseen (HCRC)")
+    ax.bar(x + 0.24, ent_rec, 0.22, color=DARK_GREY, label="Unseen (entropy)")
+    ax.axvline(2.5, color=PALE, lw=0.8, ls="--")
+    ax.axvline(4.5, color=PALE, lw=0.8, ls="--")
+    ax.set_xticks(x); ax.set_xticklabels([short for _, short in order], fontsize=6.6, rotation=22, ha="right")
+    ax.set_ylim(0, 95)
     ax.grid(axis="x", visible=False)
-    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.24), ncol=3, handlelength=1.0)
-    letter(ax, "c", x=-0.085)
+    ax.set_ylabel("Abstention / OOD recall (%)")
+    ax.set_title("Q-A: Abstention at α = 0.10")
+    ax.legend(loc="upper left", fontsize=6.5, handlelength=1.1, borderaxespad=0.2)
+    letter(ax, "c", x=-0.18)
+
+    # Panel d: Question B — Genuine non-root ancestor recovery at alpha = 0.01 (HCRC vs scConform)
+    ax = fig.add_subplot(gs[1, 1])
+    h01 = held[held.alpha == 0.01].set_index("scenario")
+    sc01 = meth[meth.method == "scconform"].set_index("scenario")
+    hc_anc = [100 * h01.loc[k, "genuine_anc"] for k, _ in order]
+    hl_anc = [100 * h01.loc[k, "hlca_genuine_anc"] for k, _ in order]
+    sc_anc = [100 * sc01.loc[k, "genuine_anc"] for k, _ in order]
+    ax.bar(x - 0.24, hc_anc, 0.22, color=COMPRESS, label="HCRC (CO tree)")
+    ax.bar(x, hl_anc, 0.22, color=GREEN_RAMP[2], label="HCRC (HLCA tree)")
+    ax.bar(x + 0.24, sc_anc, 0.22, color=SCC, label="scConform (CO)")
+    ax.axvline(2.5, color=PALE, lw=0.8, ls="--")
+    ax.axvline(4.5, color=PALE, lw=0.8, ls="--")
+    ax.set_xticks(x); ax.set_xticklabels([short for _, short in order], fontsize=6.6, rotation=22, ha="right")
+    ax.set_ylim(0, 72)
+    ax.grid(axis="x", visible=False)
+    ax.set_ylabel("Genuine ancestor (%)")
+    ax.set_title("Q-B: Parent backoff at α = 0.01")
+    ax.legend(loc="upper right", fontsize=6.3, handlelength=1.1, borderaxespad=0.2)
+    letter(ax, "d", x=-0.26)
+
     save(fig, *out("rf_no_calls"))
 
 
@@ -195,25 +220,26 @@ def rf_losses():
 # ------------------------------------------------------------------ Reviewer 2, minor 4
 def rf_scconform():
     s = pd.read_csv("experiments/single_cell/hlca_full/results/all_summary.csv")
-    one = pd.read_csv(R / "06_scconform_window_0.01.csv").iloc[0]
-    rows = pd.read_csv("experiments/single_cell/hlca_full/results/all_rows.csv")
-    hc01 = rows[(rows.method == "hcrc_compress") & (rows.alpha == 0.01) & (rows.rep == 0)
-                & (rows.calibration_rule == "paper")].mean_covered_leaves.iloc[0]
-    alphas = [0.01, 0.025, 0.05, 0.1]
-    fig, ax = plt.subplots(figsize=(WIDTH * 0.55, 2.4))
-    fig.subplots_adjust(left=0.15, right=0.8, top=0.86, bottom=0.2)
-    for method, label, c, first in [("scconform", "scConform", SCC, one.leaves), ("hcrc_compress", "HCRC-Compress", COMPRESS, hc01)]:
-        g = s[s.method == method].set_index("alpha").loc[alphas[1:]]
-        ax.plot(range(1, 4), g.mean_covered_leaves, color=c, marker="o", lw=1.6, ms=4)
-        ax.plot(0, first, "o", color=c, ms=4)
-        end_label(ax, 3, g.mean_covered_leaves.iloc[-1] + (0.5 if method == "scconform" else -0.5), label, color=c, dx=6)
-    ax.axvline(0.5, color=PALE, lw=0.8)
-    ax.text(0, 10.6, "first split", ha="center", fontsize=7, color=INK)
-    ax.text(2, 10.6, "fifty splits", ha="center", fontsize=7, color=INK)
+    strict = pd.read_csv(R / "06_scconform_strict_summary.csv").set_index("alpha")
+    alphas = [0.005, 0.01, 0.025, 0.05, 0.1]
+    scc_full = s[s.method == "scconform"].set_index("alpha")
+    hc_full = s[s.method == "hcrc_compress"].set_index("alpha")
+
+    scc_leaves = [strict.loc[a, "mean_covered_leaves"] if a in strict.index else scc_full.loc[a, "mean_covered_leaves"]
+                  for a in alphas]
+    hc_leaves = [hc_full.loc[a, "mean_covered_leaves"] for a in alphas]
+
+    fig, ax = plt.subplots(figsize=(WIDTH * 0.58, 2.45))
+    fig.subplots_adjust(left=0.15, right=0.96, top=0.88, bottom=0.2)
+    xs = np.arange(len(alphas))
+    ax.plot(xs, scc_leaves, color=SCC, marker="o", lw=1.6, ms=4, label="scConform")
+    ax.plot(xs, hc_leaves, color=COMPRESS, marker="o", lw=1.6, ms=4, label="HCRC-Compress")
+    ax.legend(loc="upper right", handlelength=1.4)
     alpha_axis(ax, alphas)
-    ax.set_ylim(0, 11.5)
+    ymax = max(scc_leaves) * 1.12
+    ax.set_ylim(0, ymax)
     ax.set_ylabel("Cell types covered per cell")
-    ax.set_title("Breadth across targets", pad=14)
+    ax.set_title("Breadth across targets (50 splits)", pad=10)
     save(fig, *out("rf_scconform"))
 
 

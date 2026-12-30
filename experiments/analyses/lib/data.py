@@ -67,3 +67,17 @@ def group_split(groups: np.ndarray, rep: int) -> tuple[np.ndarray, np.ndarray]:
     cal_groups = set(names[order[:n_cal_groups]])
     is_cal = np.array([g in cal_groups for g in groups])
     return np.flatnonzero(is_cal), np.flatnonzero(~is_cal)
+
+
+def fixed_group_split(groups: np.ndarray, n_cal_groups: int, rep: int) -> tuple[np.ndarray, np.ndarray]:
+    """Randomly draw a fixed number of whole groups for calibration and hold out the rest.
+
+    Unlike `group_split`, the stopping rule does not depend on group sizes, so the calibration and
+    test groups form an exact fixed-N exchangeable draw of groups for group-level CRC.
+    """
+    rng = np.random.default_rng(rep)
+    names = np.unique(groups)
+    order = rng.permutation(len(names))
+    cal_groups = set(names[order[:n_cal_groups]])
+    is_cal = np.array([g in cal_groups for g in groups])
+    return np.flatnonzero(is_cal), np.flatnonzero(~is_cal)

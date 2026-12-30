@@ -5,7 +5,7 @@ Official implementation and experiment suite for **Hierarchical Conformal Risk C
 HCRC separates statistical risk calibration from hierarchical reporting on the Cell Ontology:
 
 1. **Calibration** — calibrate a leaf-level conformal risk control threshold $\hat{\lambda}$ for a target risk $\alpha$ under any bounded leaf-cover-monotone loss.
-2. **Compression** — summarize each calibrated leaf set as the exact minimum-cost ontology antichain minimizing $\mathcal{J}(A) = w\,|\text{Leaf}(A)| + (1 - w)\,|A|$ in linear time on a tree (or via integer programming on the ontology DAG).
+2. **Compression** — summarize each calibrated leaf set as the exact minimum-cost ontology antichain minimizing $\mathcal{J}(S) = w\,|S| + (1 - w)\,|\mathrm{LC}(S)|$ in linear time on a tree (or via integer programming on the ontology DAG).
 
 ## Repository Layout
 
@@ -48,22 +48,22 @@ export SCCONFORM_RSCRIPT=/path/to/Rscript
 ```python
 import numpy as np
 from conformal.tree import Tree
-from conformal.calibration import calibrate_leaf_crc
-from conformal.compress import compress_leaf_set
+from conformal.calibration import calibrate_leaf_threshold
+from conformal.compress import compress
 
 # Build a small ontology tree: root -> {immune -> {t_cell, b_cell}, epithelial}
-tree = Tree.from_edges([
-    ("root", "immune"),
-    ("root", "epithelial"),
-    ("immune", "t_cell"),
-    ("immune", "b_cell"),
-])
+tree = Tree(
+    parent={"root": None, "immune": "root", "epithelial": "root", "t_cell": "immune", "b_cell": "immune"},
+    children={"root": ["immune", "epithelial"], "immune": ["t_cell", "b_cell"]},
+    root="root",
+    leaves=["t_cell", "b_cell", "epithelial"],
+)
 
-# Given calibration probabilities P_cal (n_cal x K) and true leaf indices y_cal,
-# calibrate the threshold for target risk alpha = 0.05 and compress a test set:
-lam = calibrate_leaf_crc(P_cal, y_cal, alpha=0.05)
-leaf_set = set(np.where(1.0 - p_test <= lam)[0].tolist())
-report_nodes = compress_leaf_set(tree, leaf_set, w=0.5)
+# Given calibration scores P_cal (n_cal x K) aligned with tree.leaves and true indices y_cal,
+# calibrate the score threshold for target risk alpha = 0.05 and compress a test cell's leaf set:
+threshold, info = calibrate_leaf_threshold(P_cal, y_cal, alpha=0.05)
+leaf_set = frozenset(tree.leaves[i] for i in np.where(p_test >= threshold)[0])
+report_nodes, cost = compress(tree, leaf_set, w=0.5)
 ```
 
 ## Running Tests

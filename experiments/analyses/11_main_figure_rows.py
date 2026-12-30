@@ -25,7 +25,7 @@ from lib.figstyle import (COMPRESS, DARK_GREY, GREEN_RAMP, INK, LIGHT_GREY, MID_
                           end_label, letter, plt, reference_line, save)
 
 R = config.RESULTS
-FIGURES = Path("../revision1/HCRC_ob_submission/figures")
+FIGURES = Path("../revision1/manuscript/figures")
 DESIGNS = [  # main analysis in green, alternatives in greys, one solid marker per design
     ("cell", "Cells at random (main analysis)", COMPRESS, "o"),
     ("donor", "Donors kept apart", DARK_GREY, "s"),

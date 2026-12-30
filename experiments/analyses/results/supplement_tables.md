@@ -10,9 +10,9 @@
 | donor-blocked | 0.025 | 50 | 0.0248 | 0.0037 | 0.0386 | 1.20 | 1.33 |
 | donor-blocked | 0.05 | 50 | 0.0498 | 0.0054 | 0.0690 | 1.07 | 1.12 |
 | donor-blocked | 0.1 | 50 | 0.0998 | 0.0078 | 0.1201 | 0.97 | 0.97 |
-| donor-blocked, donor-level CRC | 0.025 | 50 | 0.0084 | 0.0023 | 0.0158 | 1.57 | 1.95 |
-| donor-blocked, donor-level CRC | 0.05 | 50 | 0.0234 | 0.0070 | 0.0372 | 1.23 | 1.37 |
-| donor-blocked, donor-level CRC | 0.1 | 50 | 0.0667 | 0.0098 | 0.0891 | 1.03 | 1.05 |
+| donor-blocked, donor-level CRC | 0.025 | 200 | 0.0087 | 0.0025 | 0.0170 | 1.56 | 1.93 |
+| donor-blocked, donor-level CRC | 0.05 | 200 | 0.0241 | 0.0072 | 0.0390 | 1.22 | 1.36 |
+| donor-blocked, donor-level CRC | 0.1 | 200 | 0.0675 | 0.0108 | 0.0902 | 1.03 | 1.05 |
 | study-blocked | 0.005 | 50 | 0.0052 | 0.0020 | 0.0075 | 1.83 | 2.42 |
 | study-blocked | 0.025 | 50 | 0.0254 | 0.0045 | 0.0401 | 1.20 | 1.32 |
 | study-blocked | 0.05 | 50 | 0.0507 | 0.0064 | 0.0706 | 1.07 | 1.11 |
@@ -48,6 +48,31 @@
 | Endothelial + Immune | 1802 | 3.4% |
 | Endothelial + Epithelial + Immune | 1718 | 3.2% |
 | Endothelial + Immune + Stroma | 1283 | 2.4% |
+
+### S13c. Covered-leaf within-set dispersion across all four baselines (50 splits)
+
+| alpha | method | reps | leaves | paper_mean | paper_max | hlca_mean | hlca_max | cross_comp |
+|---|---|---|---|---|---|---|---|---|
+| 0.005 | hcrc_compress | 50 | 2.47 | 4.37 | 5.17 | 3.10 | 3.50 | 6.6% |
+| 0.005 | hcrc_cover | 50 | 6.90 | 6.72 | 8.98 | 5.16 | 6.29 | 21.1% |
+| 0.005 | leaf_crc | 50 | 2.32 | 4.42 | 5.14 | 3.12 | 3.49 | 6.6% |
+| 0.005 | scconform | 50 | 14.38 | 3.63 | 5.55 | 3.40 | 4.41 | 29.6% |
+| 0.01 | hcrc_compress | 50 | 1.81 | 3.25 | 3.67 | 2.29 | 2.50 | 3.4% |
+| 0.01 | hcrc_cover | 50 | 4.99 | 5.81 | 7.54 | 4.43 | 5.28 | 13.3% |
+| 0.01 | leaf_crc | 50 | 1.73 | 3.28 | 3.65 | 2.30 | 2.49 | 3.4% |
+| 0.01 | scconform | 50 | 10.30 | 2.65 | 4.00 | 2.49 | 3.21 | 20.7% |
+| 0.025 | hcrc_compress | 50 | 1.33 | 1.83 | 1.94 | 1.28 | 1.33 | 1.1% |
+| 0.025 | hcrc_cover | 50 | 3.08 | 4.55 | 5.60 | 3.43 | 3.94 | 6.9% |
+| 0.025 | leaf_crc | 50 | 1.29 | 1.84 | 1.93 | 1.28 | 1.33 | 1.1% |
+| 0.025 | scconform | 50 | 5.85 | 1.47 | 2.19 | 1.40 | 1.79 | 10.9% |
+| 0.05 | hcrc_compress | 50 | 1.12 | 0.79 | 0.80 | 0.55 | 0.55 | 0.2% |
+| 0.05 | hcrc_cover | 50 | 2.19 | 3.53 | 4.17 | 2.66 | 2.96 | 3.6% |
+| 0.05 | leaf_crc | 50 | 1.10 | 0.79 | 0.79 | 0.55 | 0.55 | 0.2% |
+| 0.05 | scconform | 50 | 3.06 | 0.68 | 1.00 | 0.65 | 0.83 | 4.7% |
+| 0.1 | hcrc_compress | 50 | 0.97 | 0.01 | 0.01 | 0.01 | 0.01 | 0.0% |
+| 0.1 | hcrc_cover | 50 | 1.62 | 2.48 | 2.78 | 1.86 | 2.00 | 1.5% |
+| 0.1 | leaf_crc | 50 | 0.97 | 0.01 | 0.01 | 0.01 | 0.01 | 0.0% |
+| 0.1 | scconform | 50 | 1.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.0% |
 
 ### S14a. Trees compared
 
@@ -106,27 +131,81 @@
 | 0.2 | hcrc_compress | 0.1988 | 0.825 | 0.825 | 0.1747 |
 | 0.2 | never_empty | 0.0856 | 1.000 | 1.000 | 0.0000 |
 
-### S15c. Reports for cells of a type removed from training
+### S15c. Reports for withheld cell types across six scenarios (20 splits)
 
-| heldout | alpha | seen_risk | no_call | one_type | several_types | same_compartment | covered_types |
+| category | scenario | alpha | seen_no_call | no_call | one_type | several_types | same_compartment | genuine_anc | hlca_genuine_anc | min_dist_paper | min_dist_hlca | covered_types |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Close sibling | CD8-positive, alpha-beta T cell | 0.005 | 0.0% | 0.0% | 5.5% | 94.5% | 77.4% | 77.6% | 77.6% | 4.06 | 4.03 | 5.99 |
+| Close sibling | CD8-positive, alpha-beta T cell | 0.01 | 0.0% | 0.0% | 15.3% | 84.7% | 86.7% | 54.5% | 54.5% | 4.15 | 4.06 | 3.59 |
+| Close sibling | CD8-positive, alpha-beta T cell | 0.05 | 0.2% | 1.6% | 77.3% | 21.1% | 97.3% | 3.9% | 3.9% | 5.00 | 4.40 | 1.20 |
+| Close sibling | CD8-positive, alpha-beta T cell | 0.1 | 3.9% | 19.3% | 80.7% | 0.0% | 80.6% | 0.0% | 0.0% | 5.18 | 4.45 | 0.81 |
+| Close sibling | elicited macrophage | 0.005 | 0.0% | 0.0% | 9.0% | 91.0% | 89.3% | 61.8% | 61.5% | 4.62 | 4.44 | 4.12 |
+| Close sibling | elicited macrophage | 0.01 | 0.0% | 0.0% | 15.9% | 84.1% | 95.1% | 45.6% | 45.4% | 4.98 | 4.64 | 3.03 |
+| Close sibling | elicited macrophage | 0.05 | 0.2% | 0.3% | 72.7% | 27.0% | 99.2% | 5.7% | 5.7% | 6.61 | 5.39 | 1.27 |
+| Close sibling | elicited macrophage | 0.1 | 4.5% | 23.7% | 76.3% | 0.0% | 76.1% | 0.0% | 0.0% | 6.96 | 5.55 | 0.76 |
+| Close sibling | nasal mucosa goblet cell | 0.005 | 0.0% | 0.0% | 18.5% | 81.5% | 87.0% | 25.7% | 39.0% | 5.78 | 4.71 | 4.63 |
+| Close sibling | nasal mucosa goblet cell | 0.01 | 0.0% | 0.0% | 33.2% | 66.8% | 94.8% | 10.5% | 17.5% | 6.64 | 5.14 | 2.78 |
+| Close sibling | nasal mucosa goblet cell | 0.05 | 0.2% | 1.7% | 86.3% | 12.0% | 97.5% | 0.1% | 0.1% | 8.14 | 6.00 | 1.10 |
+| Close sibling | nasal mucosa goblet cell | 0.1 | 4.0% | 17.4% | 82.6% | 0.0% | 82.1% | 0.0% | 0.0% | 8.26 | 6.08 | 0.83 |
+| Isolated type | mast cell | 0.005 | 0.0% | 0.0% | 0.6% | 99.4% | 6.5% | 0.0% | 39.6% | 5.96 | 5.08 | 19.23 |
+| Isolated type | mast cell | 0.01 | 0.0% | 0.0% | 3.0% | 97.0% | 23.0% | 0.0% | 3.9% | 6.81 | 5.17 | 9.09 |
+| Isolated type | mast cell | 0.05 | 0.1% | 21.3% | 66.2% | 12.6% | 71.4% | 0.0% | 0.0% | 10.31 | 6.19 | 0.92 |
+| Isolated type | mast cell | 0.1 | 2.9% | 68.5% | 31.5% | 0.0% | 28.1% | 0.0% | 0.0% | 10.37 | 6.27 | 0.31 |
+| Isolated type | mesothelial cell | 0.005 | 0.0% | 0.0% | 19.3% | 80.7% | 46.8% | 0.7% | 0.6% | 7.10 | 5.74 | 3.96 |
+| Isolated type | mesothelial cell | 0.01 | 0.0% | 0.0% | 33.4% | 66.6% | 65.6% | 0.2% | 0.3% | 7.58 | 5.85 | 2.51 |
+| Isolated type | mesothelial cell | 0.05 | 0.2% | 0.0% | 87.2% | 12.8% | 97.2% | 0.0% | 0.0% | 8.01 | 6.02 | 1.13 |
+| Isolated type | mesothelial cell | 0.1 | 3.0% | 6.2% | 93.8% | 0.0% | 92.6% | 0.0% | 0.0% | 8.01 | 6.03 | 0.94 |
+| Whole sub-lineage | B-cell lineage | 0.005 | 0.0% | 0.0% | 3.9% | 96.1% | 29.8% | 13.0% | 13.0% | 6.54 | 6.06 | 11.96 |
+| Whole sub-lineage | B-cell lineage | 0.01 | 0.0% | 0.0% | 7.5% | 92.5% | 47.6% | 3.9% | 3.9% | 7.31 | 6.11 | 6.65 |
+| Whole sub-lineage | B-cell lineage | 0.05 | 0.1% | 7.8% | 65.1% | 27.0% | 83.0% | 0.0% | 0.0% | 9.14 | 6.87 | 1.22 |
+| Whole sub-lineage | B-cell lineage | 0.1 | 2.6% | 47.2% | 52.7% | 0.1% | 49.6% | 0.0% | 0.0% | 8.83 | 6.76 | 0.53 |
+
+### S15d. Question A: abstention and OOD separation at alpha = 0.10
+
+| category | scenario | seen_no_call | unseen_no_call | enrichment | matched_maxprob_recall | matched_entropy_recall | auroc_hcrc_j | auroc_maxprob | auroc_entropy |
+|---|---|---|---|---|---|---|---|---|---|
+| Close sibling | CD8-positive, alpha-beta T cell | 3.9% | 19.3% | 5.0x | 19.3% | 21.6% | 0.577 | 0.815 | 0.829 |
+| Close sibling | elicited macrophage | 4.5% | 23.7% | 5.3x | 23.7% | 25.0% | 0.596 | 0.811 | 0.819 |
+| Close sibling | nasal mucosa goblet cell | 4.0% | 17.4% | 4.4x | 17.4% | 22.2% | 0.567 | 0.746 | 0.766 |
+| Isolated type | mast cell | 2.9% | 68.5% | 23.7x | 68.6% | 84.9% | 0.828 | 0.953 | 0.973 |
+| Isolated type | mesothelial cell | 3.0% | 6.2% | 2.0x | 6.2% | 8.9% | 0.515 | 0.678 | 0.699 |
+| Whole sub-lineage | B-cell lineage | 2.6% | 47.2% | 18.2x | 47.3% | 58.5% | 0.722 | 0.892 | 0.915 |
+
+### S15e. Question B: baseline comparison on withheld cell types at alpha = 0.01
+
+| scenario | method | covered_types | genuine_anc | genuine_anc_leaves | min_dist_paper | min_dist_hlca | same_compartment |
 |---|---|---|---|---|---|---|---|
-| CD8-positive, alpha-beta T cell | 0.01 | 0.0091 | 0.0% | 15.2% | 84.8% | 86.7% | 3.62 |
-| CD8-positive, alpha-beta T cell | 0.05 | 0.0492 | 1.6% | 77.0% | 21.3% | 97.3% | 1.21 |
-| CD8-positive, alpha-beta T cell | 0.1 | 0.0982 | 18.9% | 81.1% | 0.0% | 81.0% | 0.81 |
-| elicited macrophage | 0.01 | 0.0099 | 0.0% | 15.8% | 84.2% | 95.1% | 3.03 |
-| elicited macrophage | 0.05 | 0.0499 | 0.3% | 72.5% | 27.2% | 99.2% | 1.28 |
-| elicited macrophage | 0.1 | 0.0995 | 23.3% | 76.7% | 0.0% | 76.5% | 0.77 |
-| mesothelial cell | 0.01 | 0.0095 | 0.0% | 33.8% | 66.2% | 66.0% | 2.48 |
-| mesothelial cell | 0.05 | 0.0503 | 0.0% | 87.4% | 12.6% | 97.2% | 1.13 |
-| mesothelial cell | 0.1 | 0.0996 | 6.1% | 93.9% | 0.0% | 92.6% | 0.94 |
+| CD8-positive, alpha-beta T cell | hcrc_compress | 3.59 | 54.5% | 3.0 | 4.15 | 4.06 | 86.7% |
+| CD8-positive, alpha-beta T cell | hcrc_cover | 14.29 | 92.7% | 6.8 | 4.00 | 4.00 | 55.5% |
+| CD8-positive, alpha-beta T cell | leaf_crc | 3.35 | 0.0% |  | 4.15 | 4.06 | 86.7% |
+| CD8-positive, alpha-beta T cell | scconform | 18.16 | 56.4% | 10.1 | 4.12 | 4.05 | 64.0% |
+| elicited macrophage | hcrc_compress | 3.03 | 45.6% | 2.0 | 4.98 | 4.64 | 95.1% |
+| elicited macrophage | hcrc_cover | 8.64 | 63.9% | 3.7 | 4.40 | 4.22 | 70.0% |
+| elicited macrophage | leaf_crc | 3.01 | 0.0% |  | 4.98 | 4.65 | 95.1% |
+| elicited macrophage | scconform | 34.00 | 9.8% | 7.6 | 4.68 | 4.36 | 30.9% |
+| nasal mucosa goblet cell | hcrc_compress | 2.78 | 10.5% | 2.9 | 6.64 | 5.14 | 94.8% |
+| nasal mucosa goblet cell | hcrc_cover | 10.14 | 58.5% | 2.8 | 4.76 | 4.33 | 64.0% |
+| nasal mucosa goblet cell | leaf_crc | 2.71 | 0.0% |  | 6.66 | 5.14 | 94.8% |
+| nasal mucosa goblet cell | scconform | 24.42 | 18.6% | 7.0 | 5.56 | 4.75 | 52.3% |
+| mast cell | hcrc_compress | 9.09 | 0.0% |  | 6.81 | 5.17 | 23.0% |
+| mast cell | hcrc_cover | 32.02 | 0.0% |  | 5.51 | 5.06 | 2.0% |
+| mast cell | leaf_crc | 8.33 | 0.0% |  | 6.81 | 5.17 | 23.0% |
+| mast cell | scconform | 46.29 | 0.0% |  | 5.41 | 5.05 | 2.5% |
+| mesothelial cell | hcrc_compress | 2.51 | 0.2% | 8.0 | 7.58 | 5.85 | 65.6% |
+| mesothelial cell | hcrc_cover | 12.11 | 15.3% | 20.9 | 6.04 | 5.12 | 27.7% |
+| mesothelial cell | leaf_crc | 2.48 | 0.0% |  | 7.58 | 5.85 | 65.6% |
+| mesothelial cell | scconform | 22.39 | 43.8% | 33.0 | 5.63 | 5.25 | 40.9% |
+| B-cell lineage | hcrc_compress | 6.65 | 3.9% | 4.0 | 7.31 | 6.11 | 47.6% |
+| B-cell lineage | hcrc_cover | 24.90 | 66.2% | 10.8 | 5.58 | 6.03 | 13.2% |
+| B-cell lineage | leaf_crc | 6.06 | 0.0% |  | 7.36 | 6.11 | 47.6% |
+| B-cell lineage | scconform | 39.87 | 18.4% | 31.9 | 5.67 | 6.04 | 10.6% |
 
-### S16. scConform at strict targets (first split)
+### S16. Official scConform at strict targets (50 splits)
 
-| task | alpha | lambdas | certified | risk | nodes | leaves |
-|---|---|---|---|---|---|---|
-| window_0.01 | 0.01 | 0.92843..0.99900 (8) | True | 0.0103 | 1.00 | 10.01 |
-| check_low | 0.01 | 0.92843..0.92843 (1) | False |  |  |  |
-| check_0.005 | 0.005 | 0.99900..0.99900 (1) | True | 0.0004 | 1.00 | 31.80 |
+| alpha | reps | mean_risk | std_risk | mean_reported_nodes | mean_covered_leaves | std_covered_leaves | internal_node_fraction | root_fraction |
+|---|---|---|---|---|---|---|---|---|
+| 0.005 | 50 | 0.0045 | 0.0007 | 1.00 | 14.38 | 0.93 | 0.452 | 0.217 |
+| 0.01 | 50 | 0.0094 | 0.0012 | 1.00 | 10.30 | 0.37 | 0.339 | 0.145 |
 
 ### S17. Leaf-CRC and HCRC-Compress calibrated for three losses
 

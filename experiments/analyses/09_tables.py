@@ -58,6 +58,11 @@ def main():
         t = pd.read_csv(R / "02_cross_compartment_pairs_alpha0.005.csv")
         t["share"] = t.share.map(pct)
         add("S13b. Compartments spanned by cross-compartment multi-node reports, alpha = 0.005, paper tree", t)
+    if (R / "02b_baseline_dispersion_summary.csv").exists():
+        t = pd.read_csv(R / "02b_baseline_dispersion_summary.csv")
+        t["cross_comp"] = t["cross_comp"].map(pct)
+        add("S13c. Covered-leaf within-set dispersion across all four baselines (50 splits)", t,
+            {c: "{:.2f}" for c in ["leaves", "paper_mean", "paper_max", "hlca_mean", "hlca_max"]})
 
     if (R / "03_tree_sensitivity_summary.csv").exists():
         stats = pd.read_csv(R / "03_tree_stats.csv", index_col=0)
@@ -91,18 +96,48 @@ def main():
             {"risk": "{:.4f}", "nodes": "{:.3f}", "leaves": "{:.3f}", "empty": "{:.4f}"})
     if (R / "05_heldout_summary.csv").exists():
         t = pd.read_csv(R / "05_heldout_summary.csv")
-        keep = [c for c in ["heldout", "alpha", "seen_risk", "no_call", "one_type", "several_types", "same_compartment",
+        t = t[t.alpha.isin([0.005, 0.01, 0.05, 0.10])]
+        keep = [c for c in ["category", "scenario", "alpha", "seen_no_call", "no_call", "one_type", "several_types",
+                            "same_compartment", "genuine_anc", "hlca_genuine_anc", "min_dist_paper", "min_dist_hlca",
                             "covered_types"] if c in t.columns]
         t = t[keep]
-        for col in ["no_call", "one_type", "several_types", "same_compartment"]:
+        for col in ["seen_no_call", "no_call", "one_type", "several_types", "same_compartment", "genuine_anc", "hlca_genuine_anc"]:
             if col in t:
                 t[col] = t[col].map(pct)
-        add("S15c. Reports for cells of a type removed from training", t, {"seen_risk": "{:.4f}", "covered_types": "{:.2f}"})
+        add("S15c. Reports for withheld cell types across six scenarios (20 splits)", t,
+            {"covered_types": "{:.2f}", "min_dist_paper": "{:.2f}", "min_dist_hlca": "{:.2f}"})
+    if (R / "05_heldout_qa_ood.csv").exists():
+        t = pd.read_csv(R / "05_heldout_qa_ood.csv").query("alpha == 0.10")
+        keep = ["category", "scenario", "seen_no_call", "unseen_no_call", "enrichment",
+                "matched_maxprob_recall", "matched_entropy_recall", "auroc_hcrc_j", "auroc_maxprob", "auroc_entropy"]
+        t = t[keep]
+        for col in ["seen_no_call", "unseen_no_call", "matched_maxprob_recall", "matched_entropy_recall"]:
+            t[col] = t[col].map(pct)
+        add("S15d. Question A: abstention and OOD separation at alpha = 0.10", t,
+            {"enrichment": "{:.1f}x", "auroc_hcrc_j": "{:.3f}", "auroc_maxprob": "{:.3f}", "auroc_entropy": "{:.3f}"})
+    if (R / "05_heldout_methods_summary.csv").exists():
+        t = pd.read_csv(R / "05_heldout_methods_summary.csv").query("alpha == 0.01")
+        keep = ["scenario", "method", "covered_types", "genuine_anc", "genuine_anc_leaves",
+                "min_dist_paper", "min_dist_hlca", "same_compartment"]
+        t = t[keep]
+        for col in ["genuine_anc", "same_compartment"]:
+            t[col] = t[col].map(pct)
+        add("S15e. Question B: baseline comparison on withheld cell types at alpha = 0.01", t,
+            {"covered_types": "{:.2f}", "genuine_anc_leaves": "{:.1f}", "min_dist_paper": "{:.2f}", "min_dist_hlca": "{:.2f}"})
 
-    runs = [R / f"06_scconform_{t}.csv" for t in ("window_0.01", "check_low", "check_0.005")]
-    if any(f.exists() for f in runs):
-        add("S16. scConform at strict targets (first split)", pd.concat([pd.read_csv(f) for f in runs if f.exists()]),
-            {"risk": "{:.4f}", "nodes": "{:.2f}", "leaves": "{:.2f}"})
+    if (R / "06_scconform_strict_summary.csv").exists():
+        t = pd.read_csv(R / "06_scconform_strict_summary.csv")
+        keep = ["alpha", "reps", "mean_risk", "std_risk", "mean_reported_nodes", "mean_covered_leaves",
+                "std_covered_leaves", "internal_node_fraction", "root_fraction"]
+        add("S16. Official scConform at strict targets (50 splits)", t[keep],
+            {"mean_risk": "{:.4f}", "std_risk": "{:.4f}", "mean_reported_nodes": "{:.2f}",
+             "mean_covered_leaves": "{:.2f}", "std_covered_leaves": "{:.2f}",
+             "internal_node_fraction": "{:.3f}", "root_fraction": "{:.3f}"})
+    else:
+        runs = [R / f"06_scconform_{t}.csv" for t in ("window_0.01", "check_low", "check_0.005")]
+        if any(f.exists() for f in runs):
+            add("S16. scConform at strict targets (first split)", pd.concat([pd.read_csv(f) for f in runs if f.exists()]),
+                {"risk": "{:.4f}", "nodes": "{:.2f}", "leaves": "{:.2f}"})
 
     if (R / "07_loss_ablation_summary.csv").exists():
         t = pd.read_csv(R / "07_loss_ablation_summary.csv").drop(columns="compress_le_leaf_all_reps")
